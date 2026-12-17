@@ -67,14 +67,17 @@ def _tok() -> str:
         r = requests.get(f"{GRAPH}/{VERSION}/{page_id()}", params={"fields": "access_token", "access_token": t}, timeout=30)
         pt = r.json().get("access_token") if r.ok else None
         if pt:
+            if os.environ.get("GITHUB_ACTIONS"):
+                print(f"::add-mask::{pt}", flush=True)  # keep the derived Page token out of public logs
             _PAGE_TOKEN = pt
             print("meta_graph: using Page access token")
+        else:
+            err = (r.json().get("error") or {}).get("message", "") if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else ""
+            print(f"meta_graph: could not fetch Page token ({r.status_code}) {err[:150]}")
         for label, tk in (("secret", t), ("page", _PAGE_TOKEN)):
             d = requests.get(f"{GRAPH}/{VERSION}/debug_token", params={"input_token": tk, "access_token": tk}, timeout=30).json().get("data", {})
             print(f"meta_graph: {label} token type={d.get('type')} expires_at={d.get('expires_at')} "
                   f"data_access_expires_at={d.get('data_access_expires_at')} (0 = never)")
-        else:
-            print(f"meta_graph: could not fetch Page token ({r.status_code}): {r.text[:200]}")
     except Exception as exc:  # noqa: BLE001
         print(f"meta_graph: Page token lookup failed: {exc}")
     return _PAGE_TOKEN
