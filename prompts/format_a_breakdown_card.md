@@ -30,5 +30,10 @@ RULES FOR THIS FORMAT
 - 3 to 5 hashtags, mixing one broad (#PersonalFinance) with specific ones (#SingleIncome, #BudgetingTips, #StartingOver40, #PaycheckToPaycheck).
 - seo.alt_text describes the card for screen readers, including the key numbers.
 
+MATH FORMAT (the validator recomputes it):
+- Budget style: first line item = take-home pay as a POSITIVE number; every cost after it as a NEGATIVE number. result_amount = the exact sum of all line items.
+- Savings style (every item positive, e.g. monthly savings from each fix): result_amount = the exact sum of the items.
+- Before answering, add the numbers up yourself and make sure result_amount matches exactly. Do not include items that are not part of the sum.
+
 JSON SCHEMA:
 {{schema}}

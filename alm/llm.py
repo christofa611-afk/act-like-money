@@ -60,6 +60,11 @@ def chat_json(system: str, user: str, llm_cfg: dict, timeout: int = 180,
                     wait = int(resp.headers.get("retry-after", "20"))
                     time.sleep(min(wait, 60))
                     continue
+                if resp.status_code == 400 and body.get("response_format", {}).get("type") == "json_schema":
+                    # strict decoding rejected the draft: retry this provider once in plain JSON mode
+                    errors.append(f"{prov['name']}: strict schema rejected, retrying in JSON mode")
+                    body["response_format"] = {"type": "json_object"}
+                    continue
                 if resp.status_code >= 400:
                     raise LLMError(f"HTTP {resp.status_code}: {resp.text[:300]}")
                 content = resp.json()["choices"][0]["message"]["content"]

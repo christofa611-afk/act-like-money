@@ -34,5 +34,10 @@ RULES FOR THIS FORMAT
 - solution.steps should mirror the countdown fixes; solution.realistic_math shows the combined monthly or yearly impact of the fixes.
 - caption.body: header line, then the list in short lines, then first_comment_callout, then discussion_prompt. No URLs.
 
+MATH FORMAT (the validator recomputes it):
+- Budget style: first line item = take-home pay as a POSITIVE number; every cost after it as a NEGATIVE number. result_amount = the exact sum of all line items.
+- Savings style (every item positive, e.g. monthly savings from each fix): result_amount = the exact sum of the items.
+- Before answering, add the numbers up yourself and make sure result_amount matches exactly. Do not include items that are not part of the sum.
+
 JSON SCHEMA:
 {{schema}}

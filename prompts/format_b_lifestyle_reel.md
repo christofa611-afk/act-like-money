@@ -33,5 +33,10 @@ RULES FOR THIS FORMAT
 - solution.realistic_math still required (it is used for the on-screen numbers).
 - caption.body: hook line, 2 to 3 short paragraphs of value, first_comment_callout, discussion_prompt. No URLs.
 
+MATH FORMAT (the validator recomputes it):
+- Budget style: first line item = take-home pay as a POSITIVE number; every cost after it as a NEGATIVE number. result_amount = the exact sum of all line items.
+- Savings style (every item positive, e.g. monthly savings from each fix): result_amount = the exact sum of the items.
+- Before answering, add the numbers up yourself and make sure result_amount matches exactly. Do not include items that are not part of the sum.
+
 JSON SCHEMA:
 {{schema}}

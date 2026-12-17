@@ -87,11 +87,11 @@
               }
             },
             "result_label": { "type": "string", "minLength": 2, "maxLength": 48 },
-            "result_amount": { "type": "number" },
+            "result_amount": { "type": "number", "description": "MUST equal the exact sum of line_items amounts (income positive, costs negative), or the sum of the parts when every item is a positive saving." },
             "assumptions": { "type": "string", "minLength": 10, "maxLength": 240 }
           }
         },
-        "timeframe": { "type": "string", "minLength": 3, "maxLength": 60 },
+        "timeframe": { "type": "string", "minLength": 3, "maxLength": 120 },
         "educational_disclaimer": { "type": "string", "minLength": 20, "maxLength": 200 }
       }
     },
