@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import time
 import tempfile
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -84,7 +85,9 @@ def main(argv=None) -> int:
                     failures.append(r["post_id"])
                 items.append(it)
 
-        for fmt in ("A", "B", "C"):
+        for i, fmt in enumerate(("A", "B", "C")):
+            if i and not a.offline:
+                time.sleep(60)  # let Groq's free tokens-per-minute window reset between posts
             heartbeat("generate", format=fmt)
             offline = ROOT / "examples" / f"sample_format_{fmt.lower()}.json" if a.offline else None
             payload, log = generate(fmt, day, brief, offline, commit=not a.dry_run)

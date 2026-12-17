@@ -49,16 +49,17 @@ def chat_json(system: str, user: str, llm_cfg: dict, timeout: int = 180,
                 "name": "act_like_money_post", "strict": True, "schema": strict_schema}}
         elif prov.get("json_mode") or prov.get("structured"):
             body["response_format"] = {"type": "json_object"}
-        for attempt in range(2):
+        for attempt in range(4):
             try:
                 resp = requests.post(
                     prov["base_url"].rstrip("/") + "/chat/completions",
                     headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
                     json=body, timeout=timeout,
                 )
-                if resp.status_code == 429:
-                    wait = int(resp.headers.get("retry-after", "20"))
-                    time.sleep(min(wait, 60))
+                if resp.status_code == 429:  # free-tier tokens-per-minute limit: wait it out
+                    wait = float(resp.headers.get("retry-after", "30") or 30)
+                    errors.append(f"{prov['name']}: rate limited, waited {min(wait, 65):.0f}s")
+                    time.sleep(min(wait, 65) + 1)
                     continue
                 if resp.status_code == 400 and body.get("response_format", {}).get("type") == "json_schema":
                     # strict decoding rejected the draft: retry this provider once in plain JSON mode

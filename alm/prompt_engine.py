@@ -105,7 +105,7 @@ def format_schema(fmt: str) -> dict:
 
 
 _DROP = {"minLength", "maxLength", "pattern", "format", "minItems", "maxItems", "uniqueItems", "minimum",
-         "maximum", "exclusiveMinimum", "exclusiveMaximum", "default", "$schema", "$id", "title"}
+         "maximum", "exclusiveMinimum", "exclusiveMaximum", "default", "$schema", "$id", "title", "description"}
 
 
 def strict_schema(fmt: str) -> dict:
