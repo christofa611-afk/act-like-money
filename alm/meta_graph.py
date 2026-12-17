@@ -69,6 +69,10 @@ def _tok() -> str:
         if pt:
             _PAGE_TOKEN = pt
             print("meta_graph: using Page access token")
+        for label, tk in (("secret", t), ("page", _PAGE_TOKEN)):
+            d = requests.get(f"{GRAPH}/{VERSION}/debug_token", params={"input_token": tk, "access_token": tk}, timeout=30).json().get("data", {})
+            print(f"meta_graph: {label} token type={d.get('type')} expires_at={d.get('expires_at')} "
+                  f"data_access_expires_at={d.get('data_access_expires_at')} (0 = never)")
         else:
             print(f"meta_graph: could not fetch Page token ({r.status_code}): {r.text[:200]}")
     except Exception as exc:  # noqa: BLE001
