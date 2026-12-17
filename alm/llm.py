@@ -27,8 +27,9 @@ def _extract_json(text: str) -> dict:
     return json.loads(text[start:end + 1])
 
 
-def chat_json(system: str, user: str, llm_cfg: dict, timeout: int = 120) -> tuple[dict, str]:
-    """Return (parsed_json, provider_name)."""
+def chat_json(system: str, user: str, llm_cfg: dict, timeout: int = 180,
+              strict_schema: dict | None = None) -> tuple[dict, str]:
+    """Return (parsed_json, provider_name). Providers with "structured": true get strict JSON-schema output."""
     errors = []
     for prov in llm_cfg["providers"]:
         key = os.environ.get(prov["api_key_env"], "")
@@ -41,7 +42,12 @@ def chat_json(system: str, user: str, llm_cfg: dict, timeout: int = 120) -> tupl
             "temperature": llm_cfg.get("temperature", 0.8),
             "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
         }
-        if prov.get("json_mode"):
+        if llm_cfg.get("max_tokens"):
+            body["max_completion_tokens"] = llm_cfg["max_tokens"]
+        if prov.get("structured") and strict_schema:
+            body["response_format"] = {"type": "json_schema", "json_schema": {
+                "name": "act_like_money_post", "strict": True, "schema": strict_schema}}
+        elif prov.get("json_mode") or prov.get("structured"):
             body["response_format"] = {"type": "json_object"}
         for attempt in range(2):
             try:
@@ -54,7 +60,8 @@ def chat_json(system: str, user: str, llm_cfg: dict, timeout: int = 120) -> tupl
                     wait = int(resp.headers.get("retry-after", "20"))
                     time.sleep(min(wait, 60))
                     continue
-                resp.raise_for_status()
+                if resp.status_code >= 400:
+                    raise LLMError(f"HTTP {resp.status_code}: {resp.text[:300]}")
                 content = resp.json()["choices"][0]["message"]["content"]
                 return _extract_json(content), prov["name"]
             except Exception as exc:  # noqa: BLE001 - any failure -> next attempt/provider

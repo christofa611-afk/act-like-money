@@ -63,7 +63,7 @@
             "type": "object", "additionalProperties": false,
             "required": ["action", "detail"],
             "properties": {
-              "action": { "type": "string", "minLength": 4, "maxLength": 90, "description": "Starts with a verb: 'Move', 'Call', 'Set up'..." },
+              "action": { "type": "string", "minLength": 2, "maxLength": 90, "description": "Starts with a verb: 'Move', 'Call', 'Set up'..." },
               "detail": { "type": "string", "minLength": 10, "maxLength": 260 }
             }
           }

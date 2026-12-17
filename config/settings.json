@@ -2,23 +2,56 @@
   "page_name": "Act Like Money",
   "timezone": "America/New_York",
   "daily_slots": {
-    "A": { "slot": "morning", "local_time": "07:30" },
-    "B": { "slot": "midday",  "local_time": "12:15" },
-    "C": { "slot": "evening", "local_time": "19:30" }
+    "A": {
+      "slot": "morning",
+      "local_time": "07:30"
+    },
+    "B": {
+      "slot": "midday",
+      "local_time": "12:15"
+    },
+    "C": {
+      "slot": "evening",
+      "local_time": "19:30"
+    }
   },
   "llm": {
-    "_note": "Free tiers only. Tried in order; next provider is used on error/429/invalid JSON. GitHub Models was retired on 2026-07-30, so it is not used.",
+    "_note": "Free tiers only, tried in order. Groq gpt-oss models use strict JSON-schema structured outputs (constrained decoding). llama-3.3-70b-versatile returned 404 on this account on 2026-12-17, so it was dropped. GitHub Models was retired 2026-07-30.",
     "providers": [
-      { "name": "groq",   "base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-120b", "api_key_env": "GROQ_API_KEY", "json_mode": true },
-      { "name": "groq-small", "base_url": "https://api.groq.com/openai/v1", "model": "llama-3.3-70b-versatile", "api_key_env": "GROQ_API_KEY", "json_mode": true },
-      { "name": "gemini", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "model_env": "GEMINI_MODEL", "api_key_env": "GEMINI_API_KEY", "json_mode": true }
+      {
+        "name": "groq",
+        "base_url": "https://api.groq.com/openai/v1",
+        "model": "openai/gpt-oss-120b",
+        "api_key_env": "GROQ_API_KEY",
+        "structured": true
+      },
+      {
+        "name": "groq-20b",
+        "base_url": "https://api.groq.com/openai/v1",
+        "model": "openai/gpt-oss-20b",
+        "api_key_env": "GROQ_API_KEY",
+        "structured": true
+      },
+      {
+        "name": "gemini",
+        "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+        "model_env": "GEMINI_MODEL",
+        "api_key_env": "GEMINI_API_KEY",
+        "json_mode": true
+      }
     ],
-    "temperature": 0.8,
-    "max_attempts_per_post": 4
+    "temperature": 0.7,
+    "max_attempts_per_post": 4,
+    "max_tokens": 8000
   },
   "voice": {
     "engine": "edge-tts",
-    "voices": ["en-US-AvaMultilingualNeural", "en-US-AndrewMultilingualNeural", "en-GB-SoniaNeural", "en-AU-NatashaNeural"],
+    "voices": [
+      "en-US-AvaMultilingualNeural",
+      "en-US-AndrewMultilingualNeural",
+      "en-GB-SoniaNeural",
+      "en-AU-NatashaNeural"
+    ],
     "speed_min": 0.98,
     "speed_max": 1.03,
     "loudness_lufs": -14,
@@ -30,7 +63,10 @@
     "min_height": 1920,
     "allow_landscape_crop_if_height_at_least": 2160,
     "min_fps": 24,
-    "providers": ["pixabay", "pexels"],
+    "providers": [
+      "pixabay",
+      "pexels"
+    ],
     "_providers_note": "Pexels is optional: with no PEXELS_API_KEY only Pixabay is used."
   },
   "compliance": {

@@ -79,13 +79,112 @@ def pick_pain_and_region(fmt: str, day: date) -> tuple[str, str, str]:
     return cat, region, cur
 
 
+# ------------------------------------------------------------------ schemas
+PIPELINE_FIELDS = {"post_id", "affiliate"}
+COMPLIANCE_COMPUTED = {"ai_label_required", "ai_label_reason", "publish_mode", "checks"}
+CREATIVE_DEF = {"A": "format_a", "B": "format_b", "C": "format_c"}
+
+
+def format_schema(fmt: str) -> dict:
+    """Full validation schema narrowed to one format (shown to the LLM in the prompt)."""
+    full = load_json(SCHEMA_PATH)
+    sch = copy.deepcopy(full)
+    props = sch["properties"]
+    for k in PIPELINE_FIELDS:
+        props.pop(k, None)
+    for k in COMPLIANCE_COMPUTED:
+        props["compliance"]["properties"].pop(k, None)
+    props["creative"] = {"$ref": f"#/$defs/{CREATIVE_DEF[fmt]}"}
+    props["format"] = {"const": fmt}
+    if fmt == "A":
+        props.pop("voiceover"); props.pop("broll")
+    else:
+        sch["required"] = sch["required"] + ["voiceover", "broll"]
+    sch["$defs"] = {k: v for k, v in sch["$defs"].items() if k in (CREATIVE_DEF[fmt], "segment")}
+    return sch
+
+
+_DROP = {"minLength", "maxLength", "pattern", "format", "minItems", "maxItems", "uniqueItems", "minimum",
+         "maximum", "exclusiveMinimum", "exclusiveMaximum", "default", "$schema", "$id", "title"}
+
+
+def strict_schema(fmt: str) -> dict:
+    """Groq strict-mode version: every property required, optional ones nullable, constraints stripped
+    (the local validator still enforces them all)."""
+    def conv(node, is_props=False):
+        if isinstance(node, list):
+            return [conv(n) for n in node]
+        if not isinstance(node, dict):
+            return node
+        if is_props or node is None:  # a properties/$defs map: keys are names, not keywords
+            return {k: conv(v) for k, v in node.items()}
+        node = {k: conv(v, k in ("properties", "$defs")) for k, v in node.items() if k not in _DROP}
+        if "const" in node:
+            node["enum"] = [node.pop("const")]
+            node.setdefault("type", "string" if isinstance(node["enum"][0], str) else "number")
+        if node.get("type") == "object" or "properties" in node:
+            node["type"] = "object"
+            node["additionalProperties"] = False
+            req = set(node.get("required", []))
+            for name, sub in node.get("properties", {}).items():
+                if name not in req and "$ref" not in sub:
+                    t = sub.get("type")
+                    if isinstance(t, str):
+                        sub["type"] = [t, "null"]
+                    elif "enum" in sub:
+                        sub["enum"] = sub["enum"] + [None]
+            node["required"] = list(node.get("properties", {}).keys())
+        return node
+    return conv(format_schema(fmt))
+
+
+def repair(p: dict, fmt: str) -> dict:
+    """Deterministic fixes for mechanical slips, so LLM retries are spent on real content problems."""
+    def strip_nulls(x):
+        if isinstance(x, dict):
+            return {k: strip_nulls(v) for k, v in x.items() if v is not None}
+        if isinstance(x, list):
+            return [strip_nulls(v) for v in x]
+        return x
+    p = strip_nulls(p)
+    c = p.get("creative", {})
+    if fmt == "A":
+        p.pop("voiceover", None); p.pop("broll", None)
+        c["kind"], c["badge_text"] = "breakdown_card", "ACT LIKE MONEY"
+    else:
+        c["kind"] = "lifestyle_broll_reel" if fmt == "B" else "countdown_reel"
+        segs = c.get("segments") or []
+        if segs:
+            t = 0.0
+            for s in segs:  # make contiguous from 0 (zero dead air), keep each beat's length
+                dur = max(0.5, float(s.get("t_end", 0)) - float(s.get("t_start", 0)))
+                s["t_start"], s["t_end"] = round(t, 2), round(t + dur, 2)
+                t += dur
+            c["target_duration_s"] = segs[-1]["t_end"]
+            vo = p.setdefault("voiceover", {})
+            vo["script_full"] = " ".join(s["voiceover"].strip() for s in segs)
+            vo.setdefault("engine", "edge-tts")
+            vo["speed"] = min(1.03, max(0.98, float(vo.get("speed", 1.0))))
+            br = p.setdefault("broll", {})
+            br["queries"] = list(dict.fromkeys(s["broll_query"] for s in segs))[:12]
+            br["orientation"] = "portrait"
+    cap = p.get("caption", {})
+    call = cap.get("first_comment_callout", "")
+    if call and call[:30] not in cap.get("body", ""):
+        dp = cap.get("discussion_prompt", "")
+        body = cap.get("body", "")
+        cap["body"] = body.replace(dp, call + "\n\n" + dp) if dp and dp in body else body.rstrip() + "\n\n" + call
+    p["hashtags"] = ["#" + h.lstrip("#").replace(" ", "") for h in p.get("hashtags", [])][:5]
+    return p
+
+
 # ------------------------------------------------------------------ prompts
 def build_prompts(fmt: str, day: date, research_brief: str, cfg: dict) -> tuple[str, str, dict]:
     cat, region, cur = pick_pain_and_region(fmt, day)
     opt = _read(OPTIMIZATION, {})
     hooks = recent_hooks(cfg["compliance"]["history_days_for_similarity"], day)
     slot = cfg["daily_slots"][fmt]["slot"]
-    schema_text = json.dumps(load_json(SCHEMA_PATH), separators=(",", ":"))
+    schema_text = json.dumps(format_schema(fmt), separators=(",", ":"))
     fill = {
         "date": day.isoformat(), "slot": slot, "region_focus": region, "currency": cur,
         "pain_category": cat, "research_brief": research_brief or "(no fresh research today: use evergreen pains for this category)",
@@ -140,7 +239,8 @@ def generate(fmt: str, day: date, research_brief: str = "", offline: Path | None
             if offline:
                 raw, prov = json.loads(Path(offline).read_text(encoding="utf-8")), "offline"
             else:
-                raw, prov = chat_json(system, user + feedback, cfg["llm"])
+                raw, prov = chat_json(system, user + feedback, cfg["llm"], strict_schema=strict_schema(fmt))
+                raw = repair(raw, fmt)
         except LLMError as exc:
             log.append(f"attempt {i + 1}: {exc}")
             break
