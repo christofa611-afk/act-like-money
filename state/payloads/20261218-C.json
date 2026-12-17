@@ -4,210 +4,210 @@
   "publish_date": "2026-12-18",
   "slot": "evening",
   "pain_point": {
-    "category": "debt_payoff",
-    "audience_segment": "Single-income families in the US carrying card balances and living payday to payday",
-    "statement": "You pay every bill on time, yet the card balances never go down and fees keep showing up.",
-    "real_world_scenario": "A $35 overdraft fee hits two days before payday because a forgotten $12.99 subscription renewed.",
+    "category": "low_income_budgeting",
+    "audience_segment": "single income households trying to get out of the paycheck‑to‑paycheck cycle",
+    "statement": "You’re stuck paying the rent on the 1st, then scrambling to buy groceries, and still have no savings.",
+    "real_world_scenario": "At the grocery checkout, you notice the price of milk has jumped, and your paycheck is just enough to cover the essentials.",
     "region_focus": [
       "US"
     ]
   },
   "solution": {
-    "summary": "Find and plug the five small leaks that quietly drain a single-income budget, one fix per paycheck.",
+    "summary": "Stop the paycheck‑to‑paycheck loop by tightening your spending and building a small emergency buffer.",
     "steps": [
       {
-        "action": "Target",
-        "detail": "Target the card with the highest interest rate with every spare dollar while paying minimums on the rest."
+        "action": "Switch",
+        "detail": "to generic store brands and save about $50 a month."
       },
       {
-        "action": "Cancel",
-        "detail": "Cancel subscriptions you haven't used in the last two statements."
+        "action": "Plan",
+        "detail": "a $20 weekly meal plan to cut $80 a month."
       },
       {
-        "action": "Stop",
-        "detail": "Stop opening new buy now, pay later plans until existing ones are paid."
+        "action": "Automate",
+        "detail": "$50 from each paycheck into savings – $100 a month."
       },
       {
-        "action": "Build",
-        "detail": "Build a $500 starter emergency fund so surprises stop going on cards."
+        "action": "Track",
+        "detail": "expenses with a free app to spot $30 a month in waste."
       },
       {
-        "action": "Turn off",
-        "detail": "Turn off overdraft coverage and set a low-balance text alert in your banking app."
+        "action": "Use",
+        "detail": "cashback apps for an extra $20 a month."
       }
     ],
     "realistic_math": {
       "currency": "USD",
       "line_items": [
         {
-          "label": "Unused subscriptions cancelled",
-          "amount": 32
+          "label": "Generic brands",
+          "amount": 50
         },
         {
-          "label": "Overdraft fees avoided (avg)",
-          "amount": 30,
-          "highlight": true
+          "label": "Meal plan",
+          "amount": 80
         },
         {
-          "label": "Interest saved by targeting top card",
-          "amount": 18
+          "label": "Automated savings",
+          "amount": 100
         },
         {
-          "label": "BNPL late fees avoided",
-          "amount": 10
+          "label": "Expense tracking",
+          "amount": 30
+        },
+        {
+          "label": "Cashback",
+          "amount": 20
         }
       ],
-      "result_label": "Back in your budget each month",
-      "result_amount": 90,
-      "assumptions": "Typical household with 3 subscriptions, one overdraft fee a month, $3,000 across two cards, two BNPL plans."
+      "result_label": "Monthly Savings",
+      "result_amount": 280,
+      "assumptions": "Take‑home pay $2000, grocery $400, savings goals as listed."
     },
-    "timeframe": "One fix per paycheck over the next 5 paychecks",
-    "educational_disclaimer": "Illustrative example for educational purposes only, not financial advice. Your numbers will differ."
+    "timeframe": "Start this week and see savings in the next month.",
+    "educational_disclaimer": "I’m not a financial advisor. This is general educational info."
   },
   "hook": {
-    "text_overlay": "5 Money Traps Keeping Single-Income Families Broke in 2026",
-    "open_loop_first_3s": "On one income, these quietly eat your paycheck. Number one is the sneakiest.",
-    "pattern_interrupt_visual": "Black pill header slams in at 0.4s over a fast push-in on a grocery receipt"
+    "text_overlay": "5 Money Myths Keeping Your Budget in the Red",
+    "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
+    "pattern_interrupt_visual": "Number 5 slams onto the screen"
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Money Traps Keeping Single-Income Families Broke in 2026",
+    "header_pill": "5 Money Myths Keeping Your Budget in the Red",
     "countdown": [
       {
         "n": 5,
-        "trap_or_myth": "Paying minimums on every card",
-        "realistic_fix": "Pay minimums on all, then every spare dollar to the highest-rate card"
+        "trap_or_myth": "The ‘I’ll buy the name brand’ myth",
+        "realistic_fix": "Swap to store brands and save about $50 a month."
       },
       {
         "n": 4,
-        "trap_or_myth": "Forgotten subscriptions",
-        "realistic_fix": "Check your last two statements and cancel anything you didn't use"
+        "trap_or_myth": "The ‘I’ll eat out to save time’ myth",
+        "realistic_fix": "Plan a $20 weekly meal plan and cut $80 a month."
       },
       {
         "n": 3,
-        "trap_or_myth": "Buy now, pay later stacking",
-        "realistic_fix": "No new plans until current ones are paid off"
+        "trap_or_myth": "The ‘I’ll skip savings until I have a cushion’ myth",
+        "realistic_fix": "Automate $50 from each paycheck into savings – $100 a month."
       },
       {
         "n": 2,
-        "trap_or_myth": "No buffer, so surprises go on a card",
-        "realistic_fix": "Build a $500 starter fund before extra debt payments"
+        "trap_or_myth": "The ‘I’ll track expenses in my head’ myth",
+        "realistic_fix": "Use a free app to spot $30 a month in waste."
       },
       {
         "n": 1,
-        "trap_or_myth": "Overdraft fees",
-        "realistic_fix": "Turn off overdraft coverage and set a low-balance text alert today"
+        "trap_or_myth": "The ‘I’ll ignore small credit card fees’ myth",
+        "realistic_fix": "Switch to a no‑fee credit card and save $20 a month."
       }
     ],
-    "end_payoff": "Save this for payday and fix one trap per paycheck.",
-    "target_duration_s": 39.0,
+    "end_payoff": "Save this for payday and tick off one fix per paycheck. By next month, you could have $280 extra in your pocket.",
+    "target_duration_s": 31.5,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Five traps. Number one hurts.",
-        "on_screen_text": "5 TRAPS",
-        "broll_query": "grocery receipt close"
+        "voiceover": "5 Money Myths Keeping Your Budget in the Red",
+        "on_screen_text": "5 Money Myths Keeping Your Budget in the Red",
+        "broll_query": "busy grocery checkout"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.5,
-        "voiceover": "On one income, these quietly eat your paycheck. Number one is the sneakiest.",
-        "on_screen_text": "#1 is the sneakiest",
-        "broll_query": "woman grocery aisle evening"
+        "t_end": 7.5,
+        "voiceover": "5. The ‘I’ll buy the name brand’ myth. Fix: swap to store brands and save about $50 a month.",
+        "on_screen_text": "5. Name brand myth – save $50",
+        "broll_query": "generic brand groceries"
       },
       {
-        "t_start": 6.5,
-        "t_end": 12.0,
-        "voiceover": "Five. Paying minimums on every card. Pick the highest rate and throw every spare dollar there.",
-        "on_screen_text": "5. Minimums on every card",
-        "broll_query": "credit cards on table"
+        "t_start": 7.5,
+        "t_end": 12.5,
+        "voiceover": "4. The ‘I’ll eat out to save time’ myth. Fix: plan a $20 weekly meal plan and cut $80 a month.",
+        "on_screen_text": "4. Eating out myth – save $80",
+        "broll_query": "meal prep at home"
       },
       {
-        "t_start": 12.0,
+        "t_start": 12.5,
         "t_end": 17.5,
-        "voiceover": "Four. Forgotten subscriptions. Check your last two statements and cancel anything you didn't use.",
-        "on_screen_text": "4. Forgotten subscriptions",
-        "broll_query": "person scrolling phone couch"
+        "voiceover": "3. The ‘I’ll skip savings until I have a cushion’ myth. Fix: automate $50 from each paycheck into savings. That's $100 a month.",
+        "on_screen_text": "3. No savings myth – add $100",
+        "broll_query": "bank app auto transfer"
       },
       {
         "t_start": 17.5,
-        "t_end": 23.0,
-        "voiceover": "Three. Buy now, pay later stacking. Four small plans can equal one big monthly bill.",
-        "on_screen_text": "3. BNPL stacking",
-        "broll_query": "online shopping laptop night"
+        "t_end": 22.5,
+        "voiceover": "2. The ‘I’ll track expenses in my head’ myth. Fix: use a free app to spot $30 a month in waste.",
+        "on_screen_text": "2. Tracking myth – save $30",
+        "broll_query": "phone budgeting app"
       },
       {
-        "t_start": 23.0,
-        "t_end": 28.5,
-        "voiceover": "Two. No buffer, so every surprise goes on a card. Start with a five-hundred-dollar starter fund.",
-        "on_screen_text": "2. No buffer",
-        "broll_query": "car repair garage"
+        "t_start": 22.5,
+        "t_end": 27.5,
+        "voiceover": "1. The ‘I’ll ignore small credit card fees’ myth. Fix: switch to a no‑fee credit card and save $20 a month.",
+        "on_screen_text": "1. Credit card fee myth – save $20",
+        "broll_query": "credit card statement"
       },
       {
-        "t_start": 28.5,
-        "t_end": 34.5,
-        "voiceover": "One. Overdraft fees. Turn off overdraft coverage and set a low-balance text alert today. That alone can save hundreds a year.",
-        "on_screen_text": "1. Overdraft fees",
-        "broll_query": "bank app phone hand"
-      },
-      {
-        "t_start": 34.5,
-        "t_end": 39.0,
-        "voiceover": "Save this for payday and fix one trap per paycheck.",
-        "on_screen_text": "Save this for payday",
-        "broll_query": "evening patio string lights"
+        "t_start": 27.5,
+        "t_end": 31.5,
+        "voiceover": "Save this for payday and tick off one fix per paycheck. By next month, you could have $280 extra in your pocket.",
+        "on_screen_text": "Payoff – save $280",
+        "broll_query": "cashback app"
       }
     ]
   },
-  "voiceover": {
-    "engine": "edge-tts",
-    "voice": "en-US-AndrewMultilingualNeural",
-    "speed": 1.02,
-    "script_full": "Five traps. Number one hurts. On one income, these quietly eat your paycheck. Number one is the sneakiest. Five. Paying minimums on every card. Pick the highest rate and throw every spare dollar there. Four. Forgotten subscriptions. Check your last two statements and cancel anything you didn't use. Three. Buy now, pay later stacking. Four small plans can equal one big monthly bill. Two. No buffer, so every surprise goes on a card. Start with a five-hundred-dollar starter fund. One. Overdraft fees. Turn off overdraft coverage and set a low-balance text alert today. That alone can save hundreds a year. Save this for payday and fix one trap per paycheck."
-  },
-  "broll": {
-    "queries": [
-      "grocery receipt close",
-      "woman grocery aisle evening",
-      "credit cards on table",
-      "person scrolling phone couch",
-      "online shopping laptop night",
-      "car repair garage",
-      "bank app phone hand",
-      "evening patio string lights"
-    ],
-    "orientation": "portrait"
-  },
   "caption": {
-    "body": "5 money traps keeping single-income families broke in 2026:\n\n5. Paying minimums on every card. Send every spare dollar to the highest-rate card.\n4. Forgotten subscriptions. Check two statements, cancel what you didn't use.\n3. Buy now, pay later stacking. No new plans until the current ones are done.\n2. No buffer. Build a $500 starter fund first.\n1. Overdraft fees. Turn off overdraft coverage and add a low-balance alert.\n\nTogether that can put roughly $90 a month back in a typical budget. Fix one per paycheck.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these five has cost you the most this year?\n\nEducational example only, not financial advice.",
-    "discussion_prompt": "Which of these five has cost you the most this year?",
+    "body": "Stuck paying rent and still no savings? Here are 5 myths that keep you in the red and how to fix them. Save this for payday and tick off one fix per paycheck.\n5. Name brand myth – save $50\n4. Eating out myth – save $80\n3. No savings myth – add $100\n2. Tracking myth – save $30\n1. Credit card fee myth – save $20\n\nWorking on the income side too? A beginner guide is linked in the first comment below.",
+    "discussion_prompt": "Which of these fixes would you try first on your next paycheck?",
     "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
   "hashtags": [
-    "#DebtFree",
-    "#SingleIncome",
-    "#PersonalFinance",
-    "#MoneyTips"
+    "#MoneyMyths",
+    "#BudgetingTips",
+    "#PaycheckToPaycheck"
   ],
   "seo": {
-    "primary_keyword": "money traps single income",
+    "primary_keyword": "money myths",
     "secondary_keywords": [
-      "overdraft fees",
-      "buy now pay later debt",
-      "pay off credit card",
-      "cancel subscriptions"
+      "budgeting tips",
+      "paycheck to paycheck",
+      "low income budgeting"
     ],
-    "alt_text": "Countdown reel with a black header pill listing five money traps for single-income families and the fix for each, over everyday footage."
+    "alt_text": "A countdown reel showing 5 money myths and realistic fixes for single‑income households."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "5 Money Myths Keeping Your Budget in the Red 5. The ‘I’ll buy the name brand’ myth. Fix: swap to store brands and save about $50 a month. 4. The ‘I’ll eat out to save time’ myth. Fix: plan a $20 weekly meal plan and cut $80 a month. 3. The ‘I’ll skip savings until I have a cushion’ myth. Fix: automate $50 from each paycheck into savings. That's $100 a month. 2. The ‘I’ll track expenses in my head’ myth. Fix: use a free app to spot $30 a month in waste. 1. The ‘I’ll ignore small credit card fees’ myth. Fix: switch to a no‑fee credit card and save $20 a month. Save this for payday and tick off one fix per paycheck. By next month, you could have $280 extra in your pocket."
+  },
+  "broll": {
+    "queries": [
+      "busy grocery checkout",
+      "generic brand groceries",
+      "meal prep at home",
+      "bank app auto transfer",
+      "phone budgeting app",
+      "credit card statement",
+      "cashback app"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Countdown built around fee and interest leaks specific to one-income households",
-      "custom_math": "Monthly leak total of about $90 from four itemised fixes",
-      "dynamic_editing": "New clip per item, big number slams, kinetic captions, header pill held throughout",
-      "distinct_value": "Each trap gets a concrete fix and a one-fix-per-paycheck plan"
+      "original_framing": "Vertical stock footage of everyday shopping and budgeting scenes",
+      "custom_math": "Monthly savings added from each fix",
+      "dynamic_editing": "Smooth transitions and number overlays",
+      "distinct_value": "Clear, realistic steps for low‑income households"
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -415,32 +415,27 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -461,12 +456,18 @@
     ]
   },
   "post_id": "20261218-C",
-  "_source": "fallback:sample_format_c.json",
+  "_warnings": [
+    "[pace_words_per_second] segment 2 pace 4.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.6 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 4.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 4.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 5.5 words/s is outside natural range"
+  ],
   "affiliate": {
     "product_id": "online_money",
     "url": "https://selar.com/8c0n588438",
     "match_type": "bridge",
-    "score": 0.45,
+    "score": 0.5,
     "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }

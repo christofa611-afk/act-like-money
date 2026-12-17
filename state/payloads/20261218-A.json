@@ -5,27 +5,23 @@
   "slot": "morning",
   "pain_point": {
     "category": "low_income_budgeting",
-    "audience_segment": "Single‑income adults living paycheck‑to‑paycheck in Singapore.",
-    "statement": "My salary disappears the minute rent and bills hit, and I’m left with nothing for anything else.",
-    "real_world_scenario": "You’ve just seen your $2,200 net salary hit your account, then the rent reminder pops up for $800 and the grocery list is already on your phone.",
+    "audience_segment": "Single‑income adults living paycheck‑to‑paycheck in Singapore",
+    "statement": "My S$2,800 salary disappears before the rent is even due and I’m left with nothing for emergencies.",
+    "real_world_scenario": "Payday hits, you grab groceries, then the rent bill email hits your inbox on the 1st and you realize there’s no cash left for anything else.",
     "region_focus": [
       "SG"
     ]
   },
   "solution": {
-    "summary": "A simple line‑item budget reveals where the money goes and how a few tiny switches can free $600 each month for savings or debt.",
+    "summary": "By trimming food and transport you can free up S$100 this month, leaving a S$480 buffer for savings.",
     "steps": [
       {
-        "action": "Plan",
-        "detail": "Create a weekly grocery list, shop with cash only and keep food spend under $100 / week."
+        "action": "Track",
+        "detail": "Log every food and transport expense in a free budgeting app for three days to see where the leaks are."
       },
       {
-        "action": "Switch",
-        "detail": "Move to a $30/month prepaid mobile plan; you’ll shave $20 off your bill right away."
-      },
-      {
-        "action": "Cap",
-        "detail": "Set a weekly transport budget of $35 and use EZ‑Link auto‑top‑up caps to stop overspending."
+        "action": "Swap",
+        "detail": "Replace one daily kopi‑o with a home‑brew; that saves roughly S$5 per day, about S$35 a week."
       }
     ],
     "realistic_math": {
@@ -33,90 +29,89 @@
       "line_items": [
         {
           "label": "Take‑home pay",
-          "amount": 2200,
-          "highlight": false
+          "amount": 2800
         },
         {
-          "label": "Rent (HDB 2‑BR)",
-          "amount": -800,
-          "highlight": true,
-          "note": "Tier‑2 area"
+          "label": "Rent (HDB 3‑room)",
+          "amount": -1200,
+          "highlight": true
+        },
+        {
+          "label": "Utilities & internet",
+          "amount": -150
+        },
+        {
+          "label": "Transport (MRT & bus)",
+          "amount": -120
         },
         {
           "label": "Food & groceries",
-          "amount": -400,
-          "highlight": true,
-          "note": "Weekly $100 limit"
-        },
-        {
-          "label": "Transport (MRT/Bus)",
-          "amount": -150,
-          "highlight": false
-        },
-        {
-          "label": "Utilities",
-          "amount": -100,
-          "highlight": false
+          "amount": -600,
+          "highlight": true
         },
         {
           "label": "Phone plan",
-          "amount": -50,
-          "highlight": false
+          "amount": -70
+        },
+        {
+          "label": "Insurance",
+          "amount": -80
         },
         {
           "label": "Miscellaneous",
-          "amount": -100,
-          "highlight": false
+          "amount": -100
         }
       ],
       "result_label": "Left for savings",
-      "result_amount": 600,
-      "assumptions": "One adult, no dependents, living in a Tier‑2 HDB, net monthly salary SGD 2,200 after tax."
+      "result_amount": 480,
+      "assumptions": "One adult, renting a 3‑room HDB in a non‑central district, CPF 20% already deducted, paid bi‑weekly, March 2026."
     },
     "timeframe": "This week",
-    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education and you should consider your own circumstances."
+    "educational_disclaimer": "I’m not a licensed financial adviser; this post is for general education only."
   },
   "hook": {
-    "text_overlay": "Your budget, broken down in 6 lines.",
-    "open_loop_first_3s": "Ever wonder why your paycheck disappears before the rent is even due?",
-    "pattern_interrupt_visual": "Zoom on a bold $600 number flashing in gold."
+    "text_overlay": "Your paycheck feels like it disappears",
+    "open_loop_first_3s": "Ever wonder why your S$2,800 salary never seems enough?",
+    "pattern_interrupt_visual": "Zoom on the S$480 leftover number"
   },
   "creative": {
     "kind": "breakdown_card",
-    "headline": "How a $2,200 Single‑Income Budget Holds Up in Singapore 2026",
-    "subheadline": "One adult, no dependents, living in a Tier‑2 HDB, net pay after tax.",
-    "highlight_number": "$600/mo",
-    "actionable_step": "Track every expense this week and cut one habit that costs at least $20.",
+    "headline": "How a S$2,800 Single‑Income Budget Stretches Through a Singapore Month",
+    "subheadline": "One adult, renting a 3‑room HDB, paid bi‑weekly, CPF already deducted",
+    "highlight_number": "S$480/mo",
+    "actionable_step": "Swap one coffee run for a home‑brew to save S$100 this week",
     "badge_text": "ACT LIKE MONEY"
   },
   "caption": {
-    "body": "You just got your $2,200 salary deposited, but the rent bill hits your inbox and the money’s already gone. \n\nHere’s the breakdown: $2,200 income, -$800 rent, -$400 food, -$150 transport, -$100 utilities, -$50 phone, -$100 misc = $600 left for savings. \n\nStart by writing a weekly grocery list and only spend cash for food – that alone can save $100 a month. Working on the income side too? A beginner guide is linked in the first comment below.",
-    "discussion_prompt": "Which monthly expense feels hardest to trim on a single income?",
+    "body": "You just got paid S$2,800 and the rent notice lands on the 1st – the money’s gone before you can even think about an emergency fund. Here’s the math: after S$1,200 rent, S$150 utilities, S$120 transport, S$600 food, S$70 phone, S$80 insurance and S$100 misc, you’re left with S$480. That’s a modest cushion you can actually build if you cut a daily coffee and track food spend. Start by swapping one kopi‑o for a home‑brew and log every food purchase for three days to spot waste. Full step‑by‑step toolkit linked in the first comment below. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels hardest to cut on a single income?",
+    "discussion_prompt": "Which monthly expense feels hardest to cut on a single income?",
     "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
   "hashtags": [
     "#PersonalFinance",
     "#SingleIncome",
     "#BudgetingTips",
-    "#SGMoney"
+    "#Singapore",
+    "#PaycheckToPaycheck"
   ],
   "seo": {
-    "primary_keyword": "low income budgeting Singapore",
+    "primary_keyword": "Singapore single income budgeting",
     "secondary_keywords": [
-      "budget breakdown",
-      "monthly savings",
-      "SG personal finance"
+      "budgeting tips Singapore",
+      "low income budgeting",
+      "emergency savings SG",
+      "paycheck to paycheck"
     ],
-    "alt_text": "Typography card showing a Singapore budget: $2,200 income, expenses listed, $600 left for savings highlighted in gold."
+    "alt_text": "Breakdown card showing a S$2,800 single‑income Singapore budget: income, rent, utilities, transport, food, phone, insurance, misc and a S$480 monthly savings result."
   },
   "compliance": {
     "visual_type": "typography_only",
     "voice_type": "none",
     "meaningful_enhancement": {
-      "original_framing": "We framed the pain as the paycheck vanishing before rent, then showed a simple line‑item math.",
-      "custom_math": "Income 2200 minus summed expenses 1600 equals 600 left, all numbers in SGD.",
-      "dynamic_editing": "Gold highlight on rent, food, and the $600 result, with a quick number slam at 2 seconds.",
-      "distinct_value": "Shows that even a low‑income earner can free $600 a month with tiny habit tweaks."
+      "original_framing": "Shows a realistic Singapore single‑income budget with a clear leftover number.",
+      "custom_math": "Income 2800 minus summed expenses 2320 equals 480, matching the highlighted savings figure.",
+      "dynamic_editing": "Zoom on the S$480 result and highlight rent and food lines in gold for visual emphasis.",
+      "distinct_value": "Provides a concrete, doable weekly habit that instantly frees up cash for savings."
     },
     "ai_label_required": false,
     "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",

@@ -4,167 +4,194 @@
   "publish_date": "2026-12-18",
   "slot": "midday",
   "pain_point": {
-    "category": "starting_over_40plus",
-    "audience_segment": "Adults aged 40 to 50 restarting savings from zero after divorce, job loss or debt",
-    "statement": "You're 42, you have nothing saved, and every money video makes it sound like you're already too late.",
-    "real_world_scenario": "Payday lands on Friday, the rent and bills go out by Monday, and there's never a moment where saving feels possible.",
+    "category": "income_gap_side_income",
+    "audience_segment": "single‑income households living paycheck to paycheck in NZ",
+    "statement": "I’m barely covering rent and then the electricity bill shows up and I’m left with nothing.",
+    "real_world_scenario": "Payday hits, rent is paid, then the electricity bill arrives and your bank balance goes negative.",
     "region_focus": [
-      "US",
-      "CA"
+      "NZ"
     ]
   },
   "solution": {
-    "summary": "Automate a fixed $150 transfer the morning after every bi-weekly payday into a high-yield savings account.",
+    "summary": "Turn unused items into a $150 side‑income this week and plug the bill gap.",
     "steps": [
       {
-        "action": "Pick",
-        "detail": "Pick a number you can move every payday without borrowing it back. $150 is the example; $50 still counts."
+        "action": "List",
+        "detail": "Identify three unused items around your home – old phone, books, or sports gear."
       },
       {
-        "action": "Open",
-        "detail": "Open a separate high-yield savings account at a different bank from your checking account."
+        "action": "Sell",
+        "detail": "Post them on Trade Me with a modest price (~$50 each) and arrange quick shipping."
       },
       {
-        "action": "Schedule",
-        "detail": "Schedule the transfer for the morning after payday so it leaves before you start spending."
+        "action": "Save",
+        "detail": "Transfer the $150 you earn into a separate savings account for future bills."
       }
     ],
     "realistic_math": {
-      "currency": "USD",
+      "currency": "NZD",
       "line_items": [
         {
-          "label": "Saved per paycheck",
+          "label": "Take‑home pay",
+          "amount": 2000
+        },
+        {
+          "label": "Rent",
+          "amount": -900
+        },
+        {
+          "label": "Utilities",
+          "amount": -200
+        },
+        {
+          "label": "Groceries",
+          "amount": -300
+        },
+        {
+          "label": "Transport",
+          "amount": -150
+        },
+        {
+          "label": "Phone",
+          "amount": -50
+        },
+        {
+          "label": "Electricity bill",
+          "amount": -250
+        },
+        {
+          "label": "Side income (selling)",
           "amount": 150
-        },
-        {
-          "label": "Paychecks a year (bi-weekly)",
-          "amount": 26
-        },
-        {
-          "label": "Saved in year one",
-          "amount": 3900,
-          "highlight": true
-        },
-        {
-          "label": "Approx. interest at ~4% APY",
-          "amount": 78
         }
       ],
-      "result_label": "Year-one cushion",
-      "result_amount": 3978,
-      "assumptions": "Bi-weekly pay, $150 per paycheck, savings rate around 4% APY (rates vary and can change), interest estimated on the average balance."
+      "result_label": "Net after side income",
+      "result_amount": 300,
+      "assumptions": "Assumes average NZ take‑home pay $2000, typical monthly costs, and $50 per sold item."
     },
-    "timeframe": "First transfer this payday; about $4,000 in 12 months",
-    "educational_disclaimer": "Illustrative example for educational purposes only, not financial advice. Rates and your numbers will differ."
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a financial adviser. This is general education and not personalized advice."
   },
   "hook": {
-    "text_overlay": "Forty-two. Zero saved. Here's the number that matters.",
-    "open_loop_first_3s": "There's one number that matters more than your age, and it isn't your salary.",
-    "pattern_interrupt_visual": "Hard cut at 1.2s from dark kitchen to bright morning coffee with a zoom punch on the text"
+    "text_overlay": "Pull $150 extra each month",
+    "open_loop_first_3s": "Your paycheck covers rent and bills, but the power bill hits and you’re left scrambling for cash.",
+    "pattern_interrupt_visual": "Quick zoom on $150 number popping up"
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
-    "target_duration_s": 34.0,
+    "target_duration_s": 30.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Forty-two, zero saved.",
-        "on_screen_text": "42. Zero saved.",
-        "broll_query": "morning coffee kitchen window"
+        "voiceover": "What if you could pull an extra $150 out of thin air each month?",
+        "on_screen_text": "Pull $150 extra each month",
+        "broll_query": "evening patio lights"
       },
       {
         "t_start": 2.5,
-        "t_end": 7.5,
-        "voiceover": "If that's you, there's one number that matters more than your age, and it isn't your salary.",
-        "on_screen_text": "It's not your salary",
-        "broll_query": "woman walking city evening"
+        "t_end": 6.0,
+        "voiceover": "Your paycheck covers rent and bills, but the power bill hits and you’re left scrambling for cash.",
+        "on_screen_text": "Bills drain my paycheck",
+        "broll_query": "grocery aisle evening"
       },
       {
-        "t_start": 7.5,
-        "t_end": 12.5,
-        "voiceover": "It's what you can move on payday before you see it. Even a hundred and fifty dollars.",
-        "on_screen_text": "$150 per payday",
-        "broll_query": "person laptop budgeting desk"
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "Step one: list three things you never use – old tech, books, or sports gear.",
+        "on_screen_text": "List 3 unused items",
+        "broll_query": "living room shelf"
       },
       {
-        "t_start": 12.5,
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "Step two: list them on Trade Me, price them modestly, and ship within a week.",
+        "on_screen_text": "Sell on Trade Me",
+        "broll_query": "computer desk"
+      },
+      {
+        "t_start": 14.0,
         "t_end": 18.0,
-        "voiceover": "A hundred and fifty every two weeks is thirty-nine hundred a year, before any interest.",
-        "on_screen_text": "= $3,900 a year",
-        "broll_query": "calendar notebook desk"
+        "voiceover": "If each item nets $50, that’s $150 extra, covering your electricity bill without touching savings.",
+        "on_screen_text": "$150 extra cash",
+        "broll_query": "coffee shop morning"
       },
       {
         "t_start": 18.0,
-        "t_end": 23.5,
-        "voiceover": "Put it in a high-yield savings account at around four percent and year one ends near four thousand.",
-        "on_screen_text": "~$3,978 after year one",
-        "broll_query": "evening patio string lights"
+        "t_end": 22.0,
+        "voiceover": "Step three: set that $150 aside in a separate savings account for emergencies.",
+        "on_screen_text": "Move $150 to savings",
+        "broll_query": "desk budgeting"
       },
       {
-        "t_start": 23.5,
-        "t_end": 29.0,
-        "voiceover": "Set the transfer for the morning after payday, so the decision is already made for you.",
-        "on_screen_text": "Automate it. Morning after payday.",
-        "broll_query": "phone on table morning light"
+        "t_start": 22.0,
+        "t_end": 26.0,
+        "voiceover": "Do it this week: gather items, snap photos, post listings, and watch the money land.",
+        "on_screen_text": "Do it this week",
+        "broll_query": "bus stop morning"
       },
       {
-        "t_start": 29.0,
-        "t_end": 34.0,
-        "voiceover": "Starting at forty-two isn't too late. It's the first brick, and you laid it yourself.",
-        "on_screen_text": "Not too late. First brick.",
-        "broll_query": "sunrise city skyline"
+        "t_start": 26.0,
+        "t_end": 30.0,
+        "voiceover": "You’ve turned clutter into cash and built a buffer for the next bill.",
+        "on_screen_text": "Clutter to cash buffer",
+        "broll_query": "laundry room"
       }
     ],
-    "end_payoff": "Set one automatic transfer for the morning after your next payday."
+    "end_payoff": "Clutter to cash buffer"
+  },
+  "caption": {
+    "body": "Payday comes, rent is paid, then the electricity bill hits and your account screams ‘no more’. You don’t need a second job – just turn the stuff you’re not using into cash. List three unused items, sell them on Trade Me for about $50 each, and park the $150 you earn into a separate savings account. It’s a quick, zero‑cost side hustle that plugs the gap and builds a buffer.\n\nFull step-by-step toolkit linked in the first comment below. 💡\n\nWhich monthly expense feels hardest to cover on one income right now?",
+    "discussion_prompt": "Which monthly expense feels hardest to cover on one income right now?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": [
+    "#SideHustle",
+    "#NZBudget",
+    "#CashFlow"
+  ],
+  "seo": {
+    "primary_keyword": "side income NZ",
+    "secondary_keywords": [
+      "extra cash",
+      "selling unused items",
+      "budget gap"
+    ],
+    "alt_text": "Stock footage of evening patio lights, grocery aisle, living room shelf, computer desk, coffee shop, budgeting desk, bus stop, laundry room illustrating a simple side‑income plan."
   },
   "voiceover": {
     "engine": "edge-tts",
-    "voice": "en-US-AvaMultilingualNeural",
+    "voice": "en-AU-NatashaNeural",
     "speed": 1.0,
-    "script_full": "Forty-two, zero saved. If that's you, there's one number that matters more than your age, and it isn't your salary. It's what you can move on payday before you see it. Even a hundred and fifty dollars. A hundred and fifty every two weeks is thirty-nine hundred a year, before any interest. Put it in a high-yield savings account at around four percent and year one ends near four thousand. Set the transfer for the morning after payday, so the decision is already made for you. Starting at forty-two isn't too late. It's the first brick, and you laid it yourself."
+    "script_full": "What if you could pull an extra $150 out of thin air each month? Your paycheck covers rent and bills, but the power bill hits and you’re left scrambling for cash. Step one: list three things you never use – old tech, books, or sports gear. Step two: list them on Trade Me, price them modestly, and ship within a week. If each item nets $50, that’s $150 extra, covering your electricity bill without touching savings. Step three: set that $150 aside in a separate savings account for emergencies. Do it this week: gather items, snap photos, post listings, and watch the money land. You’ve turned clutter into cash and built a buffer for the next bill."
   },
   "broll": {
     "queries": [
-      "morning coffee kitchen window",
-      "woman walking city evening",
-      "person laptop budgeting desk",
-      "calendar notebook desk",
-      "evening patio string lights",
-      "phone on table morning light",
-      "sunrise city skyline"
+      "evening patio lights",
+      "grocery aisle evening",
+      "living room shelf",
+      "computer desk",
+      "coffee shop morning",
+      "desk budgeting",
+      "bus stop morning",
+      "laundry room"
     ],
-    "orientation": "portrait"
-  },
-  "caption": {
-    "body": "Forty-two and zero saved feels like you've missed the boat. You haven't.\n\nThe number that matters isn't your age or your salary. It's what leaves your account on payday before you can spend it. $150 every two weeks is $3,900 a year. In a high-yield savings account at around 4% (rates vary), that's close to $4,000 after year one.\n\nSet the transfer for the morning after payday and let it run. $50 still counts. Consistency beats the amount.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat amount could you realistically move every payday without borrowing it back?\n\nEducational example only, not financial advice.",
-    "discussion_prompt": "What amount could you realistically move every payday without borrowing it back?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
-  },
-  "hashtags": [
-    "#StartingOver40",
-    "#PersonalFinance",
-    "#EmergencyFund",
-    "#SavingMoney"
-  ],
-  "seo": {
-    "primary_keyword": "starting over financially at 40",
-    "secondary_keywords": [
-      "no savings at 42",
-      "how to start saving",
-      "high yield savings account",
-      "automate savings"
-    ],
-    "alt_text": "Vertical reel of everyday morning and evening scenes with bold text showing $150 per payday adds up to about $3,978 after one year."
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Reframes 'too late at 42' around the one controllable payday number",
-      "custom_math": "Bi-weekly $150 to $3,900 plus ~4% interest worked out on screen",
-      "dynamic_editing": "Cut every beat, zoom punch on hook, kinetic word-by-word captions, number reveals",
-      "distinct_value": "Gives a specific timing habit (morning after payday) rather than generic 'save more' advice"
+      "original_framing": "Framed the side‑income fix as a ‘clutter‑to‑cash’ story that speaks directly to one‑income households.",
+      "custom_math": "Calculated net after side income using realistic NZ wages and typical bills, showing a $300 buffer.",
+      "dynamic_editing": "Fast cuts each beat, kinetic white‑on‑black captions, zoom punch on the $150 figure, and match‑cut to stock clips.",
+      "distinct_value": "Provides a concrete, actionable side‑income method that can be started in a single afternoon without extra capital."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -347,6 +374,11 @@
       },
       {
         "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
         "pass": true,
         "hard": false
       },
@@ -383,12 +415,14 @@
     ]
   },
   "post_id": "20261218-B",
-  "_source": "fallback:sample_format_b.json",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 4.9 words/s is outside natural range"
+  ],
   "affiliate": {
     "product_id": "cash_smasher",
     "url": "https://selar.com/i2wz2l5841",
-    "match_type": "bridge",
-    "score": 0.5,
-    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+    "match_type": "direct",
+    "score": 0.85,
+    "pinned_comment": "As promised, the toolkit: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
   }
 }
