@@ -36,11 +36,34 @@ def enabled() -> bool:
     return bool(os.environ.get("META_PAGE_TOKEN"))
 
 
+_PAGE_TOKEN: str | None = None
+
+
 def _tok() -> str:
+    """Return a Page access token.
+
+    If the secret holds a user token (a common Graph Explorer mix-up), swap it
+    for the Page's own token via GET /{page-id}?fields=access_token, which works
+    when the user is an admin of the Page and granted pages_show_list.
+    """
+    global _PAGE_TOKEN
+    if _PAGE_TOKEN:
+        return _PAGE_TOKEN
     t = os.environ.get("META_PAGE_TOKEN")
     if not t:
         raise GraphError("META_PAGE_TOKEN not set")
-    return t
+    _PAGE_TOKEN = t
+    try:
+        r = requests.get(f"{GRAPH}/{VERSION}/{page_id()}", params={"fields": "access_token", "access_token": t}, timeout=30)
+        pt = r.json().get("access_token") if r.ok else None
+        if pt:
+            _PAGE_TOKEN = pt
+            print("meta_graph: using Page access token")
+        else:
+            print(f"meta_graph: could not fetch Page token ({r.status_code}): {r.text[:200]}")
+    except Exception as exc:  # noqa: BLE001
+        print(f"meta_graph: Page token lookup failed: {exc}")
+    return _PAGE_TOKEN
 
 
 def page_id() -> str:
