@@ -15,7 +15,7 @@ on:
       task:
         description: "What to run"
         type: choice
-        options: [produce, followup, health, seo]
+        options: [produce, followup, health, seo, migrate]
         default: produce
 
 permissions:
@@ -94,7 +94,7 @@ jobs:
           git diff --cached --quiet || git commit -m "state: $(date -u +%F)" && git push || true
 
   followup:
-    if: github.event.schedule == '40 * * * *' || (github.event_name == 'workflow_dispatch' && inputs.task == 'followup')
+    if: github.event.schedule == '40 * * * *' || (github.event_name == 'workflow_dispatch' && (inputs.task == 'followup' || inputs.task == 'migrate'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
@@ -110,13 +110,16 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Move parked Reel drafts onto Facebook (one-off)
+        if: inputs.task == 'migrate'
+        run: python -m alm.migrate_drafts
       - name: Label + first comment on live posts
         run: python -m alm.followup
       - name: Persist state
         run: |
           git config user.name "alm-bot"
           git config user.email "alm-bot@users.noreply.github.com"
-          git add state/followups.json 2>/dev/null || true
+          git add state/followups.json state/migrate.json state/published.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "followups: $(date -u +%FT%H)" && git pull --rebase && git push) || true
 
   heartbeat:
