@@ -41,13 +41,18 @@ def _phrases(titles: list[str]) -> Counter:
 
 def run() -> dict:
     research.TREND_GEOS = TIER_GEOS
-    titles = research.reddit_questions() + research.trends()
-    counts = _phrases(titles)
+    # Phrases come from real questions in finance communities (Trends titles are mostly
+    # news/films, e.g. "end credit scene", so they only count when a finance subreddit agrees)
+    reddit = research.reddit_questions()
+    trend = research.trends()
+    titles = reddit + trend
+    rc, tc = _phrases(reddit), _phrases(trend)
+    counts = {p: n + tc.get(p, 0) for p, n in rc.items() if n >= 2}
     opt = json.loads((STATE / "optimization.json").read_text()) if (STATE / "optimization.json").exists() else {}
     best = [k for k in (opt.get("page_seo_suggestion") or {}).get("keywords", [])]
-    trending = [p for p, _ in counts.most_common(15)]
+    trending = [p for p, _ in sorted(counts.items(), key=lambda kv: -kv[1])[:10]]
     keywords = list(dict.fromkeys(best + trending + EVERGREEN))[:20]
-    tags = ["#" + re.sub(r"[^a-z0-9]", "", k.title().replace(" ", "")) for k in keywords[:12]]
+    tags = ["#" + re.sub(r"[^A-Za-z0-9]", "", k.title()) for k in keywords[:12]]
     out = {
         "month": date.today().strftime("%Y-%m"),
         "markets": TIER_GEOS,
