@@ -54,6 +54,14 @@ def _tok() -> str:
         raise GraphError("META_PAGE_TOKEN not set")
     _PAGE_TOKEN = t
     try:
+        pr = requests.get(f"{GRAPH}/{VERSION}/me/permissions", params={"access_token": t}, timeout=30)
+        if pr.ok:
+            granted = sorted(x["permission"] for x in pr.json().get("data", []) if x.get("status") == "granted")
+            need = {"pages_show_list", "pages_read_engagement", "pages_manage_posts", "pages_manage_engagement"}
+            print(f"meta_graph: token permissions granted={granted} missing={sorted(need - set(granted))}")
+    except Exception:  # noqa: BLE001
+        pass
+    try:
         r = requests.get(f"{GRAPH}/{VERSION}/{page_id()}", params={"fields": "access_token", "access_token": t}, timeout=30)
         pt = r.json().get("access_token") if r.ok else None
         if pt:
