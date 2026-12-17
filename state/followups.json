@@ -5,10 +5,11 @@
     "due_ts": 1797538949,
     "comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results.",
     "label": true,
-    "commented": false,
-    "labelled": false,
-    "attempts": 0,
-    "last_error": "label: 1548319211688701_122097466359590631: HTTP 400 {'message': '(#100) This app does not have the required permission for this endpoint', 'type': 'OAuthException', 'code': 100, 'fbtrace_id': 'A-FwVSdUPfPjjEwX7Iml7-p'} | comment: 1548319211688701_122097466359590631/comments: HTTP 403 {'message': '(#200) You do not have sufficient permissions to perform this action', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AocqDNvaW4MUQ_dSjW4UnRY'}"
+    "commented": true,
+    "labelled": true,
+    "attempts": 1,
+    "last_error": "label: 1548319211688701_122097466359590631: HTTP 400 {'message': '(#100) This app does not have the required permission for this endpoint', 'type': 'OAuthException', 'code': 100, 'fbtrace_id': 'A-FwVSdUPfPjjEwX7Iml7-p'} | comment: 1548319211688701_122097466359590631/comments: HTTP 403 {'message': '(#200) You do not have sufficient permissions to perform this action', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AocqDNvaW4MUQ_dSjW4UnRY'}",
+    "comment_id": "122097466359590631_2262611427665704"
   },
   {
     "post_id": "20261218-A",
