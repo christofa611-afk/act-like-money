@@ -1,0 +1,167 @@
+{
+  "_note": "Product facts read from each public Selar page on 2026-12-17 (seller: Click 47). None of the six is a budgeting or debt product: all are income-side (side income, online business, content creation). The matcher therefore uses 'direct' matches for income pains and honest 'bridge' copy for cost-side pains (budgeting, debt, savings). Edit 'pain_weights' if you add or swap products.",
+  "min_direct_score": 0.6,
+  "rotation": {
+    "max_same_product_per_day": 1,
+    "cooldown_posts": 3,
+    "history_file": "state/affiliate_history.json"
+  },
+  "products": [
+    {
+      "id": "online_money",
+      "url": "https://selar.com/8c0n588438",
+      "title": "Online Money: Practical Guide to Making Money Online & Building New Income Opportunities",
+      "price_usd": 9.17,
+      "angle": "beginner side-income ideas and work-from-home options",
+      "keywords": [
+        "side hustle",
+        "extra income",
+        "second income",
+        "work from home",
+        "income gap",
+        "make more",
+        "earn more"
+      ],
+      "pain_weights": {
+        "income_gap_side_income": 1.0,
+        "irregular_income": 0.6,
+        "paycheck_to_paycheck": 0.55,
+        "single_income_budget": 0.55,
+        "starting_over_40plus": 0.55,
+        "low_income_budgeting": 0.5,
+        "single_parent_costs": 0.5,
+        "rising_living_costs": 0.45,
+        "emergency_savings": 0.45,
+        "debt_payoff": 0.45,
+        "retirement_catchup_40plus": 0.4,
+        "housing_costs": 0.4,
+        "credit_score_repair": 0.3
+      },
+      "comment_blurb": "a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary)"
+    },
+    {
+      "id": "cash_smasher",
+      "url": "https://selar.com/i2wz2l5841",
+      "title": "Cash Smasher Secrets",
+      "price_usd": 9.88,
+      "angle": "building additional income streams and diversifying income",
+      "keywords": [
+        "income streams",
+        "diversify income",
+        "freelancing",
+        "digital products",
+        "affiliate"
+      ],
+      "pain_weights": {
+        "income_gap_side_income": 0.85,
+        "irregular_income": 0.65,
+        "small_business_side_hustle": 0.5,
+        "single_income_budget": 0.5,
+        "paycheck_to_paycheck": 0.5,
+        "starting_over_40plus": 0.5,
+        "low_income_budgeting": 0.45,
+        "emergency_savings": 0.4,
+        "debt_payoff": 0.4,
+        "single_parent_costs": 0.4
+      },
+      "comment_blurb": "a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything"
+    },
+    {
+      "id": "small_business_systems",
+      "url": "https://selar.com/f99y67v70h",
+      "title": "SMALL BUSINESS SYSTEMS: The Complete Business Operating Kit",
+      "price_usd": 29.9,
+      "angle": "templates, trackers and checklists for running a small side business",
+      "keywords": [
+        "small business",
+        "side business",
+        "freelance",
+        "pricing",
+        "tracker",
+        "templates",
+        "self-employed"
+      ],
+      "pain_weights": {
+        "small_business_side_hustle": 1.0,
+        "irregular_income": 0.75,
+        "income_gap_side_income": 0.55,
+        "starting_over_40plus": 0.5
+      },
+      "comment_blurb": "a ready-made kit of templates, pricing worksheets and trackers for anyone running a small side business or freelancing alongside a job"
+    },
+    {
+      "id": "internet_marketing_bible",
+      "url": "https://selar.com/sj6un2sr54",
+      "title": "Internet Marketing Bible: Your Complete Guide to Making Money Online",
+      "price_usd": 18.28,
+      "angle": "marketing basics for people selling a product or service online",
+      "keywords": [
+        "marketing",
+        "customers",
+        "online business",
+        "sell online",
+        "social media"
+      ],
+      "pain_weights": {
+        "small_business_side_hustle": 0.8,
+        "income_gap_side_income": 0.5,
+        "content_creator_income": 0.5,
+        "starting_over_40plus": 0.4
+      },
+      "comment_blurb": "a 105-page guide to the marketing side of an online side business: finding customers and keeping them"
+    },
+    {
+      "id": "youtube_success_blueprint",
+      "url": "https://selar.com/91j893378q",
+      "title": "THE YOUTUBE SUCCESS BLUEPRINT: 90-Day Creator System",
+      "price_usd": 36.62,
+      "angle": "starting and growing a YouTube channel as a long-term income project",
+      "keywords": [
+        "youtube",
+        "creator",
+        "channel",
+        "content",
+        "videos"
+      ],
+      "pain_weights": {
+        "content_creator_income": 1.0,
+        "income_gap_side_income": 0.4,
+        "starting_over_40plus": 0.35
+      },
+      "comment_blurb": "a 90-day step-by-step plan for starting a YouTube channel as a slow-build side project (realistic timelines, no overnight promises)"
+    },
+    {
+      "id": "video_prompt_pack",
+      "url": "https://selar.com/539497q11t",
+      "title": "The Full Video Creation Prompt Pack (Premium Edition)",
+      "price_usd": 34.85,
+      "angle": "AI prompt workflow for planning and scripting videos faster",
+      "keywords": [
+        "video",
+        "script",
+        "ai prompts",
+        "creator",
+        "content"
+      ],
+      "pain_weights": {
+        "content_creator_income": 0.85,
+        "small_business_side_hustle": 0.35,
+        "income_gap_side_income": 0.3
+      },
+      "comment_blurb": "20 ready-to-use prompts that cut the time it takes to plan and script videos, useful if you're building content around a full-time job"
+    }
+  ],
+  "bridge_templates": [
+    "Cutting costs only goes so far on one income. If you're also looking at the income side, {blurb}: {url}\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
+    "Once the budget is as tight as it can go, the next lever is income. For that step: {blurb}. {url}\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  ],
+  "direct_templates": [
+    "Full step-by-step toolkit for today's post: {blurb}. {url}\n\nAffiliate link: I may earn a small commission at no extra cost to you. Educational only; results vary and nothing is guaranteed.",
+    "As promised, the toolkit: {blurb}. {url}\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
+  ],
+  "_scoring": "score = pain_weights[category] + up to 0.25 keyword bonus. >= min_direct_score -> 'direct' (product genuinely solves the post's pain). Lower -> 'bridge' (honest 'next lever is income' framing). Cost-side pains (budgeting, debt, savings) are deliberately weighted below the direct threshold because none of these products is a budgeting or debt tool.",
+  "caption_callouts": {
+    "direct": "Full step-by-step toolkit linked in the first comment below.",
+    "bridge": "Working on the income side too? A beginner guide is linked in the first comment below."
+  }
+}

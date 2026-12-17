@@ -1,0 +1,9 @@
+# Python 3.12 (kokoro needs <3.13; edge-tts/playwright fine on 3.12)
+jsonschema==4.26.0
+requests>=2.32
+Pillow==13.0.0
+edge-tts==7.4.2
+pytest>=8
+# optional: local Kokoro TTS instead of edge-tts
+# kokoro==0.9.4
+# soundfile

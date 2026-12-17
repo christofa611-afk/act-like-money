@@ -1,0 +1,34 @@
+# Act Like Money: autonomous pain-to-solution Facebook pipeline
+
+Every day this pipeline produces and schedules three posts for the Facebook Page "Act Like Money": 1 Format A breakdown card (1080x1350 PNG) and 2 Reels (Format B lifestyle B-roll, Format C countdown, both 1080x1920). Every post pairs one real financial pain with one realistic fix. It runs on free tiers only, on a GitHub Actions runner, and keeps no local storage.
+
+## Deliverable 1: architecture and MCP stack
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): system diagram (Mermaid), daily run, self-healing, honest automation score, free-tier capacity
+- [docs/MCP_STACK.md](docs/MCP_STACK.md): each verified repo, flags, and exact setup commands
+- [mcp/mcp.json](mcp/mcp.json): MCP client config
+- [.github/workflows/daily.yml](.github/workflows/daily.yml): daily cloud run plus a heartbeat check
+
+## Deliverable 2: master content and prompt engine
+- [schema/content_payload.schema.json](schema/content_payload.schema.json): JSON Schema for every post
+- [prompts/system_master.md](prompts/system_master.md) plus the [Format A](prompts/format_a_breakdown_card.md), [Format B](prompts/format_b_lifestyle_reel.md) and [Format C](prompts/format_c_countdown_reel.md) templates
+- [alm/prompt_engine.py](alm/prompt_engine.py): fills the templates, calls the LLM, validates, retries, and falls back to the evergreen pool when needed
+- [alm/affiliate_matcher.py](alm/affiliate_matcher.py) + [config/affiliates.json](config/affiliates.json): matches each post to one of the 6 Selar links, rotates them, and writes the pinned comment
+- [alm/validator.py](alm/validator.py) + [docs/COMPLIANCE.md](docs/COMPLIANCE.md): Facebook safety gate (AI label, no bait, no links in the post, educational framing)
+- [examples/](examples/): one validated sample payload per format, plus a rendered card
+
+## Other pieces
+`alm/render_card.py` (Format A), `alm/footage.py` (Pexels/Pixabay, 1080p+ floor, sharpness check), `alm/assemble_reel.py` (Edge-TTS, kinetic captions, -14 LUFS, music ducked -24 dB, temp files deleted), `alm/buffer_client.py` (official Buffer API), `alm/analytics.py` (self-optimisation loop), `alm/quality_gate.py` (daily human gate), `run_daily.py` (orchestrator).
+
+## Quick start
+```bash
+pip install -r requirements.txt          # Python 3.12, plus ffmpeg on PATH
+python -m pytest -q tests/               # 13 compliance/matcher tests
+python run_daily.py --offline --stub --dry-run --out out   # full run with no keys
+python -m alm.prompt_engine --format C --print-prompt      # see the exact prompt sent to the LLM
+```
+For the cloud setup (secrets, Buffer IDs, first dry run), see [docs/MCP_STACK.md](docs/MCP_STACK.md#2-setup-commands).
+
+## The 5 minutes a day you still do
+1. Open the two Reel drafts in Buffer, schedule them, then turn on Meta's AI label in Business Suite. Buffer has no AI-label field for Facebook.
+2. Paste the pinned comment from the Quality Gate and pin it. First comments are paid-only on Buffer, and no API can pin a comment.
+3. Watch each Reel once.

@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-18",
+  "slot": "morning",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Single-income household of three in a mid-cost US city, paid twice a month",
+    "statement": "One paycheck of $3,200 has to cover rent, a car, a kid and groceries, and by the 25th the account is empty.",
+    "real_world_scenario": "It's the 24th, the car needs a $300 repair, and the only option left is the credit card that's already at 80% of its limit.",
+    "region_focus": ["US"]
+  },
+  "solution": {
+    "summary": "Give every dollar of the $3,200 a job on payday, including a small sinking fund, so surprises stop landing on the credit card.",
+    "steps": [
+      {"action": "List", "detail": "List your fixed bills by due date and match each one to the paycheck that lands before it."},
+      {"action": "Cap groceries", "detail": "Cap groceries at $520 a month by planning 10 dinners from the store's weekly ad and repeating them."},
+      {"action": "Open a sinking fund", "detail": "Open a separate no-fee savings account and move $140 into it every month for car repairs, school costs and gifts."},
+      {"action": "Automate", "detail": "Automate whatever is left (about $215) into an emergency fund the morning after payday."}
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {"label": "Take-home pay", "amount": 3200},
+        {"label": "Rent", "amount": -1150},
+        {"label": "Utilities + phone", "amount": -210},
+        {"label": "Groceries (capped)", "amount": -520, "highlight": true},
+        {"label": "Car payment + gas", "amount": -385},
+        {"label": "Insurance", "amount": -160},
+        {"label": "Childcare + school", "amount": -240},
+        {"label": "Minimum debt payments", "amount": -180},
+        {"label": "Sinking fund (repairs, gifts)", "amount": -140, "highlight": true}
+      ],
+      "result_label": "Left for emergency fund",
+      "result_amount": 215,
+      "assumptions": "Household of 3, mid-cost US city, $3,200 monthly take-home after tax, paid twice a month, one car."
+    },
+    "timeframe": "Starting this payday; about 6 months to a $1,300 buffer",
+    "educational_disclaimer": "Illustrative example for educational purposes only, not financial advice. Your numbers will differ."
+  },
+  "hook": {
+    "text_overlay": "How a $3,200 Single-Income Budget Actually Survives 2026",
+    "open_loop_first_3s": "The line most budgets skip is the one that keeps this one off the credit card.",
+    "pattern_interrupt_visual": "Gold $215 result number is the brightest element on the card"
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $3,200 Single-Income Budget Actually Survives 2026",
+    "subheadline": "Family of 3, one paycheck, mid-cost US city",
+    "highlight_number": "$215/mo",
+    "actionable_step": "This payday: open a separate account and move $140 into a sinking fund first.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "It's the 24th, the car needs a $300 repair, and the only option left is a credit card that's already nearly maxed. On one income, that's not bad luck. It's a budget with no line for the things that always happen.\n\nHere's how $3,200 can actually cover a family of three: rent $1,150, utilities and phone $210, groceries capped at $520, car $385, insurance $160, childcare $240, minimum debt payments $180. Then the line most budgets skip: $140 a month into a sinking fund for repairs, school costs and gifts. That still leaves about $215 for an emergency fund.\n\nThe habit: move the sinking fund money the morning after payday, before you see it. After a few months the next car repair is just a withdrawal, not a crisis.\n\nFull step-by-step toolkit linked in the first comment below.\n\nWhich monthly expense is hardest to cut on one income right now?\n\nEducational example only, not financial advice. Your numbers will differ.",
+    "discussion_prompt": "Which monthly expense is hardest to cut on one income right now?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": ["#PersonalFinance", "#SingleIncome", "#BudgetingTips", "#PaycheckToPaycheck"],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": ["budget on one income", "3200 a month budget", "sinking fund", "paycheck to paycheck"],
+    "alt_text": "Budget card: $3,200 take-home pay minus rent $1,150, utilities $210, groceries $520, car $385, insurance $160, childcare $240, debt $180 and a $140 sinking fund leaves $215 a month for an emergency fund."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Built around the 24th-of-the-month car repair moment and the missing sinking-fund line",
+      "custom_math": "Itemised $3,200 household budget that reconciles to a $215 surplus",
+      "dynamic_editing": "Custom card layout with gold highlights on the two lines that change behaviour",
+      "distinct_value": "Shows the specific line competitors' budget lists omit and a payday habit to fix it"
+    }
+  }
+}

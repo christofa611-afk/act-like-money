@@ -1,0 +1,58 @@
+{
+  "page_name": "Act Like Money",
+  "timezone": "America/New_York",
+  "daily_slots": {
+    "A": { "slot": "morning", "local_time": "07:30" },
+    "B": { "slot": "midday",  "local_time": "12:15" },
+    "C": { "slot": "evening", "local_time": "19:30" }
+  },
+  "llm": {
+    "_note": "Free tiers only. Tried in order; next provider is used on error/429/invalid JSON. GitHub Models was retired on 2026-07-30, so it is not used.",
+    "providers": [
+      { "name": "groq",   "base_url": "https://api.groq.com/openai/v1", "model": "openai/gpt-oss-120b", "api_key_env": "GROQ_API_KEY", "json_mode": true },
+      { "name": "groq-small", "base_url": "https://api.groq.com/openai/v1", "model": "llama-3.3-70b-versatile", "api_key_env": "GROQ_API_KEY", "json_mode": true },
+      { "name": "gemini", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "model_env": "GEMINI_MODEL", "api_key_env": "GEMINI_API_KEY", "json_mode": true }
+    ],
+    "temperature": 0.8,
+    "max_attempts_per_post": 4
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "voices": ["en-US-AvaMultilingualNeural", "en-US-AndrewMultilingualNeural", "en-GB-SoniaNeural", "en-AU-NatashaNeural"],
+    "speed_min": 0.98,
+    "speed_max": 1.03,
+    "loudness_lufs": -14,
+    "true_peak_db": -1.0,
+    "music_duck_db": -24
+  },
+  "footage": {
+    "min_width": 1080,
+    "min_height": 1920,
+    "allow_landscape_crop_if_height_at_least": 2160,
+    "min_fps": 24,
+    "providers": ["pexels", "pixabay"]
+  },
+  "compliance": {
+    "label_synthetic_narration": true,
+    "_label_note": "true = conservative: any TTS voiceover Reel is staged as a Buffer draft + alert so you toggle Meta's AI label. Set false only if you decide neutral non-impersonating narration is exempt (spec section 5A exemption).",
+    "max_hook_similarity": 0.78,
+    "history_days_for_similarity": 30,
+    "reel_words_per_second_min": 2.2,
+    "reel_words_per_second_max": 3.4,
+    "max_segment_gap_s": 0.25,
+    "pattern_interrupt_max_s": 2.5
+  },
+  "publishing": {
+    "buffer_api_url": "https://api.buffer.com",
+    "buffer_upload_url": "https://uploads.buffer.com/uploads/url",
+    "buffer_first_comment_supported": false,
+    "_first_comment_note": "Buffer's firstComment is not on the Free plan. With false, the pinned comment is sent to you in the daily Quality Gate to paste + pin manually (pinning has no API anyway). Set true on a paid Buffer plan.",
+    "graph_api_version": "v27.0",
+    "use_graph_ai_label_edit": false,
+    "_graph_note": "Graph API v27 reportedly accepts is_ai_generated on POST /{page-post-id} (edit-only). Not verified against Meta's own docs; leave false until you confirm it on your Page."
+  },
+  "alerts": {
+    "channel": "email_or_webhook",
+    "webhook_env": "ALERT_WEBHOOK_URL"
+  }
+}

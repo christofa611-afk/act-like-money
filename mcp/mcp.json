@@ -1,0 +1,57 @@
+{
+  "_comment": "MCP servers for the interactive/agent side (Claude Code, Claude Desktop, Cursor). The unattended daily run lives in GitHub Actions (run_daily.py) and calls the same free APIs directly. Paths marked /ABS/PATH must point to your clones. Every repo below was confirmed to exist on 2026-12-17.",
+  "mcpServers": {
+    "fetch": {
+      "command": "uvx",
+      "args": ["mcp-server-fetch"]
+    },
+    "ddg-search": {
+      "command": "uvx",
+      "args": ["duckduckgo-mcp-server"]
+    },
+    "reddit": {
+      "command": "uvx",
+      "args": ["mcp-server-reddit"]
+    },
+    "youtube-transcript": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/jkawamoto/mcp-youtube-transcript", "mcp-youtube-transcript"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest", "--headless"]
+    },
+    "video-audio-ffmpeg": {
+      "command": "uv",
+      "args": ["--directory", "/ABS/PATH/video-audio-mcp", "run", "server.py"]
+    },
+    "kokoro-tts": {
+      "command": "uv",
+      "args": ["--directory", "/ABS/PATH/kokoro-tts-mcp", "run", "mcp-tts.py"],
+      "env": {
+        "TTS_VOICE": "af_heart",
+        "TTS_SPEED": "1.0",
+        "TTS_LANGUAGE": "en-us",
+        "S3_ENABLED": "false",
+        "MP3_FOLDER": "/ABS/PATH/tmp-mp3"
+      }
+    },
+    "buffer": {
+      "type": "http",
+      "url": "https://mcp.buffer.com/mcp"
+    }
+  },
+  "_optional_not_zero_budget": {
+    "brave-search": {
+      "command": "npx",
+      "args": ["-y", "@brave/brave-search-mcp-server", "--transport", "stdio"],
+      "env": { "BRAVE_API_KEY": "<your key>" },
+      "_note": "Needs a Brave Search API key; DuckDuckGo above is the keyless default."
+    },
+    "comfy-cloud": {
+      "type": "http",
+      "url": "https://cloud.comfy.org/mcp",
+      "_note": "Runs workflows on Comfy Cloud GPUs (account required). Comfy-Org/comfy-mcp and the-code-learner/MCP-video-gen both need a self-hosted ComfyUI with a GPU. Not used by default: real stock footage is sharper and avoids AI-distorted faces/hands."
+    }
+  }
+}

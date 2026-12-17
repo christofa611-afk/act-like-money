@@ -1,0 +1,265 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://actlikemoney.local/schema/content_payload.schema.json",
+  "title": "Act Like Money - Pain-to-Solution Content Payload",
+  "description": "One payload = one scheduled Facebook post (Format A image, Format B reel, or Format C reel). Produced by the LLM, then enriched by the affiliate matcher and the compliance gate.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "format", "publish_date", "slot",
+    "pain_point", "solution", "hook", "creative",
+    "caption", "hashtags", "seo", "compliance"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "post_id": { "type": "string", "description": "Filled by the pipeline: YYYYMMDD-A|B|C" },
+    "format": { "enum": ["A", "B", "C"] },
+    "publish_date": { "type": "string", "format": "date" },
+    "slot": { "enum": ["morning", "midday", "evening"] },
+
+    "pain_point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["category", "audience_segment", "statement", "real_world_scenario", "region_focus"],
+      "properties": {
+        "category": {
+          "enum": [
+            "paycheck_to_paycheck",
+            "single_income_budget",
+            "low_income_budgeting",
+            "debt_payoff",
+            "emergency_savings",
+            "starting_over_40plus",
+            "retirement_catchup_40plus",
+            "rising_living_costs",
+            "housing_costs",
+            "single_parent_costs",
+            "credit_score_repair",
+            "irregular_income",
+            "income_gap_side_income",
+            "small_business_side_hustle",
+            "content_creator_income"
+          ]
+        },
+        "audience_segment": { "type": "string", "minLength": 10, "maxLength": 160 },
+        "statement": { "type": "string", "minLength": 20, "maxLength": 220, "description": "The specific, relatable pain in plain words." },
+        "real_world_scenario": { "type": "string", "minLength": 30, "maxLength": 400, "description": "A concrete everyday moment (payday, grocery checkout, rent due, car repair)." },
+        "region_focus": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "enum": ["US", "CA", "UK", "IE", "EU", "AU", "NZ", "SG", "MY", "PH", "IN", "AE", "GLOBAL"] }
+        }
+      }
+    },
+
+    "solution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "steps", "realistic_math", "timeframe", "educational_disclaimer"],
+      "properties": {
+        "summary": { "type": "string", "minLength": 20, "maxLength": 240 },
+        "steps": {
+          "type": "array", "minItems": 1, "maxItems": 10,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["action", "detail"],
+            "properties": {
+              "action": { "type": "string", "minLength": 4, "maxLength": 90, "description": "Starts with a verb: 'Move', 'Call', 'Set up'..." },
+              "detail": { "type": "string", "minLength": 10, "maxLength": 260 }
+            }
+          }
+        },
+        "realistic_math": {
+          "type": "object", "additionalProperties": false,
+          "required": ["currency", "line_items", "result_label", "result_amount", "assumptions"],
+          "properties": {
+            "currency": { "enum": ["USD", "GBP", "EUR", "AUD", "CAD", "NZD", "SGD"] },
+            "line_items": {
+              "type": "array", "minItems": 2, "maxItems": 12,
+              "items": {
+                "type": "object", "additionalProperties": false,
+                "required": ["label", "amount"],
+                "properties": {
+                  "label": { "type": "string", "minLength": 2, "maxLength": 48 },
+                  "amount": { "type": "number" },
+                  "highlight": { "type": "boolean", "default": false },
+                  "note": { "type": "string", "maxLength": 60 }
+                }
+              }
+            },
+            "result_label": { "type": "string", "minLength": 2, "maxLength": 48 },
+            "result_amount": { "type": "number" },
+            "assumptions": { "type": "string", "minLength": 10, "maxLength": 240 }
+          }
+        },
+        "timeframe": { "type": "string", "minLength": 3, "maxLength": 60 },
+        "educational_disclaimer": { "type": "string", "minLength": 20, "maxLength": 200 }
+      }
+    },
+
+    "hook": {
+      "type": "object", "additionalProperties": false,
+      "required": ["text_overlay", "open_loop_first_3s", "pattern_interrupt_visual"],
+      "properties": {
+        "text_overlay": { "type": "string", "minLength": 10, "maxLength": 90 },
+        "open_loop_first_3s": { "type": "string", "minLength": 10, "maxLength": 140, "description": "Spoken/on-screen curiosity line in the first 3 seconds. Not clickbait: the payoff must be delivered in the post." },
+        "pattern_interrupt_visual": { "type": "string", "minLength": 5, "maxLength": 140, "description": "What changes on screen inside the first 2.5s (cut, zoom punch, number slam)." }
+      }
+    },
+
+    "creative": {
+      "description": "Format-specific body. Exactly one shape, matching 'format'.",
+      "oneOf": [
+        { "$ref": "#/$defs/format_a" },
+        { "$ref": "#/$defs/format_b" },
+        { "$ref": "#/$defs/format_c" }
+      ]
+    },
+
+    "caption": {
+      "type": "object", "additionalProperties": false,
+      "required": ["body", "discussion_prompt", "first_comment_callout"],
+      "properties": {
+        "body": { "type": "string", "minLength": 80, "maxLength": 1800, "description": "NO URLs. Opens with the pain, delivers the fix." },
+        "discussion_prompt": { "type": "string", "minLength": 15, "maxLength": 160, "description": "Genuine value-led question. No engagement bait." },
+        "first_comment_callout": { "type": "string", "minLength": 15, "maxLength": 120, "description": "e.g. 'Full step-by-step toolkit linked in the first comment below.'" }
+      }
+    },
+
+    "hashtags": {
+      "type": "array", "minItems": 3, "maxItems": 5, "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^#[A-Za-z][A-Za-z0-9]{2,39}$" }
+    },
+
+    "seo": {
+      "type": "object", "additionalProperties": false,
+      "required": ["primary_keyword", "secondary_keywords", "alt_text"],
+      "properties": {
+        "primary_keyword": { "type": "string", "minLength": 3, "maxLength": 60 },
+        "secondary_keywords": { "type": "array", "minItems": 2, "maxItems": 6, "items": { "type": "string", "maxLength": 60 } },
+        "alt_text": { "type": "string", "minLength": 20, "maxLength": 250 }
+      }
+    },
+
+    "voiceover": {
+      "type": "object", "additionalProperties": false,
+      "description": "Required for Formats B and C (enforced in validator).",
+      "required": ["engine", "voice", "speed", "script_full"],
+      "properties": {
+        "engine": { "enum": ["edge-tts", "kokoro"] },
+        "voice": { "type": "string", "minLength": 3, "maxLength": 60 },
+        "speed": { "type": "number", "minimum": 0.98, "maximum": 1.03 },
+        "script_full": { "type": "string", "minLength": 60, "maxLength": 1600 }
+      }
+    },
+
+    "broll": {
+      "type": "object", "additionalProperties": false,
+      "description": "Stock footage search plan for B/C. Resolution floor is enforced by the footage selector.",
+      "required": ["queries", "orientation"],
+      "properties": {
+        "queries": { "type": "array", "minItems": 1, "maxItems": 12, "items": { "type": "string", "minLength": 3, "maxLength": 60 } },
+        "orientation": { "const": "portrait" },
+        "avoid": { "type": "array", "items": { "type": "string" }, "default": ["faces close-up", "hands close-up", "text", "logos", "watermark"] }
+      }
+    },
+
+    "affiliate": {
+      "description": "Filled by alm/affiliate_matcher.py, never by the LLM.",
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["product_id", "url", "match_type", "score", "pinned_comment"],
+      "properties": {
+        "product_id": { "type": "string" },
+        "url": { "type": "string", "pattern": "^https://selar\\.com/[a-z0-9]{10}$" },
+        "match_type": { "enum": ["direct", "bridge"] },
+        "score": { "type": "number" },
+        "pinned_comment": { "type": "string", "minLength": 40, "maxLength": 600 }
+      }
+    },
+
+    "compliance": {
+      "type": "object", "additionalProperties": false,
+      "required": ["visual_type", "voice_type", "meaningful_enhancement"],
+      "properties": {
+        "visual_type": { "enum": ["typography_only", "real_stock_broll", "ai_generated_photoreal", "ai_generated_stylized"] },
+        "voice_type": { "enum": ["none", "synthetic_neutral_narration", "synthetic_cloned_or_impersonating", "human_recorded"] },
+        "meaningful_enhancement": {
+          "type": "object", "additionalProperties": false,
+          "required": ["original_framing", "custom_math", "dynamic_editing", "distinct_value"],
+          "properties": {
+            "original_framing": { "type": "string", "minLength": 15, "maxLength": 200 },
+            "custom_math": { "type": "string", "minLength": 10, "maxLength": 200 },
+            "dynamic_editing": { "type": "string", "minLength": 10, "maxLength": 200 },
+            "distinct_value": { "type": "string", "minLength": 15, "maxLength": 200 }
+          }
+        },
+        "ai_label_required": { "type": "boolean", "description": "Computed by the validator." },
+        "ai_label_reason": { "type": "string" },
+        "publish_mode": { "enum": ["queue", "draft_for_ai_label"], "description": "Computed by the validator." },
+        "checks": { "type": "array", "items": { "type": "object" } }
+      }
+    }
+  },
+
+  "$defs": {
+    "format_a": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "headline", "subheadline", "highlight_number", "actionable_step", "badge_text"],
+      "properties": {
+        "kind": { "const": "breakdown_card" },
+        "headline": { "type": "string", "minLength": 15, "maxLength": 70, "description": "e.g. 'How a $3,200 Single-Income Budget Actually Survives 2026'" },
+        "subheadline": { "type": "string", "minLength": 10, "maxLength": 90 },
+        "highlight_number": { "type": "string", "minLength": 1, "maxLength": 14, "description": "The gold accent number, e.g. '$412/mo'" },
+        "actionable_step": { "type": "string", "minLength": 15, "maxLength": 110, "description": "Bottom takeaway bar text." },
+        "badge_text": { "const": "ACT LIKE MONEY" }
+      }
+    },
+    "format_b": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "target_duration_s", "segments", "end_payoff"],
+      "properties": {
+        "kind": { "const": "lifestyle_broll_reel" },
+        "target_duration_s": { "type": "number", "minimum": 15, "maximum": 60 },
+        "segments": {
+          "type": "array", "minItems": 3, "maxItems": 14,
+          "items": { "$ref": "#/$defs/segment" }
+        },
+        "end_payoff": { "type": "string", "minLength": 10, "maxLength": 120 }
+      }
+    },
+    "format_c": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "header_pill", "countdown", "end_payoff", "target_duration_s", "segments"],
+      "properties": {
+        "kind": { "const": "countdown_reel" },
+        "header_pill": { "type": "string", "minLength": 15, "maxLength": 80, "description": "Black-pill header, e.g. '7 Money Traps Keeping Single-Income Families Broke in 2026'" },
+        "countdown": {
+          "type": "array", "minItems": 3, "maxItems": 10,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "required": ["n", "trap_or_myth", "realistic_fix"],
+            "properties": {
+              "n": { "type": "integer", "minimum": 1, "maximum": 10 },
+              "trap_or_myth": { "type": "string", "minLength": 5, "maxLength": 80 },
+              "realistic_fix": { "type": "string", "minLength": 10, "maxLength": 140 }
+            }
+          }
+        },
+        "end_payoff": { "type": "string", "minLength": 10, "maxLength": 120, "description": "Must include a 'save this for payday' style payoff." },
+        "target_duration_s": { "type": "number", "minimum": 20, "maximum": 75 },
+        "segments": { "type": "array", "minItems": 4, "maxItems": 16, "items": { "$ref": "#/$defs/segment" } }
+      }
+    },
+    "segment": {
+      "type": "object", "additionalProperties": false,
+      "required": ["t_start", "t_end", "voiceover", "on_screen_text", "broll_query"],
+      "properties": {
+        "t_start": { "type": "number", "minimum": 0 },
+        "t_end": { "type": "number", "exclusiveMinimum": 0 },
+        "voiceover": { "type": "string", "minLength": 3, "maxLength": 260 },
+        "on_screen_text": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "broll_query": { "type": "string", "minLength": 3, "maxLength": 60 }
+      }
+    }
+  }
+}

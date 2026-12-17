@@ -1,0 +1,93 @@
+name: act-like-money-daily
+
+on:
+  schedule:
+    - cron: "15 4 * * *"     # 04:15 UTC daily: builds + schedules TOMORROW's 3 posts
+    - cron: "15 16 * * *"    # 16:15 UTC: heartbeat check
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Render only, don't send to Buffer"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write            # commit small state/*.json back (rotation, hooks, retry queue)
+
+concurrency:
+  group: alm-daily
+  cancel-in-progress: false
+
+jobs:
+  produce:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '15 4 * * *'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID || '6b0d7256709722e6d92c6e36' }}
+      BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID || '6b1d2d8a5ead0a865da7b0f9' }}  # Act Like Money Facebook Page
+      ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+      ALM_FONT_BOLD: ${{ github.workspace }}/assets/fonts/Inter-Bold.ttf
+      ALM_FONT_REGULAR: ${{ github.workspace }}/assets/fonts/Inter-Regular.ttf
+      ALM_FONT_DIR: ${{ github.workspace }}/assets/fonts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: System deps (ffmpeg with libass)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Unit + compliance tests
+        run: python -m pytest -q tests/
+      - name: Restore footage API cache (Pixabay requires 24h caching)
+        uses: actions/cache@v4
+        with:
+          path: state/footage_cache
+          key: footage-${{ github.run_id }}
+          restore-keys: footage-
+      - name: Produce + queue tomorrow's 3 posts
+        run: python run_daily.py --out out ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Quality Gate to job summary
+        if: always()
+        run: cat out/quality_gate.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Upload payloads + gate (no media; media is deleted after upload)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: alm-${{ github.run_id }}
+          path: |
+            out/*.json
+            out/quality_gate.md
+          retention-days: 14
+      - name: Persist state
+        if: always()
+        run: |
+          git config user.name "alm-bot"
+          git config user.email "alm-bot@users.noreply.github.com"
+          git add state/*.json state/payloads/*.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "state: $(date -u +%F)" && git push || true
+
+  heartbeat:
+    if: github.event.schedule == '15 16 * * *'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail loudly if today's run didn't finish (GitHub emails you on failure)
+        run: |
+          python3 - <<'PY'
+          import json, sys, datetime as dt
+          hb = json.load(open("state/heartbeat.json"))
+          age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(hb["ts"])
+          print(hb, age)
+          if hb["stage"] != "done" or age > dt.timedelta(hours=26) or hb.get("failures"):
+              sys.exit(f"ALM pipeline unhealthy: {hb}")
+          PY
