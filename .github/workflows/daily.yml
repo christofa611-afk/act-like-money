@@ -11,6 +11,11 @@ on:
         description: "Render only, don't send to Buffer"
         type: boolean
         default: false
+      task:
+        description: "What to run"
+        type: choice
+        options: [produce, followup]
+        default: produce
 
 permissions:
   contents: write            # commit small state/*.json back (rotation, hooks, retry queue)
@@ -21,7 +26,7 @@ concurrency:
 
 jobs:
   produce:
-    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '15 4 * * *'
+    if: (github.event_name == 'workflow_dispatch' && inputs.task != 'followup') || github.event.schedule == '15 4 * * *'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:
@@ -87,7 +92,7 @@ jobs:
           git diff --cached --quiet || git commit -m "state: $(date -u +%F)" && git push || true
 
   followup:
-    if: github.event.schedule == '40 * * * *'
+    if: github.event.schedule == '40 * * * *' || (github.event_name == 'workflow_dispatch' && inputs.task == 'followup')
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
