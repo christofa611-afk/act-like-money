@@ -174,6 +174,11 @@ def repair(p: dict, fmt: str) -> dict:
         dp = cap.get("discussion_prompt", "")
         body = cap.get("body", "")
         cap["body"] = body.replace(dp, call + "\n\n" + dp) if dp and dp in body else body.rstrip() + "\n\n" + call
+    dp = cap.get("discussion_prompt", "")
+    if dp and dp not in cap.get("body", ""):
+        cap["body"] = cap.get("body", "").rstrip() + "\n\n" + dp
+    if "not financial advice" not in cap.get("body", "").lower():
+        cap["body"] = cap.get("body", "").rstrip() + "\n\nEducational example only, not financial advice."
     p["hashtags"] = ["#" + h.lstrip("#").replace(" ", "") for h in p.get("hashtags", [])][:5]
     return p
 
