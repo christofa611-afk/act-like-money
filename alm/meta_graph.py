@@ -49,7 +49,7 @@ def _tok() -> str:
     global _PAGE_TOKEN
     if _PAGE_TOKEN:
         return _PAGE_TOKEN
-    t = os.environ.get("META_PAGE_TOKEN")
+    t = (os.environ.get("META_PAGE_TOKEN") or "").strip()
     if not t:
         raise GraphError("META_PAGE_TOKEN not set")
     _PAGE_TOKEN = t
