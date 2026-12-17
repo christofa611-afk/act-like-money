@@ -7,8 +7,8 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 1,
-    "last_error": "1548319211688701_122097466359590631: HTTP 400 {'message': '(#100) This app does not have the required permission for this endpoint', 'type': 'OAuthException', 'code': 100, 'fbtrace_id': 'AiM_KzD4E_TguDUbEvhw00_'}"
+    "attempts": 2,
+    "last_error": "label: 1548319211688701_122097466359590631: HTTP 400 {'message': '(#100) This app does not have the required permission for this endpoint', 'type': 'OAuthException', 'code': 100, 'fbtrace_id': 'AKezO41Y8rjO6hHcmLG3Hnx'} | comment: 1548319211688701_122097466359590631/comments: HTTP 400 {'message': '(#3) Publishing comments through the API is only available for page access tokens', 'type': 'OAuthException', 'code': 3, 'fbtrace_id': 'AixbV-7mW0EwXe7UvPAZ22s'}"
   },
   {
     "post_id": "20261218-A",
