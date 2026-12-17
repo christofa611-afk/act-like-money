@@ -155,3 +155,11 @@ def token_status() -> dict:
            "data_access_expires_at": d.get("data_access_expires_at"), "missing": sorted(NEEDED_PERMISSIONS - granted)}
     out["ok"] = out["valid"] and not out["missing"]
     return out
+
+
+def delete(object_id: str) -> bool:
+    r = requests.delete(f"{GRAPH}/{VERSION}/{object_id}", params={"access_token": _tok()}, timeout=30)
+    body = r.json() if r.content else {}
+    if r.status_code >= 400 or "error" in body:
+        raise GraphError(f"delete {object_id}: HTTP {r.status_code} {str(body.get('error', ''))[:200]}")
+    return True

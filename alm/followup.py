@@ -7,6 +7,7 @@ State: state/followups.json (one item per post; retried up to 6 times).
 from __future__ import annotations
 
 import json
+from pathlib import Path
 import sys
 import time
 
@@ -42,10 +43,29 @@ def _buffer_links() -> dict:
     return {e["node"]["id"]: e["node"].get("externalLink") for e in data["posts"]["edges"]}
 
 
+CANCEL = Path(__file__).resolve().parent.parent / "state" / "cancel.json"
+
+
+def _cancel(log: list) -> None:
+    """Remove duplicate scheduled posts listed in state/cancel.json (own mistakes only)."""
+    if not CANCEL.exists():
+        return
+    left = []
+    for oid in json.loads(CANCEL.read_text() or "[]"):
+        try:
+            meta_graph.delete(oid)
+            log.append(f"cancelled duplicate {oid}")
+        except Exception as exc:  # noqa: BLE001
+            log.append(f"cancel {oid} failed: {str(exc)[:200]}")
+            left.append(oid)
+    CANCEL.write_text(json.dumps(left))
+
+
 def run() -> dict:
     if not meta_graph.enabled():
         return {"skipped": "META_PAGE_TOKEN not set"}
     items, now, links, log = load(), time.time(), None, []
+    _cancel(log)
     for it in items:
         if (it["commented"] and it["labelled"]) or it["attempts"] >= 6 or now < it.get("due_ts", 0) + GRACE_S:
             continue
