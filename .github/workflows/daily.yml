@@ -46,6 +46,13 @@ jobs:
       - name: System deps (ffmpeg with libass)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
+      - name: Preflight (which keys are set; values never printed)
+        run: |
+          for k in GROQ_API_KEY GEMINI_API_KEY PIXABAY_API_KEY PEXELS_API_KEY BUFFER_API_KEY YOUTUBE_API_KEY; do
+            if [ -n "${!k}" ]; then echo "$k: set"; else echo "$k: missing"; fi
+          done
+          if [ -z "$GROQ_API_KEY$GEMINI_API_KEY" ]; then echo "::error::No LLM key (GROQ_API_KEY or GEMINI_API_KEY)"; exit 1; fi
+          if [ -z "$PIXABAY_API_KEY$PEXELS_API_KEY" ]; then echo "::error::No footage key (PIXABAY_API_KEY or PEXELS_API_KEY)"; exit 1; fi
       - name: Unit + compliance tests
         run: python -m pytest -q tests/
       - name: Restore footage API cache (Pixabay requires 24h caching)

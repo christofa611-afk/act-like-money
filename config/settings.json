@@ -30,7 +30,8 @@
     "min_height": 1920,
     "allow_landscape_crop_if_height_at_least": 2160,
     "min_fps": 24,
-    "providers": ["pexels", "pixabay"]
+    "providers": ["pixabay", "pexels"],
+    "_providers_note": "Pexels is optional: with no PEXELS_API_KEY only Pixabay is used."
   },
   "compliance": {
     "label_synthetic_narration": true,
