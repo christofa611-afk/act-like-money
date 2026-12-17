@@ -60,12 +60,22 @@ def run() -> dict:
                     continue
                 it["fb_object_id"] = link.rstrip("/").split("/")[-1]
             oid = it["fb_object_id"]
+            errs = []
             if not it["labelled"]:
-                meta_graph.label_ai(oid)
-                it["labelled"] = True
+                try:
+                    meta_graph.label_ai(oid)
+                    it["labelled"] = True
+                except Exception as exc:  # noqa: BLE001
+                    errs.append(f"label: {str(exc)[:240]}")
             if not it["commented"] and it.get("comment"):
-                it["comment_id"] = meta_graph.comment(oid, it["comment"])
-                it["commented"] = True
+                try:
+                    it["comment_id"] = meta_graph.comment(oid, it["comment"])
+                    it["commented"] = True
+                except Exception as exc:  # noqa: BLE001
+                    errs.append(f"comment: {str(exc)[:240]}")
+            if errs:
+                it["last_error"] = " | ".join(errs)
+                log.append(f"{it['post_id']}: " + it["last_error"])
             log.append(f"{it['post_id']}: labelled={it['labelled']} commented={it['commented']}")
         except Exception as exc:  # noqa: BLE001
             it["last_error"] = str(exc)[:300]
