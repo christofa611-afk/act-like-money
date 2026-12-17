@@ -4,151 +4,167 @@
   "publish_date": "2026-12-18",
   "slot": "midday",
   "pain_point": {
-    "category": "income_gap_side_income",
-    "audience_segment": "Single-income households juggling rent, bills and a side‑gig that never seems to cover the gap.",
-    "statement": "I’m stuck paying the electric bill after my paycheck, and my side hustle barely adds anything.",
-    "real_world_scenario": "You’re at the grocery checkout on Saturday, the total is $78, but you just got a $50 energy bill notice that’s due tomorrow.",
+    "category": "starting_over_40plus",
+    "audience_segment": "Adults aged 40 to 50 restarting savings from zero after divorce, job loss or debt",
+    "statement": "You're 42, you have nothing saved, and every money video makes it sound like you're already too late.",
+    "real_world_scenario": "Payday lands on Friday, the rent and bills go out by Monday, and there's never a moment where saving feels possible.",
     "region_focus": [
-      "NZ"
+      "US",
+      "CA"
     ]
   },
   "solution": {
-    "summary": "A fast weekly cash boost by trimming a daily coffee and adding a short delivery gig.",
+    "summary": "Automate a fixed $150 transfer the morning after every bi-weekly payday into a high-yield savings account.",
     "steps": [
       {
-        "action": "Track",
-        "detail": "Use a free budgeting app to log every expense for a week and spot the $5 coffee habit."
+        "action": "Pick",
+        "detail": "Pick a number you can move every payday without borrowing it back. $150 is the example; $50 still counts."
       },
       {
-        "action": "Cut",
-        "detail": "Skip the coffee and brew at home, saving $5 each weekday—about $15 a week."
+        "action": "Open",
+        "detail": "Open a separate high-yield savings account at a different bank from your checking account."
       },
       {
-        "action": "Earn",
-        "detail": "Sign up for a delivery platform, work two hours this week, and after fuel costs keep roughly $20."
+        "action": "Schedule",
+        "detail": "Schedule the transfer for the morning after payday so it leaves before you start spending."
       }
     ],
     "realistic_math": {
-      "currency": "NZD",
+      "currency": "USD",
       "line_items": [
         {
-          "label": "Coffee savings",
-          "amount": 15,
-          "highlight": true,
-          "note": "5 × 3 weeks"
+          "label": "Saved per paycheck",
+          "amount": 150
         },
         {
-          "label": "Delivery gig net",
-          "amount": 20,
-          "highlight": true,
-          "note": "2 hr shift after fuel"
+          "label": "Paychecks a year (bi-weekly)",
+          "amount": 26
+        },
+        {
+          "label": "Saved in year one",
+          "amount": 3900,
+          "highlight": true
+        },
+        {
+          "label": "Approx. interest at ~4% APY",
+          "amount": 78
         }
       ],
-      "result_label": "Extra cash per week",
-      "result_amount": 35,
-      "assumptions": "Assumes coffee $5 each weekday, 5 days a week, and a 2‑hour delivery gig earning $20 after fuel."
+      "result_label": "Year-one cushion",
+      "result_amount": 3978,
+      "assumptions": "Bi-weekly pay, $150 per paycheck, savings rate around 4% APY (rates vary and can change), interest estimated on the average balance."
     },
-    "timeframe": "Start this week, extra cash ready for the next bill.",
-    "educational_disclaimer": "I’m not a licensed financial adviser; this is general education and you should consider your own circumstances."
+    "timeframe": "First transfer this payday; about $4,000 in 12 months",
+    "educational_disclaimer": "Illustrative example for educational purposes only, not financial advice. Rates and your numbers will differ."
   },
   "hook": {
-    "text_overlay": "Side‑gig not covering the bill?",
-    "open_loop_first_3s": "Ever feel like your extra hustle still leaves you short when the electricity bill lands?",
-    "pattern_interrupt_visual": "Quick cut to a flashing $50 bill graphic zooming into view"
+    "text_overlay": "Forty-two. Zero saved. Here's the number that matters.",
+    "open_loop_first_3s": "There's one number that matters more than your age, and it isn't your salary.",
+    "pattern_interrupt_visual": "Hard cut at 1.2s from dark kitchen to bright morning coffee with a zoom punch on the text"
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
-    "target_duration_s": 16.5,
+    "target_duration_s": 34.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Your side‑gig isn’t covering the bill—fix it in 30 seconds.",
-        "on_screen_text": "Side‑gig not covering the bill?",
-        "broll_query": "electric bill notice closeup"
+        "voiceover": "Forty-two, zero saved.",
+        "on_screen_text": "42. Zero saved.",
+        "broll_query": "morning coffee kitchen window"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.0,
-        "voiceover": "You’re at the checkout, the total’s $78, and a $50 electricity bill is due tomorrow.",
-        "on_screen_text": "Bill due tomorrow, cash short",
-        "broll_query": "grocery aisle checkout"
+        "t_end": 7.5,
+        "voiceover": "If that's you, there's one number that matters more than your age, and it isn't your salary.",
+        "on_screen_text": "It's not your salary",
+        "broll_query": "woman walking city evening"
       },
       {
-        "t_start": 6.0,
-        "t_end": 9.5,
-        "voiceover": "First, track your weekly spend and cut that $5 coffee. That saves $15 a week.",
-        "on_screen_text": "Skip $5 coffee → $15 saved",
-        "broll_query": "morning coffee shop window"
+        "t_start": 7.5,
+        "t_end": 12.5,
+        "voiceover": "It's what you can move on payday before you see it. Even a hundred and fifty dollars.",
+        "on_screen_text": "$150 per payday",
+        "broll_query": "person laptop budgeting desk"
       },
       {
-        "t_start": 9.5,
-        "t_end": 13.0,
-        "voiceover": "Next, sign up for a two‑hour delivery gig. After fuel, you keep about $20.",
-        "on_screen_text": "2‑hr gig → $20 net",
-        "broll_query": "delivery driver bike"
+        "t_start": 12.5,
+        "t_end": 18.0,
+        "voiceover": "A hundred and fifty every two weeks is thirty-nine hundred a year, before any interest.",
+        "on_screen_text": "= $3,900 a year",
+        "broll_query": "calendar notebook desk"
       },
       {
-        "t_start": 13.0,
-        "t_end": 16.5,
-        "voiceover": "Combine the two and you’ll have roughly $35 extra each week—enough for that bill.",
-        "on_screen_text": "$35 extra weekly",
-        "broll_query": "hand holding cash"
+        "t_start": 18.0,
+        "t_end": 23.5,
+        "voiceover": "Put it in a high-yield savings account at around four percent and year one ends near four thousand.",
+        "on_screen_text": "~$3,978 after year one",
+        "broll_query": "evening patio string lights"
+      },
+      {
+        "t_start": 23.5,
+        "t_end": 29.0,
+        "voiceover": "Set the transfer for the morning after payday, so the decision is already made for you.",
+        "on_screen_text": "Automate it. Morning after payday.",
+        "broll_query": "phone on table morning light"
+      },
+      {
+        "t_start": 29.0,
+        "t_end": 34.0,
+        "voiceover": "Starting at forty-two isn't too late. It's the first brick, and you laid it yourself.",
+        "on_screen_text": "Not too late. First brick.",
+        "broll_query": "sunrise city skyline"
       }
     ],
-    "end_payoff": "Try cutting one coffee and a short gig this week; watch the extra cash cover your next bill."
-  },
-  "caption": {
-    "body": "You’re standing at the checkout, the total’s $78, and a $50 electricity bill is due tomorrow. The extra cash from your side‑gig just isn’t enough. Here’s a quick way to bridge that gap without quitting your job. Cut one daily $5 coffee and pick up a two‑hour delivery shift. That adds about $35 a week, enough to cover the bill. Full step-by-step toolkit linked in the first comment below.",
-    "discussion_prompt": "Which small expense could you trim this week to free up cash for a bill?",
-    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
-  },
-  "hashtags": [
-    "#SideHustle",
-    "#NZBudget",
-    "#BillHack",
-    "#MoneyTips"
-  ],
-  "seo": {
-    "primary_keyword": "side hustle income gap",
-    "secondary_keywords": [
-      "budgeting tips",
-      "extra cash NZ",
-      "reduce expenses"
-    ],
-    "alt_text": "A person looking at a high electricity bill while holding a grocery receipt, with images of coffee, a delivery bike, and cash overlay illustrating a quick cash‑boost plan."
+    "end_payoff": "Set one automatic transfer for the morning after your next payday."
   },
   "voiceover": {
     "engine": "edge-tts",
-    "voice": "en-AU-NatashaNeural",
+    "voice": "en-US-AvaMultilingualNeural",
     "speed": 1.0,
-    "script_full": "Your side‑gig isn’t covering the bill—fix it in 30 seconds. You’re at the checkout, the total’s $78, and a $50 electricity bill is due tomorrow. First, track your weekly spend and cut that $5 coffee. That saves $15 a week. Next, sign up for a two‑hour delivery gig. After fuel, you keep about $20. Combine the two and you’ll have roughly $35 extra each week—enough for that bill."
+    "script_full": "Forty-two, zero saved. If that's you, there's one number that matters more than your age, and it isn't your salary. It's what you can move on payday before you see it. Even a hundred and fifty dollars. A hundred and fifty every two weeks is thirty-nine hundred a year, before any interest. Put it in a high-yield savings account at around four percent and year one ends near four thousand. Set the transfer for the morning after payday, so the decision is already made for you. Starting at forty-two isn't too late. It's the first brick, and you laid it yourself."
   },
   "broll": {
-    "orientation": "portrait",
     "queries": [
-      "electric bill notice closeup",
-      "grocery aisle checkout",
-      "morning coffee shop window",
-      "delivery driver bike",
-      "hand holding cash"
+      "morning coffee kitchen window",
+      "woman walking city evening",
+      "person laptop budgeting desk",
+      "calendar notebook desk",
+      "evening patio string lights",
+      "phone on table morning light",
+      "sunrise city skyline"
     ],
-    "avoid": [
-      "faces close-up",
-      "hands close-up",
-      "text",
-      "logos",
-      "watermark"
-    ]
+    "orientation": "portrait"
+  },
+  "caption": {
+    "body": "Forty-two and zero saved feels like you've missed the boat. You haven't.\n\nThe number that matters isn't your age or your salary. It's what leaves your account on payday before you can spend it. $150 every two weeks is $3,900 a year. In a high-yield savings account at around 4% (rates vary), that's close to $4,000 after year one.\n\nSet the transfer for the morning after payday and let it run. $50 still counts. Consistency beats the amount.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat amount could you realistically move every payday without borrowing it back?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "What amount could you realistically move every payday without borrowing it back?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#StartingOver40",
+    "#PersonalFinance",
+    "#EmergencyFund",
+    "#SavingMoney"
+  ],
+  "seo": {
+    "primary_keyword": "starting over financially at 40",
+    "secondary_keywords": [
+      "no savings at 42",
+      "how to start saving",
+      "high yield savings account",
+      "automate savings"
+    ],
+    "alt_text": "Vertical reel of everyday morning and evening scenes with bold text showing $150 per payday adds up to about $3,978 after one year."
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Framed the income gap as a quick two‑step weekly hack using everyday coffee spend and a flexible gig, shown with kinetic captions and zoom‑punch bill graphics.",
-      "custom_math": "Calculated $15 saved from coffee (5 × 3 weeks) plus $20 net from a 2‑hour gig, total $35 extra weekly.",
-      "dynamic_editing": "Fast cuts every 3‑4 seconds, bold overlay text, zoom punch on the $50 bill graphic, kinetic captions synced to narration.",
-      "distinct_value": "Gives a realistic, NZ‑specific weekly cash boost that viewers can implement within days, not a vague long‑term plan."
+      "original_framing": "Reframes 'too late at 42' around the one controllable payday number",
+      "custom_math": "Bi-weekly $150 to $3,900 plus ~4% interest worked out on screen",
+      "dynamic_editing": "Cut every beat, zoom punch on hook, kinetic word-by-word captions, number reveals",
+      "distinct_value": "Gives a specific timing habit (morning after payday) rather than generic 'save more' advice"
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -331,22 +347,32 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
         "hard": false
       },
       {
@@ -357,17 +383,12 @@
     ]
   },
   "post_id": "20261218-B",
-  "_warnings": [
-    "[pace_words_per_second] segment 1 pace 4.3 words/s is outside natural range",
-    "[pace_words_per_second] segment 2 pace 4.3 words/s is outside natural range",
-    "[pace_words_per_second] segment 3 pace 4.0 words/s is outside natural range",
-    "[pace_words_per_second] segment 4 pace 4.0 words/s is outside natural range"
-  ],
+  "_source": "fallback:sample_format_b.json",
   "affiliate": {
     "product_id": "cash_smasher",
     "url": "https://selar.com/i2wz2l5841",
-    "match_type": "direct",
-    "score": 0.85,
-    "pinned_comment": "As promised, the toolkit: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }
