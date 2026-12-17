@@ -123,3 +123,35 @@ def comment(object_id: str, message: str) -> str:
     """Post the first comment as the Page. Returns the comment id."""
     return _post(f"{object_id}/comments", {"message": message})["id"]
 
+
+
+def _get(path: str, params: dict, timeout: int = 30) -> dict:
+    r = requests.get(f"{GRAPH}/{VERSION}/{path}", params={**params, "access_token": _tok()}, timeout=timeout)
+    body = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
+    if r.status_code >= 400 or "error" in body:
+        raise GraphError(f"{path}: HTTP {r.status_code} {str(body.get('error', ''))[:200]}")
+    return body
+
+
+def post_engagement(object_id: str) -> dict:
+    """Reactions, comments and shares on one of our own Page posts (pages_read_engagement)."""
+    b = _get(object_id, {"fields": "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares"})
+    return {"reactions": (b.get("reactions") or {}).get("summary", {}).get("total_count", 0),
+            "comments": (b.get("comments") or {}).get("summary", {}).get("total_count", 0),
+            "shares": (b.get("shares") or {}).get("count", 0)}
+
+
+NEEDED_PERMISSIONS = {"pages_show_list", "pages_read_engagement", "pages_manage_posts", "pages_manage_engagement"}
+
+
+def token_status() -> dict:
+    """Health of the Meta token: validity, permissions, expiry. Never returns the token itself."""
+    t = (os.environ.get("META_PAGE_TOKEN") or "").strip()
+    if not t:
+        return {"ok": False, "problem": "META_PAGE_TOKEN secret is empty"}
+    d = requests.get(f"{GRAPH}/{VERSION}/debug_token", params={"input_token": t, "access_token": t}, timeout=30).json().get("data", {})
+    granted = set(d.get("scopes") or [])
+    out = {"valid": bool(d.get("is_valid")), "type": d.get("type"), "expires_at": d.get("expires_at"),
+           "data_access_expires_at": d.get("data_access_expires_at"), "missing": sorted(NEEDED_PERMISSIONS - granted)}
+    out["ok"] = out["valid"] and not out["missing"]
+    return out

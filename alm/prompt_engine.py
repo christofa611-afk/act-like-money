@@ -147,6 +147,10 @@ def repair(p: dict, fmt: str) -> dict:
             return [strip_nulls(v) for v in x]
         return x
     p = strip_nulls(p)
+    pp = p.get("pain_point")
+    if isinstance(pp, dict):  # Tier-1/2 markets only
+        tier12 = ["US", "CA", "UK", "IE", "EU", "AU", "NZ", "SG", "AE"]
+        pp["region_focus"] = [r for r in (pp.get("region_focus") or []) if r in tier12] or ["US"]
     c = p.get("creative", {})
     if fmt == "A":
         p.pop("voiceover", None); p.pop("broll", None)
@@ -184,6 +188,15 @@ def repair(p: dict, fmt: str) -> dict:
 
 
 # ------------------------------------------------------------------ prompts
+def _seo_notes() -> list[str]:
+    seo = _read(STATE / "seo_keywords.json", {})
+    if not seo.get("keywords"):
+        return []
+    return [f"SEO ({seo.get('month')}): where it reads naturally, use 1-2 of these search phrases in the caption "
+            f"and pick hashtags from the pool. Never stuff keywords. Phrases: {', '.join(seo['keywords'][:12])}. "
+            f"Hashtag pool: {' '.join(seo.get('hashtag_pool', [])[:10])}"]
+
+
 def build_prompts(fmt: str, day: date, research_brief: str, cfg: dict) -> tuple[str, str, dict]:
     cat, region, cur = pick_pain_and_region(fmt, day)
     opt = _read(OPTIMIZATION, {})
@@ -193,7 +206,7 @@ def build_prompts(fmt: str, day: date, research_brief: str, cfg: dict) -> tuple[
     fill = {
         "date": day.isoformat(), "slot": slot, "region_focus": region, "currency": cur,
         "pain_category": cat, "research_brief": research_brief or "(no fresh research today: use evergreen pains for this category)",
-        "optimization_notes": "\n".join(f"- {n}" for n in opt.get("notes", [])) or "- (no data yet)",
+        "optimization_notes": "\n".join(f"- {n}" for n in opt.get("notes", []) + _seo_notes()) or "- (no data yet)",
         "recent_hooks": "\n".join(f"- {h}" for h in hooks[-40:]) or "- (none yet)",
         "voices": ", ".join(cfg["voice"]["voices"]), "schema": schema_text,
     }

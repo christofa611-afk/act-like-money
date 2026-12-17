@@ -131,6 +131,11 @@ def validate(payload: dict, recent_hooks: list[str] | None = None, cfg: dict | N
         return payload, r  # can't safely run the rest
     r.check("schema", True, "")
 
+    tier12 = {"US", "CA", "UK", "IE", "EU", "AU", "NZ", "SG", "AE"}
+    regions = set(payload["pain_point"].get("region_focus") or [])
+    r.check("tier1_2_markets", bool(regions) and regions <= tier12,
+            f"region_focus must be Tier-1/2 only, got {sorted(regions)}")
+
     fmt, c = payload["format"], payload["creative"]
     kinds = {"A": "breakdown_card", "B": "lifestyle_broll_reel", "C": "countdown_reel"}
     r.check("format_kind", c["kind"] == kinds[fmt], f"format {fmt} needs creative.kind={kinds[fmt]}")

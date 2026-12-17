@@ -46,7 +46,7 @@
         "real_world_scenario": { "type": "string", "minLength": 30, "maxLength": 400, "description": "A concrete everyday moment (payday, grocery checkout, rent due, car repair)." },
         "region_focus": {
           "type": "array", "minItems": 1, "uniqueItems": true,
-          "items": { "enum": ["US", "CA", "UK", "IE", "EU", "AU", "NZ", "SG", "MY", "PH", "IN", "AE", "GLOBAL"] }
+          "items": { "enum": ["US", "CA", "UK", "IE", "EU", "AU", "NZ", "SG", "AE"] }, "description": "Tier-1/Tier-2 markets only."
         }
       }
     },

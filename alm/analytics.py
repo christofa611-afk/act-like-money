@@ -29,38 +29,72 @@ def _score(metrics: list[dict]) -> tuple[float, float]:
     return views, eng
 
 
-def optimize(nodes: list[dict]) -> dict:
-    pub = {p["buffer_id"]: p for p in (json.loads(PUBLISHED.read_text()) if PUBLISHED.exists() else [])}
-    rows = []
-    for n in nodes:
-        meta = pub.get(n["id"])
-        if not meta:
+FOLLOWUPS = STATE / "followups.json"
+
+
+def _graph_engagement() -> dict:
+    """post_id -> engagement from the Page itself (reactions + 3x comments + 5x shares).
+
+    Works on Buffer's free plan too, because it reads Facebook directly."""
+    from . import meta_graph
+    if not meta_graph.enabled():
+        return {}
+    fu = json.loads(FOLLOWUPS.read_text()) if FOLLOWUPS.exists() else []
+    out = {}
+    for it in fu[-60:]:
+        oid = it.get("fb_object_id")
+        if not oid:
             continue
-        v, e = _score(n.get("metrics") or [])
+        try:
+            e = meta_graph.post_engagement(oid)
+            out[it["post_id"]] = e["reactions"] + 3 * e["comments"] + 5 * e["shares"]
+        except Exception:  # noqa: BLE001
+            continue
+    return out
+
+
+def optimize(nodes: list[dict], graph_eng: dict | None = None) -> dict:
+    graph_eng = graph_eng or {}
+    published = json.loads(PUBLISHED.read_text()) if PUBLISHED.exists() else []
+    by_buffer = {n["id"]: n for n in nodes}
+    rows = []
+    for meta in published:
+        n = by_buffer.get(meta.get("buffer_id"))
+        v, e = _score(n.get("metrics") or []) if n else (0.0, 0.0)
+        e = max(e, float(graph_eng.get(meta["post_id"], 0)))
+        if not n and meta["post_id"] not in graph_eng:
+            continue
         rows.append({**meta, "views": v, "eng": e, "eng_rate": e / v if v else 0})
+    # Rank by views when Buffer reports them, otherwise by engagement read from the Page
+    use_views = any(r["views"] for r in rows)
+    for r in rows:
+        r["perf"] = r["views"] if use_views else r["eng"]
     prev = json.loads(OPT.read_text()) if OPT.exists() else {}
     if len(rows) < 6:
         return prev  # not enough data yet
 
     by_cat, by_slot, by_fmt = defaultdict(list), defaultdict(list), defaultdict(list)
     for r in rows:
-        by_cat[r["category"]].append(r["views"])
-        by_slot[(r["format"], r["slot"])].append(r["views"])
+        by_cat[r["category"]].append(r["perf"])
+        by_slot[(r["format"], r["slot"])].append(r["perf"])
         by_fmt[r["format"]].append(r)
-    overall = mean(r["views"] for r in rows) or 1
+    overall = mean(r["perf"] for r in rows) or 1
     weights = dict(prev.get("category_weights", {}))
     for cat, vs in by_cat.items():
         ratio = mean(vs) / overall
         weights[cat] = round(0.7 * weights.get(cat, 1.0) + 0.3 * max(0.3, min(2.5, ratio)), 3)  # smoothed
 
-    top = sorted(rows, key=lambda r: r["views"], reverse=True)[:3]
-    low = sorted(rows, key=lambda r: r["views"])[:3]
+    top = sorted(rows, key=lambda r: r["perf"], reverse=True)[:3]
+    low = sorted(rows, key=lambda r: r["perf"])[:3]
     notes = [f"Top hooks lately (learn the pattern, don't copy): {', '.join(repr(t['hook']) for t in top)}",
              f"Weakest hooks lately (avoid this style): {', '.join(repr(t['hook']) for t in low)}"]
     for fmt, rs in by_fmt.items():
         notes.append(f"Format {fmt}: avg {mean(r['views'] for r in rs):,.0f} views, "
                      f"engagement rate {mean(r['eng_rate'] for r in rs):.1%} over {len(rs)} posts")
     best_cat = max(by_cat, key=lambda c: mean(by_cat[c]))
+    best_fmt = max(by_fmt, key=lambda f: mean(r["perf"] for r in by_fmt[f]))
+    notes.append(f"DOUBLE DOWN: '{best_cat.replace('_', ' ')}' pains and Format {best_fmt} perform best right now; "
+                 "lean into that angle and the structure of the top hooks, with a fresh, original example.")
     opt = {
         "category_weights": weights,
         "best_slots": {f"{f}:{s}": round(mean(v)) for (f, s), v in by_slot.items()},
@@ -80,7 +114,11 @@ def optimize(nodes: list[dict]) -> dict:
 def run() -> dict:
     try:
         from .buffer_client import fetch_metrics
-        return optimize(fetch_metrics())
+        try:
+            nodes = fetch_metrics()
+        except Exception:  # noqa: BLE001 - fall back to Page engagement only
+            nodes = []
+        return optimize(nodes, _graph_engagement())
     except Exception as exc:  # noqa: BLE001 - analytics must never stop uploads
         return {"error": str(exc)[:300]}
 

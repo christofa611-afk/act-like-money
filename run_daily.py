@@ -58,6 +58,14 @@ def render_and_queue(payload: dict, tmp: Path, dry: bool, stub: bool) -> dict:
                 followup.add({"post_id": payload["post_id"], "fb_object_id": res.get("post_id") or res["video_id"],
                               "due_ts": ts, "comment": comment, "label": False})
                 payload["compliance"]["publish_mode"] = "queue"
+                from alm.buffer_client import PUBLISHED, _read, _write
+                pub = _read(PUBLISHED, [])
+                pub.append({"post_id": payload["post_id"], "fb_object_id": res.get("post_id") or res["video_id"],
+                            "status": "scheduled", "format": payload["format"],
+                            "category": payload["pain_point"]["category"], "slot": payload["slot"],
+                            "hook": payload["hook"]["text_overlay"],
+                            "dueAt": datetime.fromtimestamp(ts, timezone.utc).isoformat()})
+                _write(PUBLISHED, pub[-1000:])
             except Exception as exc:  # noqa: BLE001 - fall back to a Buffer draft
                 item["graph_error"] = str(exc)[:300]
                 from alm.buffer_client import queue_post
