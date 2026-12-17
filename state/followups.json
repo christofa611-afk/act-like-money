@@ -7,7 +7,8 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 0
+    "attempts": 1,
+    "last_error": "1548319211688701_122097466359590631: HTTP 400 {'message': '(#100) This app does not have the required permission for this endpoint', 'type': 'OAuthException', 'code': 100, 'fbtrace_id': 'AiM_KzD4E_TguDUbEvhw00_'}"
   },
   {
     "post_id": "20261218-A",
