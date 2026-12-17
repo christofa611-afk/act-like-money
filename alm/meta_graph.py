@@ -53,6 +53,8 @@ def _tok() -> str:
     if not t:
         raise GraphError("META_PAGE_TOKEN not set")
     _PAGE_TOKEN = t
+    import hashlib
+    print(f"meta_graph: secret fingerprint {hashlib.sha256(t.encode()).hexdigest()[:8]} (changes when the secret is replaced)")
     try:
         pr = requests.get(f"{GRAPH}/{VERSION}/me/permissions", params={"access_token": t}, timeout=30)
         if pr.ok:
