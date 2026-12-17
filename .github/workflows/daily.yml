@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "15 4 * * *"     # 04:15 UTC daily: builds + schedules TOMORROW's 3 posts
     - cron: "15 16 * * *"    # 16:15 UTC: heartbeat check
+    - cron: "40 * * * *"     # hourly: AI label + first comment on posts that just went live
   workflow_dispatch:
     inputs:
       dry_run:
@@ -34,6 +35,8 @@ jobs:
       BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID || '6b0d7256709722e6d92c6e36' }}
       BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID || '6b1d2d8a5ead0a865da7b0f9' }}  # Act Like Money Facebook Page
       ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: ${{ vars.META_PAGE_ID }}
       ALM_FONT_BOLD: ${{ github.workspace }}/assets/fonts/Inter-Bold.ttf
       ALM_FONT_REGULAR: ${{ github.workspace }}/assets/fonts/Inter-Regular.ttf
       ALM_FONT_DIR: ${{ github.workspace }}/assets/fonts
@@ -82,6 +85,32 @@ jobs:
           git config user.email "alm-bot@users.noreply.github.com"
           git add state/*.json state/payloads/*.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "state: $(date -u +%F)" && git push || true
+
+  followup:
+    if: github.event.schedule == '40 * * * *'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      BUFFER_ORG_ID: ${{ vars.BUFFER_ORG_ID || '6b0d7256709722e6d92c6e36' }}
+      BUFFER_CHANNEL_ID: ${{ vars.BUFFER_CHANNEL_ID || '6b1d2d8a5ead0a865da7b0f9' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Label + first comment on live posts
+        run: python -m alm.followup
+      - name: Persist state
+        run: |
+          git config user.name "alm-bot"
+          git config user.email "alm-bot@users.noreply.github.com"
+          git add state/followups.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "followups: $(date -u +%FT%H)" && git pull --rebase && git push) || true
 
   heartbeat:
     if: github.event.schedule == '15 16 * * *'

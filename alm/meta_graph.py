@@ -1,0 +1,85 @@
+"""Official Meta Graph API steps Buffer can't do: AI label + first comment.
+
+Needs a long-lived Page access token (META_PAGE_TOKEN) with pages_show_list,
+pages_read_engagement, pages_manage_posts and pages_manage_engagement, from a
+free Meta developer app where you are an admin (no App Review needed for your
+own Page). META_PAGE_ID defaults to the Act Like Money Page.
+
+What it does (verified against Meta docs / v27 notes, Dec 2026):
+- Reels: published straight to the Page via POST /{page-id}/video_reels
+  (start -> rupload -> finish) with video_state=SCHEDULED,
+  scheduled_publish_time and is_ai_generated=true, so they carry Meta's AI label.
+- Photo/card posts (queued by Buffer): after they go live, POST /v27.0/{post-id}
+  is_ai_generated=true (edit-only field added in Graph API v27).
+- First comment: POST /{object-id}/comments as the Page with the affiliate copy.
+- Pinning a comment has no public API, so that one step stays manual.
+Posting a comment on your own post is official Page engagement, not
+auto-commenting on other people's content.
+"""
+from __future__ import annotations
+
+import os
+from pathlib import Path
+
+import requests
+
+GRAPH = "https://graph.facebook.com"
+VERSION = "v27.0"
+DEFAULT_PAGE_ID = "1548319211688701"  # Act Like Money (from the first published post's URL)
+
+
+class GraphError(RuntimeError):
+    pass
+
+
+def enabled() -> bool:
+    return bool(os.environ.get("META_PAGE_TOKEN"))
+
+
+def _tok() -> str:
+    t = os.environ.get("META_PAGE_TOKEN")
+    if not t:
+        raise GraphError("META_PAGE_TOKEN not set")
+    return t
+
+
+def page_id() -> str:
+    return os.environ.get("META_PAGE_ID") or DEFAULT_PAGE_ID
+
+
+def _post(path: str, data: dict, timeout: int = 60) -> dict:
+    r = requests.post(f"{GRAPH}/{VERSION}/{path}", data={**data, "access_token": _tok()}, timeout=timeout)
+    body = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
+    if r.status_code >= 400 or "error" in body:
+        raise GraphError(f"{path}: HTTP {r.status_code} {str(body.get('error', r.text))[:300]}")
+    return body
+
+
+def schedule_reel(video_path: str, description: str, publish_ts: int, ai_generated: bool = True) -> dict:
+    """Upload + schedule a Reel with the AI label. Returns {'video_id', 'post_id'?}."""
+    pid = page_id()
+    start = _post(f"{pid}/video_reels", {"upload_phase": "start"})
+    vid = start["video_id"]
+    size = Path(video_path).stat().st_size
+    with open(video_path, "rb") as fh:
+        up = requests.post(f"https://rupload.facebook.com/video-upload/{VERSION}/{vid}", data=fh, timeout=900,
+                           headers={"Authorization": f"OAuth {_tok()}", "offset": "0", "file_size": str(size),
+                                    "Content-Type": "application/octet-stream"})
+    if up.status_code >= 400 or not up.json().get("success"):
+        raise GraphError(f"reel upload failed: {up.status_code} {up.text[:300]}")
+    fin = _post(f"{pid}/video_reels", {
+        "upload_phase": "finish", "video_id": vid, "video_state": "SCHEDULED",
+        "scheduled_publish_time": str(publish_ts), "description": description,
+        "is_ai_generated": "true" if ai_generated else "false"})
+    return {"video_id": vid, "post_id": fin.get("post_id")}
+
+
+def label_ai(post_id: str) -> dict:
+    """Edit a live Page post so it carries Meta's AI label (Graph v27+)."""
+    return _post(post_id, {"is_ai_generated": "true"})
+
+
+def comment(object_id: str, message: str) -> str:
+    """Post the first comment as the Page. Returns the comment id."""
+    return _post(f"{object_id}/comments", {"message": message})["id"]
+

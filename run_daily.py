@@ -45,8 +45,30 @@ def render_and_queue(payload: dict, tmp: Path, dry: bool, stub: bool) -> dict:
     if dry:
         item["queue"] = {"ok": False, "error": "dry run (not sent to Buffer)"}
     else:
-        from alm.buffer_client import queue_post
-        item["queue"] = queue_post(payload, media)
+        from alm import followup, meta_graph
+        comment = (payload.get("affiliate") or {}).get("pinned_comment")
+        if payload["format"] != "A" and meta_graph.enabled():
+            # Reels go straight to Facebook via the official Graph API, scheduled, with the AI label
+            from alm.buffer_client import due_at
+            ts = int(datetime.fromisoformat(due_at(payload)).timestamp())
+            text = payload["caption"]["body"].rstrip() + "\n\n" + " ".join(payload["hashtags"])
+            try:
+                res = meta_graph.schedule_reel(media, text, ts, ai_generated=True)  # every post is marked AI-made (owner request)
+                item["queue"] = {"ok": True, "status": "scheduled on Facebook (AI label on)", **res}
+                followup.add({"post_id": payload["post_id"], "fb_object_id": res.get("post_id") or res["video_id"],
+                              "due_ts": ts, "comment": comment, "label": False})
+                payload["compliance"]["publish_mode"] = "queue"
+            except Exception as exc:  # noqa: BLE001 - fall back to a Buffer draft
+                item["graph_error"] = str(exc)[:300]
+                from alm.buffer_client import queue_post
+                item["queue"] = queue_post(payload, media)
+        else:
+            from alm.buffer_client import queue_post, due_at
+            item["queue"] = queue_post(payload, media)
+            if item["queue"].get("ok"):
+                followup.add({"post_id": payload["post_id"], "buffer_id": item["queue"]["buffer_id"],
+                              "due_ts": int(datetime.fromisoformat(due_at(payload)).timestamp()),
+                              "comment": comment, "label": True})
     return item
 
 

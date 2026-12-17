@@ -28,7 +28,11 @@ python -m alm.prompt_engine --format C --print-prompt      # see the exact promp
 ```
 For the cloud setup (secrets, Buffer IDs, first dry run), see [docs/MCP_STACK.md](docs/MCP_STACK.md#2-setup-commands).
 
-## The 5 minutes a day you still do
-1. Open the two Reel drafts in Buffer, schedule them, then turn on Meta's AI label in Business Suite. Buffer has no AI-label field for Facebook.
-2. Paste the pinned comment from the Quality Gate and pin it. First comments are paid-only on Buffer, and no API can pin a comment.
-3. Watch each Reel once.
+## What still needs you
+With `META_PAGE_TOKEN` set (see docs/META_SETUP.md):
+- Reels are published straight to Facebook through the official Graph API, scheduled, with Meta's AI label switched on.
+- The card is scheduled through Buffer. An hourly job labels it AI-made once it goes live.
+- The hourly job also posts the affiliate first comment on every post.
+- **Pinning** that comment is the one step left for you. Meta has no public API to pin comments.
+
+Without the token, the Reels land in Buffer as drafts and the Quality Gate lists the manual steps.

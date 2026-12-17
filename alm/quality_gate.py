@@ -54,10 +54,12 @@ def build(items: list[dict]) -> str:
                   + (f"; warnings: {p.get('_warnings')}" if p.get('_warnings') else ""),
                   f"- Source: {p.get('_source', 'LLM')}",
                   "- Pinned comment (paste as first comment, then Pin):", "", "```", (p.get('affiliate') or {}).get('pinned_comment', '(none)'), "```", ""]
-        if c["ai_label_required"]:
+        auto = bool(__import__("os").environ.get("META_PAGE_TOKEN"))
+        if c["ai_label_required"] and not auto:
             needs.append(f"{p['post_id']}: open the Buffer draft, schedule it, and after it publishes turn on "
                          "'AI info' / 'Add AI label' on the Reel in Meta Business Suite.")
-        needs.append(f"{p['post_id']}: after publishing, add the pinned comment above and pin it.")
+        needs.append(f"{p['post_id']}: after publishing, " + ("pin the first comment (posted automatically)."
+                     if auto else "add the pinned comment above and pin it."))
     lines += ["## Your checklist today", *[f"- [ ] {n}" for n in needs],
               "- [ ] Watch each Reel once: footage sharp, no distorted faces/hands, narration clear and warm."]
     return "\n".join(lines)
