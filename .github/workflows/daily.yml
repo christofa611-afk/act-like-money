@@ -28,7 +28,7 @@ concurrency:
 
 jobs:
   produce:
-    if: (github.event_name == 'workflow_dispatch' && inputs.task != 'followup') || github.event.schedule == '15 4 * * *'
+    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'produce') || github.event.schedule == '15 4 * * *'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:

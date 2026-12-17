@@ -3,12 +3,14 @@
     "post_id": "20261218-B",
     "buffer_id": "6b24504a1944729d8889a606",
     "video_url": "https://buffer-media-uploads.s3.amazonaws.com/6b0d7256709722e6d92c6e36/6b245049ee75c773bb52b3bd",
-    "done": false
+    "done": true,
+    "fb_object_id": "122097519951590631"
   },
   {
     "post_id": "20261218-C",
     "buffer_id": "6b2451d351188606e6f2b550",
     "video_url": "https://buffer-media-uploads.s3.amazonaws.com/6b0d7256709722e6d92c6e36/6b2451d018690c15c7f9b870",
-    "done": false
+    "done": true,
+    "fb_object_id": "122097520107590631"
   }
 ]

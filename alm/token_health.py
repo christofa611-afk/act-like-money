@@ -75,9 +75,21 @@ def check() -> dict:
     return s
 
 
+def scheduled() -> list:
+    """Upcoming posts Facebook itself is holding (Reels scheduled via the Graph API)."""
+    try:
+        b = meta_graph._get(f"{meta_graph.page_id()}/scheduled_posts", {"fields": "id,message,scheduled_publish_time", "limit": 25})
+        return [{"id": x["id"], "at": x.get("scheduled_publish_time"), "text": (x.get("message") or "")[:60]} for x in b.get("data", [])]
+    except Exception as exc:  # noqa: BLE001
+        return [{"error": str(exc)[:200]}]
+
+
+
 if __name__ == "__main__":
     res = check()
     print(json.dumps(res, indent=2))
+    if os.environ.get("META_PAGE_TOKEN"):
+        print("scheduled on Facebook:", json.dumps(scheduled(), indent=2))
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as f:
