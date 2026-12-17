@@ -1,0 +1,32 @@
+[
+  {
+    "post_id": "20261218-A",
+    "buffer_id": "6b244f8e35e208964e976be8",
+    "status": "scheduled",
+    "format": "A",
+    "category": "low_income_budgeting",
+    "slot": "morning",
+    "hook": "Rent due, bill arrives\u2014how to still save?",
+    "dueAt": "2026-12-18T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261218-B",
+    "buffer_id": "6b24504a1944729d8889a606",
+    "status": "draft",
+    "format": "B",
+    "category": "income_gap_side_income",
+    "slot": "midday",
+    "hook": "Your $150 side\u2011income gap is killing your budget",
+    "dueAt": "2026-12-18T17:15:00.000Z"
+  },
+  {
+    "post_id": "20261218-C",
+    "buffer_id": "6b2451d351188606e6f2b550",
+    "status": "draft",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "5 Money Traps Keeping You Broke",
+    "dueAt": "2026-12-19T00:30:00.000Z"
+  }
+]

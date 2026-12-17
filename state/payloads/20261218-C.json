@@ -5,191 +5,202 @@
   "slot": "evening",
   "pain_point": {
     "category": "low_income_budgeting",
-    "audience_segment": "single income households trying to get out of the paycheck‑to‑paycheck cycle",
-    "statement": "You’re stuck paying the rent on the 1st, then scrambling to buy groceries, and still have no savings.",
-    "real_world_scenario": "At the grocery checkout, you notice the price of milk has jumped, and your paycheck is just enough to cover the essentials.",
+    "audience_segment": "Single-income households juggling rent, groceries, and debt, looking for quick, realistic fixes",
+    "statement": "You’re stuck paying a $200 credit card balance, a $200 utility bill, and a $100 rent hike, while only making $2000 a month.",
+    "real_world_scenario": "At the end of the month you see the credit card bill, the utility statement, and the rent notice and feel like you’ll never catch up.",
     "region_focus": [
       "US"
     ]
   },
   "solution": {
-    "summary": "Stop the paycheck‑to‑paycheck loop by tightening your spending and building a small emergency buffer.",
+    "summary": "These five simple steps cut your monthly costs by $580, leaving you $1,420 to save or spend wisely.",
     "steps": [
       {
-        "action": "Switch",
-        "detail": "to generic store brands and save about $50 a month."
+        "action": "Pay",
+        "detail": "Set up automatic payment to pay your credit card balance in full every month."
       },
       {
-        "action": "Plan",
-        "detail": "a $20 weekly meal plan to cut $80 a month."
+        "action": "Compare",
+        "detail": "Check unit prices at the grocery store and stick to a pre‑written list."
       },
       {
-        "action": "Automate",
-        "detail": "$50 from each paycheck into savings – $100 a month."
+        "action": "Buffer",
+        "detail": "Reserve $50 each month for utility bills to avoid last‑minute overdrafts."
       },
       {
-        "action": "Track",
-        "detail": "expenses with a free app to spot $30 a month in waste."
+        "action": "Negotiate",
+        "detail": "Ask your landlord for a split rent increase or a lease extension."
       },
       {
-        "action": "Use",
-        "detail": "cashback apps for an extra $20 a month."
+        "action": "Shop",
+        "detail": "Buy a reliable used car and commit to a $200/month payment."
       }
     ],
     "realistic_math": {
       "currency": "USD",
       "line_items": [
         {
-          "label": "Generic brands",
-          "amount": 50
+          "label": "Take‑home Pay",
+          "amount": 2000,
+          "highlight": true,
+          "note": ""
         },
         {
-          "label": "Meal plan",
-          "amount": 80
+          "label": "Credit Card Balance",
+          "amount": -200,
+          "highlight": false,
+          "note": ""
         },
         {
-          "label": "Automated savings",
-          "amount": 100
+          "label": "Grocery Savings",
+          "amount": -30,
+          "highlight": false,
+          "note": ""
         },
         {
-          "label": "Expense tracking",
-          "amount": 30
+          "label": "Utility Buffer",
+          "amount": -50,
+          "highlight": false,
+          "note": ""
         },
         {
-          "label": "Cashback",
-          "amount": 20
+          "label": "Rent Increase Buffer",
+          "amount": -100,
+          "highlight": false,
+          "note": ""
+        },
+        {
+          "label": "Car Payment",
+          "amount": -200,
+          "highlight": false,
+          "note": ""
         }
       ],
-      "result_label": "Monthly Savings",
-      "result_amount": 280,
-      "assumptions": "Take‑home pay $2000, grocery $400, savings goals as listed."
+      "result_label": "Remaining after fixes",
+      "result_amount": 1420,
+      "assumptions": "Take‑home pay $2000/month, typical costs as listed."
     },
-    "timeframe": "Start this week and see savings in the next month.",
-    "educational_disclaimer": "I’m not a financial advisor. This is general educational info."
+    "timeframe": "This week",
+    "educational_disclaimer": "This is general information, not personalized financial advice."
   },
   "hook": {
-    "text_overlay": "5 Money Myths Keeping Your Budget in the Red",
+    "text_overlay": "5 Money Traps Keeping You Broke",
     "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
-    "pattern_interrupt_visual": "Number 5 slams onto the screen"
+    "pattern_interrupt_visual": "Number 5 flashes on screen"
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Money Myths Keeping Your Budget in the Red",
+    "header_pill": "5 Money Traps Keeping You Broke in 2026",
     "countdown": [
       {
         "n": 5,
-        "trap_or_myth": "The ‘I’ll buy the name brand’ myth",
-        "realistic_fix": "Swap to store brands and save about $50 a month."
+        "trap_or_myth": "The credit card myth",
+        "realistic_fix": "Pay the balance in full every month"
       },
       {
         "n": 4,
-        "trap_or_myth": "The ‘I’ll eat out to save time’ myth",
-        "realistic_fix": "Plan a $20 weekly meal plan and cut $80 a month."
+        "trap_or_myth": "Relying on $50 grocery sales",
+        "realistic_fix": "Compare unit prices and stick to a list"
       },
       {
         "n": 3,
-        "trap_or_myth": "The ‘I’ll skip savings until I have a cushion’ myth",
-        "realistic_fix": "Automate $50 from each paycheck into savings – $100 a month."
+        "trap_or_myth": "Ignoring a $200 utility bill",
+        "realistic_fix": "Set a $50 monthly buffer"
       },
       {
         "n": 2,
-        "trap_or_myth": "The ‘I’ll track expenses in my head’ myth",
-        "realistic_fix": "Use a free app to spot $30 a month in waste."
+        "trap_or_myth": "Accepting a rent hike",
+        "realistic_fix": "Ask for a split increase or negotiate"
       },
       {
         "n": 1,
-        "trap_or_myth": "The ‘I’ll ignore small credit card fees’ myth",
-        "realistic_fix": "Switch to a no‑fee credit card and save $20 a month."
+        "trap_or_myth": "Thinking cheaper car fixes debt",
+        "realistic_fix": "Use a $200/month payment and buy a reliable used car"
       }
     ],
-    "end_payoff": "Save this for payday and tick off one fix per paycheck. By next month, you could have $280 extra in your pocket.",
-    "target_duration_s": 31.5,
+    "end_payoff": "Save this for payday, and tick off one fix per paycheck. Your budget will breathe.",
+    "target_duration_s": 32.5,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "5 Money Myths Keeping Your Budget in the Red",
-        "on_screen_text": "5 Money Myths Keeping Your Budget in the Red",
-        "broll_query": "busy grocery checkout"
+        "voiceover": "Number 5: The credit card myth. Fix: Pay the balance in full every month.",
+        "on_screen_text": "5: Credit Card Balance",
+        "broll_query": "credit card bill"
       },
       {
         "t_start": 2.5,
-        "t_end": 7.5,
-        "voiceover": "5. The ‘I’ll buy the name brand’ myth. Fix: swap to store brands and save about $50 a month.",
-        "on_screen_text": "5. Name brand myth – save $50",
-        "broll_query": "generic brand groceries"
+        "t_end": 8.5,
+        "voiceover": "Number 4: Relying on $50 grocery sales. Fix: Compare unit prices and stick to a list.",
+        "on_screen_text": "4: Grocery Sale",
+        "broll_query": "shopping list"
       },
       {
-        "t_start": 7.5,
-        "t_end": 12.5,
-        "voiceover": "4. The ‘I’ll eat out to save time’ myth. Fix: plan a $20 weekly meal plan and cut $80 a month.",
-        "on_screen_text": "4. Eating out myth – save $80",
-        "broll_query": "meal prep at home"
+        "t_start": 8.5,
+        "t_end": 14.5,
+        "voiceover": "Number 3: Ignoring a $200 utility bill. Fix: Set a $50 monthly buffer.",
+        "on_screen_text": "3: Utility Bill",
+        "broll_query": "utility bill"
       },
       {
-        "t_start": 12.5,
-        "t_end": 17.5,
-        "voiceover": "3. The ‘I’ll skip savings until I have a cushion’ myth. Fix: automate $50 from each paycheck into savings. That's $100 a month.",
-        "on_screen_text": "3. No savings myth – add $100",
-        "broll_query": "bank app auto transfer"
+        "t_start": 14.5,
+        "t_end": 20.5,
+        "voiceover": "Number 2: Accepting a rent hike. Fix: Ask for a split increase or negotiate.",
+        "on_screen_text": "2: Rent Increase",
+        "broll_query": "rent receipt"
       },
       {
-        "t_start": 17.5,
-        "t_end": 22.5,
-        "voiceover": "2. The ‘I’ll track expenses in my head’ myth. Fix: use a free app to spot $30 a month in waste.",
-        "on_screen_text": "2. Tracking myth – save $30",
-        "broll_query": "phone budgeting app"
+        "t_start": 20.5,
+        "t_end": 26.5,
+        "voiceover": "Number 1: Thinking cheaper car fixes debt. Fix: Use a $200/month payment and buy a reliable used car.",
+        "on_screen_text": "1: Car Debt",
+        "broll_query": "used car"
       },
       {
-        "t_start": 22.5,
-        "t_end": 27.5,
-        "voiceover": "1. The ‘I’ll ignore small credit card fees’ myth. Fix: switch to a no‑fee credit card and save $20 a month.",
-        "on_screen_text": "1. Credit card fee myth – save $20",
-        "broll_query": "credit card statement"
-      },
-      {
-        "t_start": 27.5,
-        "t_end": 31.5,
-        "voiceover": "Save this for payday and tick off one fix per paycheck. By next month, you could have $280 extra in your pocket.",
-        "on_screen_text": "Payoff – save $280",
-        "broll_query": "cashback app"
+        "t_start": 26.5,
+        "t_end": 32.5,
+        "voiceover": "Save this for payday, and tick off one fix per paycheck. Your budget will breathe.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "calendar"
       }
     ]
   },
   "caption": {
-    "body": "Stuck paying rent and still no savings? Here are 5 myths that keep you in the red and how to fix them. Save this for payday and tick off one fix per paycheck.\n5. Name brand myth – save $50\n4. Eating out myth – save $80\n3. No savings myth – add $100\n2. Tracking myth – save $30\n1. Credit card fee myth – save $20\n\nWorking on the income side too? A beginner guide is linked in the first comment below.",
-    "discussion_prompt": "Which of these fixes would you try first on your next paycheck?",
+    "body": "You’re stuck paying a $200 credit card balance, a $200 utility bill, and a $100 rent hike, while only making $2000 a month.\n\n5 Money Traps Keeping You Broke in 2026\n\n1. Pay your credit card balance in full each month.\n2. Compare unit prices at the grocery store.\n3. Set a $50 monthly buffer for utilities.\n4. Ask your landlord for a split rent increase.\n5. Buy a reliable used car and commit to a $200/month payment.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.",
+    "discussion_prompt": "Which of these fixes would you try first on a tight budget?",
     "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
   "hashtags": [
-    "#MoneyMyths",
-    "#BudgetingTips",
-    "#PaycheckToPaycheck"
+    "#Budgeting",
+    "#MoneyTips",
+    "#DebtFree",
+    "#FinancialHealth"
   ],
   "seo": {
-    "primary_keyword": "money myths",
+    "primary_keyword": "budgeting",
     "secondary_keywords": [
-      "budgeting tips",
-      "paycheck to paycheck",
-      "low income budgeting"
+      "credit card",
+      "utilities",
+      "rent",
+      "car payments",
+      "savings"
     ],
-    "alt_text": "A countdown reel showing 5 money myths and realistic fixes for single‑income households."
+    "alt_text": "A series of countdown numbers overlaid on everyday financial scenarios like credit card bills, grocery lists, utility bills, rent receipts, and a used car."
   },
   "voiceover": {
     "engine": "edge-tts",
     "voice": "en-US-AvaMultilingualNeural",
     "speed": 1.0,
-    "script_full": "5 Money Myths Keeping Your Budget in the Red 5. The ‘I’ll buy the name brand’ myth. Fix: swap to store brands and save about $50 a month. 4. The ‘I’ll eat out to save time’ myth. Fix: plan a $20 weekly meal plan and cut $80 a month. 3. The ‘I’ll skip savings until I have a cushion’ myth. Fix: automate $50 from each paycheck into savings. That's $100 a month. 2. The ‘I’ll track expenses in my head’ myth. Fix: use a free app to spot $30 a month in waste. 1. The ‘I’ll ignore small credit card fees’ myth. Fix: switch to a no‑fee credit card and save $20 a month. Save this for payday and tick off one fix per paycheck. By next month, you could have $280 extra in your pocket."
+    "script_full": "Number 5: The credit card myth. Fix: Pay the balance in full every month. Number 4: Relying on $50 grocery sales. Fix: Compare unit prices and stick to a list. Number 3: Ignoring a $200 utility bill. Fix: Set a $50 monthly buffer. Number 2: Accepting a rent hike. Fix: Ask for a split increase or negotiate. Number 1: Thinking cheaper car fixes debt. Fix: Use a $200/month payment and buy a reliable used car. Save this for payday, and tick off one fix per paycheck. Your budget will breathe."
   },
   "broll": {
     "queries": [
-      "busy grocery checkout",
-      "generic brand groceries",
-      "meal prep at home",
-      "bank app auto transfer",
-      "phone budgeting app",
-      "credit card statement",
-      "cashback app"
+      "credit card bill",
+      "shopping list",
+      "utility bill",
+      "rent receipt",
+      "used car",
+      "calendar"
     ],
     "orientation": "portrait",
     "avoid": [
@@ -204,10 +215,10 @@
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Vertical stock footage of everyday shopping and budgeting scenes",
-      "custom_math": "Monthly savings added from each fix",
-      "dynamic_editing": "Smooth transitions and number overlays",
-      "distinct_value": "Clear, realistic steps for low‑income households"
+      "original_framing": "Each countdown number appears in bold, with a quick zoom to the related everyday item.",
+      "custom_math": "We subtracted each cost from a $2000 take‑home pay to show the $1420 left.",
+      "dynamic_editing": "The footage cuts at each number to keep the pace brisk and the viewer engaged.",
+      "distinct_value": "The reel shows how small, realistic changes add up to a meaningful monthly budget boost."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -389,6 +400,11 @@
         "hard": true
       },
       {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
         "check": "voiceover_present",
         "pass": true,
         "hard": true
@@ -415,27 +431,22 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": false,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
@@ -456,13 +467,7 @@
     ]
   },
   "post_id": "20261218-C",
-  "_warnings": [
-    "[pace_words_per_second] segment 2 pace 4.2 words/s is outside natural range",
-    "[pace_words_per_second] segment 3 pace 4.6 words/s is outside natural range",
-    "[pace_words_per_second] segment 4 pace 4.2 words/s is outside natural range",
-    "[pace_words_per_second] segment 5 pace 4.2 words/s is outside natural range",
-    "[pace_words_per_second] segment 6 pace 5.5 words/s is outside natural range"
-  ],
+  "_warnings": [],
   "affiliate": {
     "product_id": "online_money",
     "url": "https://selar.com/8c0n588438",

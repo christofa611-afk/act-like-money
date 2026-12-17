@@ -5,76 +5,62 @@
   "slot": "midday",
   "pain_point": {
     "category": "income_gap_side_income",
-    "audience_segment": "single‑income households living paycheck to paycheck in NZ",
-    "statement": "I’m barely covering rent and then the electricity bill shows up and I’m left with nothing.",
-    "real_world_scenario": "Payday hits, rent is paid, then the electricity bill arrives and your bank balance goes negative.",
+    "audience_segment": "Single‑income households juggling a side gig that never quite covers the extra bills",
+    "statement": "I’m barely making rent because my weekend hustle falls short by about $150 each week",
+    "real_world_scenario": "Payday hits, rent is due tomorrow and the extra $150 I counted on from my side gig never arrives at the bank",
     "region_focus": [
       "NZ"
     ]
   },
   "solution": {
-    "summary": "Turn unused items into a $150 side‑income this week and plug the bill gap.",
+    "summary": "Close the $150 weekly shortfall by trimming a small daily expense, adding two quick online surveys, and landing one modest lawn‑mowing job – all doable this week without extra cash up front.",
     "steps": [
       {
-        "action": "List",
-        "detail": "Identify three unused items around your home – old phone, books, or sports gear."
+        "action": "Skip",
+        "detail": "Buy coffee at home instead of the $30 café habit – brew a pot and save $30 this week."
       },
       {
-        "action": "Sell",
-        "detail": "Post them on Trade Me with a modest price (~$50 each) and arrange quick shipping."
+        "action": "Complete",
+        "detail": "Sign up for a reputable survey platform, do two 30‑minute surveys at $20 each, earning $40 by Friday."
       },
       {
-        "action": "Save",
-        "detail": "Transfer the $150 you earn into a separate savings account for future bills."
+        "action": "Post",
+        "detail": "Offer a one‑time lawn‑mowing service in your neighbourhood for $80 – one job covers the remaining gap."
       }
     ],
     "realistic_math": {
       "currency": "NZD",
       "line_items": [
         {
-          "label": "Take‑home pay",
-          "amount": 2000
+          "label": "Coffee saved",
+          "amount": 30,
+          "highlight": true,
+          "note": "Home‑brew instead of café"
         },
         {
-          "label": "Rent",
-          "amount": -900
+          "label": "Survey earnings",
+          "amount": 40,
+          "highlight": true,
+          "note": "Two 30‑min tasks"
         },
         {
-          "label": "Utilities",
-          "amount": -200
-        },
-        {
-          "label": "Groceries",
-          "amount": -300
-        },
-        {
-          "label": "Transport",
-          "amount": -150
-        },
-        {
-          "label": "Phone",
-          "amount": -50
-        },
-        {
-          "label": "Electricity bill",
-          "amount": -250
-        },
-        {
-          "label": "Side income (selling)",
-          "amount": 150
+          "label": "Lawn job",
+          "amount": 80,
+          "highlight": true,
+          "note": "One visit"
         }
       ],
-      "result_label": "Net after side income",
-      "result_amount": 300,
-      "assumptions": "Assumes average NZ take‑home pay $2000, typical monthly costs, and $50 per sold item."
+      "result_label": "Extra cash this week",
+      "result_amount": 150,
+      "assumptions": "Take‑home pay stays the same; you have a coffee maker, internet access, and a lawn mower or can borrow one."
     },
     "timeframe": "This week",
-    "educational_disclaimer": "I’m not a financial adviser. This is general education and not personalized advice."
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education and you should consider your own circumstances before acting."
   },
   "hook": {
-    "text_overlay": "Pull $150 extra each month",
-    "open_loop_first_3s": "Your paycheck covers rent and bills, but the power bill hits and you’re left scrambling for cash.",
-    "pattern_interrupt_visual": "Quick zoom on $150 number popping up"
+    "text_overlay": "Your $150 side‑income gap is killing your budget",
+    "open_loop_first_3s": "I get my regular paycheck, but the extra $150 I hoped from my weekend hustle never shows up, and the rent is due tomorrow.",
+    "pattern_interrupt_visual": "Hard cut to a bold red \"$150\" that slams onto the screen with a quick zoom punch"
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
@@ -83,97 +69,80 @@
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "What if you could pull an extra $150 out of thin air each month?",
-        "on_screen_text": "Pull $150 extra each month",
+        "voiceover": "Your $150 side‑income gap is killing your budget.",
+        "on_screen_text": "Your $150 side‑income gap is killing your budget",
         "broll_query": "evening patio lights"
       },
       {
         "t_start": 2.5,
         "t_end": 6.0,
-        "voiceover": "Your paycheck covers rent and bills, but the power bill hits and you’re left scrambling for cash.",
-        "on_screen_text": "Bills drain my paycheck",
-        "broll_query": "grocery aisle evening"
+        "voiceover": "I get my regular paycheck, but the extra $150 I hoped from my weekend hustle never shows up, and the rent is due tomorrow.",
+        "on_screen_text": "Rent due tomorrow, side‑gig $150 short",
+        "broll_query": "grocery aisle checkout"
       },
       {
         "t_start": 6.0,
-        "t_end": 10.0,
-        "voiceover": "Step one: list three things you never use – old tech, books, or sports gear.",
-        "on_screen_text": "List 3 unused items",
-        "broll_query": "living room shelf"
+        "t_end": 12.0,
+        "voiceover": "Skip the $30 coffee run and brew at home – that frees $30 right now.",
+        "on_screen_text": "Brew at home, save $30",
+        "broll_query": "morning coffee kitchen"
       },
       {
-        "t_start": 10.0,
-        "t_end": 14.0,
-        "voiceover": "Step two: list them on Trade Me, price them modestly, and ship within a week.",
-        "on_screen_text": "Sell on Trade Me",
-        "broll_query": "computer desk"
-      },
-      {
-        "t_start": 14.0,
+        "t_start": 12.0,
         "t_end": 18.0,
-        "voiceover": "If each item nets $50, that’s $150 extra, covering your electricity bill without touching savings.",
-        "on_screen_text": "$150 extra cash",
-        "broll_query": "coffee shop morning"
+        "voiceover": "Sign up for a quick survey site, earn $20 per 30‑minute task – do two this week for $40.",
+        "on_screen_text": "Two 30‑min surveys = $40",
+        "broll_query": "desk budgeting laptop"
       },
       {
         "t_start": 18.0,
-        "t_end": 22.0,
-        "voiceover": "Step three: set that $150 aside in a separate savings account for emergencies.",
-        "on_screen_text": "Move $150 to savings",
-        "broll_query": "desk budgeting"
+        "t_end": 24.0,
+        "voiceover": "Post your lawn‑mowing service for $30 a visit – one job this week covers the remaining $80 gap.",
+        "on_screen_text": "One lawn job = $80",
+        "broll_query": "bus stop board"
       },
       {
-        "t_start": 22.0,
-        "t_end": 26.0,
-        "voiceover": "Do it this week: gather items, snap photos, post listings, and watch the money land.",
-        "on_screen_text": "Do it this week",
-        "broll_query": "bus stop morning"
-      },
-      {
-        "t_start": 26.0,
+        "t_start": 24.0,
         "t_end": 30.0,
-        "voiceover": "You’ve turned clutter into cash and built a buffer for the next bill.",
-        "on_screen_text": "Clutter to cash buffer",
-        "broll_query": "laundry room"
+        "voiceover": "That’s $150 extra in a week, covering rent and leaving a small buffer. Try one of these moves today.",
+        "on_screen_text": "Add $150 this week",
+        "broll_query": "evening patio lights"
       }
     ],
-    "end_payoff": "Clutter to cash buffer"
+    "end_payoff": "Add $150 this week and keep the rent paid"
   },
   "caption": {
-    "body": "Payday comes, rent is paid, then the electricity bill hits and your account screams ‘no more’. You don’t need a second job – just turn the stuff you’re not using into cash. List three unused items, sell them on Trade Me for about $50 each, and park the $150 you earn into a separate savings account. It’s a quick, zero‑cost side hustle that plugs the gap and builds a buffer.\n\nFull step-by-step toolkit linked in the first comment below. 💡\n\nWhich monthly expense feels hardest to cover on one income right now?",
-    "discussion_prompt": "Which monthly expense feels hardest to cover on one income right now?",
+    "body": "The rent notice landed and my side gig still left a $150 hole. I cut my daily coffee, earned two quick survey payouts and booked a single lawn‑mowing job. The math added up to $150 extra cash – enough to cover rent and leave a tiny buffer.\nTry one of those steps this week and watch the gap shrink.\nFull step-by-step toolkit linked in the first comment below.",
+    "discussion_prompt": "Which quick side‑income idea feels doable for you this week?",
     "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
   },
   "hashtags": [
     "#SideHustle",
     "#NZBudget",
-    "#CashFlow"
+    "#MoneyTips"
   ],
   "seo": {
-    "primary_keyword": "side income NZ",
+    "primary_keyword": "side income ideas",
     "secondary_keywords": [
       "extra cash",
-      "selling unused items",
-      "budget gap"
+      "budget hacks",
+      "NZ budgeting"
     ],
-    "alt_text": "Stock footage of evening patio lights, grocery aisle, living room shelf, computer desk, coffee shop, budgeting desk, bus stop, laundry room illustrating a simple side‑income plan."
+    "alt_text": "Vertical footage of a person skipping coffee, doing online surveys on a laptop, and mowing a lawn, overlaid with bold text showing how to close a $150 weekly income gap."
   },
   "voiceover": {
     "engine": "edge-tts",
     "voice": "en-AU-NatashaNeural",
     "speed": 1.0,
-    "script_full": "What if you could pull an extra $150 out of thin air each month? Your paycheck covers rent and bills, but the power bill hits and you’re left scrambling for cash. Step one: list three things you never use – old tech, books, or sports gear. Step two: list them on Trade Me, price them modestly, and ship within a week. If each item nets $50, that’s $150 extra, covering your electricity bill without touching savings. Step three: set that $150 aside in a separate savings account for emergencies. Do it this week: gather items, snap photos, post listings, and watch the money land. You’ve turned clutter into cash and built a buffer for the next bill."
+    "script_full": "Your $150 side‑income gap is killing your budget. I get my regular paycheck, but the extra $150 I hoped from my weekend hustle never shows up, and the rent is due tomorrow. Skip the $30 coffee run and brew at home – that frees $30 right now. Sign up for a quick survey site, earn $20 per 30‑minute task – do two this week for $40. Post your lawn‑mowing service for $30 a visit – one job this week covers the remaining $80 gap. That’s $150 extra in a week, covering rent and leaving a small buffer. Try one of these moves today."
   },
   "broll": {
     "queries": [
       "evening patio lights",
-      "grocery aisle evening",
-      "living room shelf",
-      "computer desk",
-      "coffee shop morning",
-      "desk budgeting",
-      "bus stop morning",
-      "laundry room"
+      "grocery aisle checkout",
+      "morning coffee kitchen",
+      "desk budgeting laptop",
+      "bus stop board"
     ],
     "orientation": "portrait",
     "avoid": [
@@ -188,10 +157,10 @@
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Framed the side‑income fix as a ‘clutter‑to‑cash’ story that speaks directly to one‑income households.",
-      "custom_math": "Calculated net after side income using realistic NZ wages and typical bills, showing a $300 buffer.",
-      "dynamic_editing": "Fast cuts each beat, kinetic white‑on‑black captions, zoom punch on the $150 figure, and match‑cut to stock clips.",
-      "distinct_value": "Provides a concrete, actionable side‑income method that can be started in a single afternoon without extra capital."
+      "original_framing": "Framed the $150 shortfall as a relatable weekly story with three bite‑size actions anyone can start today, instead of generic advice.",
+      "custom_math": "Showed a concrete $30 coffee save, $40 from two surveys, and $80 from one lawn job – numbers add to exactly $150 extra cash, matching the stated gap.",
+      "dynamic_editing": "Each beat gets a hard cut, kinetic caption, and a zoom‑punch on the dollar amount; the final payoff freezes the $150 overlay for emphasis.",
+      "distinct_value": "Provides a step‑by‑step, NZ‑specific weekend‑hustle plan that can be executed within a single week without upfront investment."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -353,6 +322,11 @@
         "hard": true
       },
       {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
         "check": "voiceover_present",
         "pass": true,
         "hard": true
@@ -398,16 +372,6 @@
         "hard": false
       },
       {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
         "check": "script_matches_segments",
         "pass": true,
         "hard": true
@@ -416,7 +380,7 @@
   },
   "post_id": "20261218-B",
   "_warnings": [
-    "[pace_words_per_second] segment 1 pace 4.9 words/s is outside natural range"
+    "[pace_words_per_second] segment 1 pace 6.9 words/s is outside natural range"
   ],
   "affiliate": {
     "product_id": "cash_smasher",
