@@ -16,5 +16,23 @@
     "format": "C",
     "hook": "5 Money Traps Keeping You Broke",
     "category": "low_income_budgeting"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "A",
+    "hook": "Can you squeeze $50 out of a $2,200 paycheck?",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "B",
+    "hook": "Your score fell after a $500 grocery run\u2026",
+    "category": "credit_score_repair"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "C",
+    "hook": "5 Money Traps Keeping Single-Income Families Broke in 2026",
+    "category": "debt_payoff"
   }
 ]

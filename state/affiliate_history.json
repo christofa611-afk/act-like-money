@@ -13,5 +13,20 @@
     "date": "2026-12-18",
     "format": "C",
     "product_id": "online_money"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "A",
+    "product_id": "online_money"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "B",
+    "product_id": "online_money"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "C",
+    "product_id": "cash_smasher"
   }
 ]

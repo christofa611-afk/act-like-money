@@ -28,5 +28,35 @@
     "hook": "5 Money Traps Keeping You Broke",
     "dueAt": "2026-12-19T00:30:00.000Z",
     "fb_object_id": "122097520107590631"
+  },
+  {
+    "post_id": "20261219-A",
+    "buffer_id": "6b24c1e251188606e615fc3f",
+    "status": "scheduled",
+    "format": "A",
+    "category": "paycheck_to_paycheck",
+    "slot": "morning",
+    "hook": "Can you squeeze $50 out of a $2,200 paycheck?",
+    "dueAt": "2026-12-19T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261219-B",
+    "fb_object_id": "122097706617590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "credit_score_repair",
+    "slot": "midday",
+    "hook": "Your score fell after a $500 grocery run\u2026",
+    "dueAt": "2026-12-19T17:15:00+00:00"
+  },
+  {
+    "post_id": "20261219-C",
+    "fb_object_id": "122097710907590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "debt_payoff",
+    "slot": "evening",
+    "hook": "5 Money Traps Keeping Single-Income Families Broke in 2026",
+    "dueAt": "2026-12-20T00:30:00+00:00"
   }
 ]

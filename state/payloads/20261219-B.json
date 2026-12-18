@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-19",
+  "slot": "midday",
+  "pain_point": {
+    "category": "credit_score_repair",
+    "audience_segment": "Single‑income households juggling bills and trying to boost a slipping credit score",
+    "statement": "My credit score dropped after that $500 grocery bill and now I’m scared of higher loan rates.",
+    "real_world_scenario": "You’re at the checkout, the total hits $500, and a few weeks later the credit‑card company notifies you that your score fell.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "Pay down a small chunk of credit‑card debt now to lower utilization and lift your score.",
+    "steps": [
+      {
+        "action": "Pull",
+        "detail": "Pull your free credit report from AnnualCreditReport.com and check for any errors."
+      },
+      {
+        "action": "Pay",
+        "detail": "Pay $100 toward your highest‑balance credit card this week."
+      },
+      {
+        "action": "Set up",
+        "detail": "Set up an automatic payment to keep the balance under 30 % of the limit each month."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 2500
+        },
+        {
+          "label": "Rent",
+          "amount": -900
+        },
+        {
+          "label": "Utilities",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -300
+        },
+        {
+          "label": "Transport",
+          "amount": -150
+        },
+        {
+          "label": "Other expenses",
+          "amount": -400
+        },
+        {
+          "label": "Minimum credit‑card payment",
+          "amount": -50
+        },
+        {
+          "label": "Extra credit‑card payment",
+          "amount": -100,
+          "highlight": true
+        }
+      ],
+      "result_label": "Cash left after extra payment",
+      "result_amount": 450,
+      "assumptions": "Assumes $2,500 net monthly income and typical single‑income household expenses in the US."
+    },
+    "timeframe": "Do it this week",
+    "educational_disclaimer": "I’m not a licensed financial advisor. This is general education and not personalized advice."
+  },
+  "hook": {
+    "text_overlay": "Your score fell after a $500 grocery run…",
+    "open_loop_first_3s": "That dip is usually caused by high credit utilization, and fixing it can add dozens of points fast.",
+    "pattern_interrupt_visual": "Zoom on a red credit‑score gauge dropping from 720 to 700"
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 18.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Your credit score fell after that $500 grocery run.",
+        "on_screen_text": "Score fell after $500 grocery run",
+        "broll_query": "grocery aisle evening"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "That dip is usually caused by high credit utilization, and fixing it can add dozens of points fast.",
+        "on_screen_text": "High utilization = score dip",
+        "broll_query": "woman checking phone at kitchen table"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "Step one: pull your free credit report and spot any errors.",
+        "on_screen_text": "Pull free credit report",
+        "broll_query": "desktop laptop credit report screen"
+      },
+      {
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "Step two: pay down $100 of your credit‑card balance this week to bring utilization under 30%.",
+        "on_screen_text": "Pay $100 down now",
+        "broll_query": "hand typing payment on phone"
+      },
+      {
+        "t_start": 14.0,
+        "t_end": 18.0,
+        "voiceover": "Result? You keep $450 of cash left, and a healthier score for future loans.",
+        "on_screen_text": "Keep $450 cash, boost score",
+        "broll_query": "morning coffee desk budgeting"
+      }
+    ],
+    "end_payoff": "Pay $100 extra this week and watch your score climb."
+  },
+  "caption": {
+    "body": "Your credit score slipped after that $500 grocery bill and now you’re staring at higher loan rates. It’s a common hit for anyone on a single income, especially when credit utilization spikes.\n\nOne quick fix you can do this week: pull your free credit report, then put an extra $100 toward your credit‑card balance. That drops your utilization below 30 % and can add 20‑30 points to your score, while you still have $450 left for the month.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich part of your credit report feels the hardest to tackle on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which part of your credit report feels the hardest to tackle on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting"
+  ],
+  "seo": {
+    "primary_keyword": "credit score repair",
+    "secondary_keywords": [
+      "single income budget",
+      "cost of living",
+      "paycheck to paycheck"
+    ],
+    "alt_text": "Vertical video showing a grocery aisle, a phone payment, and a budgeting desk with bold white text overlay explaining how a $100 credit‑card payment can boost a credit score."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Your credit score fell after that $500 grocery run. That dip is usually caused by high credit utilization, and fixing it can add dozens of points fast. Step one: pull your free credit report and spot any errors. Step two: pay down $100 of your credit‑card balance this week to bring utilization under 30%. Result? You keep $450 of cash left, and a healthier score for future loans."
+  },
+  "broll": {
+    "queries": [
+      "grocery aisle evening",
+      "woman checking phone at kitchen table",
+      "desktop laptop credit report screen",
+      "hand typing payment on phone",
+      "morning coffee desk budgeting"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the credit‑score dip as a grocery‑run moment that viewers instantly recognize.",
+      "custom_math": "Built a concrete cash‑flow table that shows exactly how a $100 extra payment still leaves $450 usable, proving the tip is affordable.",
+      "dynamic_editing": "Fast zoom on a dropping score gauge, kinetic white‑text captions synced to each beat, and cut‑to‑action B‑roll matching every spoken step.",
+      "distinct_value": "Provides a one‑week, $100 action that directly improves utilization and score, backed by real‑world budgeting numbers for a single‑income US household."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261219-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.1 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.0 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.3,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

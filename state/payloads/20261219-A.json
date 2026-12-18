@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-19",
+  "slot": "morning",
+  "pain_point": {
+    "category": "paycheck_to_paycheck",
+    "audience_segment": "Single‑adult household earning one salary, paying rent and bills in Auckland.",
+    "statement": "I just got my rent bill for $1,800 and my paycheck is only $2,200 after tax—nothing left for groceries or gas.",
+    "real_world_scenario": "Rent due on the 1st, energy bill arrives, and you’re staring at a $2,200 take‑home check while the grocery list is already on the counter.",
+    "region_focus": [
+      "NZ"
+    ]
+  },
+  "solution": {
+    "summary": "A quick budget tweak shows that even on a $2,200 take‑home you can free $50 by negotiating rent and trimming everyday costs.",
+    "steps": [
+      {
+        "action": "Negotiate rent",
+        "detail": "Ask your landlord for a $100 reduction or consider a roommate; a small drop makes a big difference."
+      },
+      {
+        "action": "Trim grocery spend",
+        "detail": "Plan meals, buy store brands, and cut $40 from your grocery bill this week."
+      }
+    ],
+    "realistic_math": {
+      "currency": "NZD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 2200,
+          "highlight": true
+        },
+        {
+          "label": "Rent (negotiated)",
+          "amount": -1700,
+          "highlight": true,
+          "note": "$100 discount"
+        },
+        {
+          "label": "Utilities",
+          "amount": -150,
+          "highlight": false
+        },
+        {
+          "label": "Groceries",
+          "amount": -190,
+          "highlight": true,
+          "note": "Switch to cheapest brands"
+        },
+        {
+          "label": "Transport",
+          "amount": -60,
+          "highlight": false
+        },
+        {
+          "label": "Phone",
+          "amount": -30,
+          "highlight": false
+        },
+        {
+          "label": "Miscellaneous",
+          "amount": -20,
+          "highlight": false
+        }
+      ],
+      "result_label": "Left for savings",
+      "result_amount": 50,
+      "assumptions": "Single adult, Auckland, monthly net pay $2,200, rent $1,800 before negotiation, utilities $150, groceries $230, transport $100, phone $40, misc $20."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "This is educational content, not financial advice. Results may vary based on your personal situation."
+  },
+  "hook": {
+    "text_overlay": "Can you squeeze $50 out of a $2,200 paycheck?",
+    "open_loop_first_3s": "Ever wonder why your rent eats every dollar and you still can’t save?",
+    "pattern_interrupt_visual": "Zoom on the $50 result number flashing gold."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $2,200 Single‑Income Budget Can Still Save $50 in NZ 2026",
+    "subheadline": "One‑person household, Auckland, pay‑day 1st, monthly take‑home $2,200",
+    "highlight_number": "$50/mo",
+    "actionable_step": "Swap one grocery brand for the cheapest option and ask your landlord for a $100 rent discount this week.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "You’re staring at a rent bill of $1,800, an energy charge of $150, and a $2,200 paycheck that barely covers groceries. It feels like there’s nothing left for anything else.\n\nIf you keep your $2,200 income and negotiate $100 off rent, drop grocery spend by $40, cut transport by $40 and phone by $10, the math looks like this: $2,200 – $1,700 – $150 – $190 – $60 – $30 – $20 = $50 left for savings.\n\nStart by calling your landlord today to ask for a $100 rent reduction and switch one grocery item to the store brand. Those two moves can free $50 this month.\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich expense feels hardest to trim when you’re living on one income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which expense feels hardest to trim when you’re living on one income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#PaycheckToPaycheck",
+    "#SingleIncomeBudget",
+    "#SaveMoneyOnGroceries",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "paycheck to paycheck budgeting",
+    "secondary_keywords": [
+      "single income budget",
+      "NZ budgeting tips"
+    ],
+    "alt_text": "Breakdown card showing a NZ $2,200 take‑home pay, rent $1,700, utilities $150, groceries $190, transport $60, phone $30, misc $20, leaving $50 savings, with highlight number $50/mo in gold."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Framed as a single‑person Auckland budget that turns a tight paycheck into a small savings buffer.",
+      "custom_math": "Showed income minus each expense with a $100 rent negotiation and $40 grocery cut, resulting in $50 leftover.",
+      "dynamic_editing": "Gold‑highlighted numbers pop on screen, with a quick zoom on the $50 result.",
+      "distinct_value": "Provides a realistic, NZ‑specific budget tweak that anyone on one income can test this week."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261219-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
