@@ -42,9 +42,9 @@ def _client(space: str):
     from gradio_client import Client
     tok = os.environ.get("HF_TOKEN") or None
     try:
-        return Client(space, hf_token=tok, verbose=False)
-    except TypeError:  # older gradio_client
-        return Client(space, hf_token=tok)
+        return Client(space, token=tok, verbose=False)  # gradio_client >= 1.x
+    except TypeError:
+        return Client(space, hf_token=tok)  # older releases
 
 
 def scene_prompt(seg: dict, payload: dict) -> str:
