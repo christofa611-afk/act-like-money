@@ -16,7 +16,7 @@ on:
       task:
         description: "What to run"
         type: choice
-        options: [produce, followup, health, seo, migrate, aitest]
+        options: [produce, followup, health, seo, migrate, aitest, pinprobe]
         default: produce
 
 permissions:
@@ -96,7 +96,7 @@ jobs:
           git diff --cached --quiet || git commit -m "state: $(date -u +%F)" && git push || true
 
   followup:
-    if: github.event.schedule == '40 * * * *' || (github.event_name == 'workflow_dispatch' && (inputs.task == 'followup' || inputs.task == 'migrate'))
+    if: github.event.schedule == '40 * * * *' || (github.event_name == 'workflow_dispatch' && (inputs.task == 'followup' || inputs.task == 'migrate' || inputs.task == 'pinprobe'))
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
@@ -115,6 +115,9 @@ jobs:
       - name: Move parked Reel drafts onto Facebook (one-off)
         if: inputs.task == 'migrate'
         run: python -m alm.migrate_drafts
+      - name: Probe comment pinning (one-off)
+        if: inputs.task == 'pinprobe'
+        run: python -m alm.pin_probe
       - name: Label + first comment on live posts
         run: python -m alm.followup
       - name: Persist state
