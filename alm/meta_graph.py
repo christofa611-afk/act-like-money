@@ -168,7 +168,10 @@ def delete(object_id: str) -> bool:
 
 def post_views(object_id: str) -> int:
     """Unique views/reach of one of our posts. Needs read_insights; returns 0 without it."""
-    for metric_path, metric in ((f"{object_id}/insights", "post_impressions_unique"),
+    for metric_path, metric in ((f"{object_id}/insights", "post_total_media_view_unique"),
+                                (f"{object_id}/insights", "post_total_media_views_unique"),
+                                (f"{object_id}/insights", "post_media_view"),
+                                (f"{object_id}/insights", "post_impressions_unique"),
                                 (f"{object_id.split('_')[-1]}/video_insights", "blue_reels_play_count"),
                                 (f"{object_id.split('_')[-1]}/video_insights", "post_impressions_unique")):
         try:
@@ -183,16 +186,22 @@ def post_views(object_id: str) -> int:
     return 0
 
 
+LAST_VIEW_ERRORS: list = []
+
+
 def page_monthly_views() -> int:
     """Page-level unique reach over the last 28 days (read_insights), 0 if unavailable."""
-    for metric in ("page_impressions_unique", "page_posts_impressions_unique"):
+    # Meta replaced impressions with "views" metrics (live 15 Jun 2026); older names kept as fallbacks
+    for metric in ("page_total_media_view_unique", "page_media_view", "page_impressions_unique"):
         try:
             b = _get(f"{page_id()}/insights", {"metric": metric, "period": "days_28"})
             for row in b.get("data", []):
                 v = (row.get("values") or [{}])[-1].get("value")
                 if isinstance(v, (int, float)):
                     return int(v)
-        except GraphError:
+            LAST_VIEW_ERRORS.append(f"{metric}: no data")
+        except GraphError as exc:
+            LAST_VIEW_ERRORS.append(f"{metric}: {str(exc)[-120:]}")
             continue
     return 0
 

@@ -96,6 +96,7 @@ if __name__ == "__main__":
         try:
             print("views: page 28d =", meta_graph.page_monthly_views(),
                   "| first post =", meta_graph.post_views("1548319211688701_122097466359590631"))
+            print("view metric notes:", meta_graph.LAST_VIEW_ERRORS)
         except Exception as exc:  # noqa: BLE001
             print("views check failed:", str(exc)[:200])
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
