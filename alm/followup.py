@@ -91,12 +91,15 @@ def run() -> dict:
                 try:
                     it["comment_id"] = meta_graph.comment(oid, it["comment"])
                     it["commented"] = True
+                    it["pinned"] = meta_graph.pin_comment(it["comment_id"])
                 except Exception as exc:  # noqa: BLE001
                     errs.append(f"comment: {str(exc)[:240]}")
             if errs:
                 it["last_error"] = " | ".join(errs)
                 log.append(f"{it['post_id']}: " + it["last_error"])
-            log.append(f"{it['post_id']}: labelled={it['labelled']} commented={it['commented']}")
+            if it.get("commented") and it.get("comment_id") and not it.get("pinned"):
+                it["pinned"] = meta_graph.pin_comment(it["comment_id"])
+            log.append(f"{it['post_id']}: labelled={it['labelled']} commented={it['commented']} pinned={it.get('pinned')}")
         except Exception as exc:  # noqa: BLE001
             it["last_error"] = str(exc)[:300]
             log.append(f"{it['post_id']}: error {it['last_error']}")

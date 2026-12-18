@@ -195,3 +195,12 @@ def page_monthly_views() -> int:
         except GraphError:
             continue
     return 0
+
+
+def pin_comment(comment_id: str) -> bool:
+    """Ask Meta to pin our own comment. Graph accepts is_pinned on comments (success:true);
+    pinning is best-effort because it is not in Meta's public comment docs."""
+    try:
+        return bool(_post(comment_id, {"is_pinned": "true"}).get("success"))
+    except GraphError:
+        return False
