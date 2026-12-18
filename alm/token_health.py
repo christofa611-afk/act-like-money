@@ -92,6 +92,12 @@ if __name__ == "__main__":
     print(json.dumps(res, indent=2))
     if os.environ.get("META_PAGE_TOKEN"):
         print("scheduled on Facebook:", json.dumps(scheduled(), indent=2))
+        print("granted:", res.get("granted"))
+        try:
+            print("views: page 28d =", meta_graph.page_monthly_views(),
+                  "| first post =", meta_graph.post_views("1548319211688701_122097466359590631"))
+        except Exception as exc:  # noqa: BLE001
+            print("views check failed:", str(exc)[:200])
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a") as f:
