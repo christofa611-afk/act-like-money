@@ -20,7 +20,9 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 0
+    "attempts": 1,
+    "fb_object_id": "122097977631590631",
+    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A6rdMmQChv6pRsWaJu9Otow'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AEVANNbSf7vxy3GkPqWwz5s'}"
   },
   {
     "post_id": "20261218-B",
