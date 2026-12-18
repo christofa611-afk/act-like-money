@@ -16,7 +16,7 @@ on:
       task:
         description: "What to run"
         type: choice
-        options: [produce, followup, health, seo, migrate]
+        options: [produce, followup, health, seo, migrate, aitest]
         default: produce
 
 permissions:
@@ -170,3 +170,39 @@ jobs:
           git config user.email "alm-bot@users.noreply.github.com"
           git add state/seo_keywords.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "seo: $(date -u +%Y-%m)" && git pull --rebase && git push) || true
+
+  aitest:
+    if: github.event_name == 'workflow_dispatch' && inputs.task == 'aitest'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Generate one AI still + one AI motion clip (no posting)
+        run: |
+          if [ -n "$HF_TOKEN" ]; then echo "HF_TOKEN: set"; else echo "HF_TOKEN: missing"; fi
+          mkdir -p out
+          python - <<'PY'
+          from pathlib import Path
+          from alm.ai_visuals import make_clip, VisualError
+          seg = {"broll_query": "a woman in her 40s checking her bank app at a kitchen table, morning light"}
+          pay = {"post_id": "aitest", "pain_point": {"region_focus": ["US"]}}
+          for i, allow in ((0, True), (1, False)):
+              try:
+                  c = make_clip(seg, pay, 4.0, Path("out"), i, allow_ai_video=allow)
+                  print(f"clip {i}: {c['source']}")
+              except VisualError as e:
+                  print(f"clip {i}: FAILED {e}")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: aitest-${{ github.run_id }}
+          path: out/
+          retention-days: 3
