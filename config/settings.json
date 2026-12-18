@@ -67,7 +67,10 @@
       "pixabay",
       "pexels"
     ],
-    "_providers_note": "Pexels is optional: with no PEXELS_API_KEY only Pixabay is used."
+    "_providers_note": "Pexels is optional: with no PEXELS_API_KEY only Pixabay is used.",
+    "source": "ai_first",
+    "ai_video_clips_per_reel": 2,
+    "_ai_note": "ai_first: FLUX.1-schnell still -> LTX-Video clip (hook + 1 more, free GPU quota) -> FFmpeg camera motion on the rest; stock footage only if AI image generation fails. HF_TOKEN secret raises the free quota."
   },
   "compliance": {
     "label_synthetic_narration": true,

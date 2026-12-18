@@ -52,6 +52,8 @@ def check() -> dict:
         problems.append("The token is no longer valid (expired, revoked or password changed).")
     if s.get("missing"):
         problems.append(f"Missing permissions: {', '.join(s['missing'])}.")
+    if s.get("valid") and "read_insights" not in (s.get("granted") or []):
+        s["advice"] = "Add read_insights to the token so the system can learn from views, not just reactions."
     for key, label in (("expires_at", "The token expires"), ("data_access_expires_at", "Meta data access ends")):
         ts = s.get(key) or 0
         if ts and ts - now < WARN_DAYS * 86400:

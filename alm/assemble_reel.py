@@ -162,6 +162,18 @@ def assemble(payload: dict, out_path: str, stub: bool = False) -> dict:
                 run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
                      f"testsrc2=size=1080x1920:rate=30:duration={dur + 0.5:.2f}", clip_path])
             else:
+                fcfg = cfg.get("footage", {})
+                if fcfg.get("source", "ai_first") == "ai_first":
+                    from .ai_visuals import VisualError, make_clip
+                    try:
+                        ai_left = fcfg.get("ai_video_clips_per_reel", 2) - sum(
+                            1 for s in report["segments"] if s.get("source") == "ai_video")
+                        c = make_clip(seg, payload, dur, tmp, i, allow_ai_video=ai_left > 0)
+                        clip_path = c["path"]
+                        report["segments"].append({"source": c["source"], "prompt": c["prompt"][-160:]})
+                    except VisualError as exc:
+                        report.setdefault("ai_fallbacks", []).append(f"seg {i}: {exc}")
+            if not clip_path and not stub:
                 from .footage import pick_clip
                 for q in [seg["broll_query"]] + random.sample(GENERIC_QUERIES, 3):
                     c = pick_clip(q, dur, tmp, set(used_ids))

@@ -47,7 +47,8 @@ def _graph_engagement() -> dict:
             continue
         try:
             e = meta_graph.post_engagement(oid)
-            out[it["post_id"]] = e["reactions"] + 3 * e["comments"] + 5 * e["shares"]
+            out[it["post_id"]] = {"eng": e["reactions"] + 3 * e["comments"] + 5 * e["shares"],
+                                  "views": meta_graph.post_views(oid)}
         except Exception:  # noqa: BLE001
             continue
     return out
@@ -61,7 +62,9 @@ def optimize(nodes: list[dict], graph_eng: dict | None = None) -> dict:
     for meta in published:
         n = by_buffer.get(meta.get("buffer_id"))
         v, e = _score(n.get("metrics") or []) if n else (0.0, 0.0)
-        e = max(e, float(graph_eng.get(meta["post_id"], 0)))
+        g = graph_eng.get(meta["post_id"]) or {}
+        e = max(e, float(g.get("eng", 0)))
+        v = max(v, float(g.get("views", 0)))
         if not n and meta["post_id"] not in graph_eng:
             continue
         rows.append({**meta, "views": v, "eng": e, "eng_rate": e / v if v else 0})
@@ -111,6 +114,31 @@ def optimize(nodes: list[dict], graph_eng: dict | None = None) -> dict:
     return opt
 
 
+TARGET_MONTHLY_VIEWS = 25_000
+KPI = STATE / "kpi.json"
+
+
+def _kpi(opt: dict) -> dict:
+    """Track 28-day Page reach against the 25K floor and push the content harder when behind."""
+    from datetime import date
+    from . import meta_graph
+    try:
+        views = meta_graph.page_monthly_views() if meta_graph.enabled() else 0
+    except Exception:  # noqa: BLE001
+        views = 0
+    hist = json.loads(KPI.read_text()) if KPI.exists() else []
+    hist = [h for h in hist if h["date"] != date.today().isoformat()] + [{"date": date.today().isoformat(), "views_28d": views}]
+    KPI.write_text(json.dumps(hist[-400:], indent=2))
+    if views and views < TARGET_MONTHLY_VIEWS:
+        note = (f"REACH BELOW TARGET ({views:,} of {TARGET_MONTHLY_VIEWS:,} views in 28 days): open with the most "
+                "scroll-stopping, specific money moment in the first 1.5 s, use a number in the hook, keep reels "
+                "under 35 s, and favour the best-performing topic above.")
+        opt = {**opt, "notes": [note] + [n for n in opt.get("notes", []) if not n.startswith("REACH BELOW")]}
+        OPT.write_text(json.dumps(opt, indent=2))
+    opt["kpi_views_28d"] = views
+    return opt
+
+
 def run() -> dict:
     try:
         from .buffer_client import fetch_metrics
@@ -118,7 +146,8 @@ def run() -> dict:
             nodes = fetch_metrics()
         except Exception:  # noqa: BLE001 - fall back to Page engagement only
             nodes = []
-        return optimize(nodes, _graph_engagement())
+        opt = optimize(nodes, _graph_engagement())
+        return _kpi(opt)
     except Exception as exc:  # noqa: BLE001 - analytics must never stop uploads
         return {"error": str(exc)[:300]}
 

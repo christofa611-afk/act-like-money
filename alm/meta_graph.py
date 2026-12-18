@@ -152,7 +152,8 @@ def token_status() -> dict:
     d = requests.get(f"{GRAPH}/{VERSION}/debug_token", params={"input_token": t, "access_token": t}, timeout=30).json().get("data", {})
     granted = set(d.get("scopes") or [])
     out = {"valid": bool(d.get("is_valid")), "type": d.get("type"), "expires_at": d.get("expires_at"),
-           "data_access_expires_at": d.get("data_access_expires_at"), "missing": sorted(NEEDED_PERMISSIONS - granted)}
+           "data_access_expires_at": d.get("data_access_expires_at"), "missing": sorted(NEEDED_PERMISSIONS - granted),
+           "granted": sorted(granted)}
     out["ok"] = out["valid"] and not out["missing"]
     return out
 
@@ -163,3 +164,34 @@ def delete(object_id: str) -> bool:
     if r.status_code >= 400 or "error" in body:
         raise GraphError(f"delete {object_id}: HTTP {r.status_code} {str(body.get('error', ''))[:200]}")
     return True
+
+
+def post_views(object_id: str) -> int:
+    """Unique views/reach of one of our posts. Needs read_insights; returns 0 without it."""
+    for metric_path, metric in ((f"{object_id}/insights", "post_impressions_unique"),
+                                (f"{object_id.split('_')[-1]}/video_insights", "blue_reels_play_count"),
+                                (f"{object_id.split('_')[-1]}/video_insights", "post_impressions_unique")):
+        try:
+            b = _get(metric_path, {"metric": metric})
+            for row in b.get("data", []):
+                vals = row.get("values") or [{}]
+                v = vals[-1].get("value")
+                if isinstance(v, (int, float)) and v > 0:
+                    return int(v)
+        except GraphError:
+            continue
+    return 0
+
+
+def page_monthly_views() -> int:
+    """Page-level unique reach over the last 28 days (read_insights), 0 if unavailable."""
+    for metric in ("page_impressions_unique", "page_posts_impressions_unique"):
+        try:
+            b = _get(f"{page_id()}/insights", {"metric": metric, "period": "days_28"})
+            for row in b.get("data", []):
+                v = (row.get("values") or [{}])[-1].get("value")
+                if isinstance(v, (int, float)):
+                    return int(v)
+        except GraphError:
+            continue
+    return 0
