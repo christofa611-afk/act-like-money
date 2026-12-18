@@ -3,6 +3,7 @@ name: act-like-money-daily
 on:
   schedule:
     - cron: "15 4 * * *"     # 04:15 UTC daily: builds + schedules TOMORROW's 3 posts
+    - cron: "5 9 * * *"      # 09:05 UTC backup (GitHub sometimes drops scheduled runs); skips anything already queued
     - cron: "15 16 * * *"    # 16:15 UTC: heartbeat check
     - cron: "40 * * * *"     # hourly: AI label + first comment on posts that just went live
     - cron: "0 5 1 * *"      # 1st of each month 05:00 UTC: SEO keyword refresh
@@ -28,7 +29,7 @@ concurrency:
 
 jobs:
   produce:
-    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'produce') || github.event.schedule == '15 4 * * *'
+    if: (github.event_name == 'workflow_dispatch' && inputs.task == 'produce') || github.event.schedule == '15 4 * * *' || github.event.schedule == '5 9 * * *'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     env:

@@ -118,7 +118,14 @@ def main(argv=None) -> int:
                     failures.append(r["post_id"])
                 items.append(it)
 
+        already = set()
+        if not a.dry_run:  # idempotent: a backup or repeated run never double-posts a day
+            pubf = STATE / "published.json"
+            already = {p_["post_id"] for p_ in (json.loads(pubf.read_text()) if pubf.exists() else [])}
         for i, fmt in enumerate(("A", "B", "C")):
+            if f"{day:%Y%m%d}-{fmt}" in already:
+                print(f"[{fmt}] already queued for {day}, skipping", file=sys.stderr)
+                continue
             if i and not a.offline:
                 time.sleep(60)  # let Groq's free tokens-per-minute window reset between posts
             heartbeat("generate", format=fmt)
