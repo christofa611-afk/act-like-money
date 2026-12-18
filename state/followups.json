@@ -20,9 +20,9 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 1,
+    "attempts": 2,
     "fb_object_id": "122097977631590631",
-    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A6rdMmQChv6pRsWaJu9Otow'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AEVANNbSf7vxy3GkPqWwz5s'}"
+    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A-EeMFY2_KTwLgHt0P_U4nF'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A4v6M2GLN9BXIt9oZkY_s1v'}"
   },
   {
     "post_id": "20261218-B",
@@ -31,8 +31,9 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 0,
-    "fb_object_id": "122097519951590631"
+    "attempts": 1,
+    "fb_object_id": "122097519951590631",
+    "last_error": "comment: 122097519951590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AuEe6o-aEnivGymdhRY1J4G'}"
   },
   {
     "post_id": "20261218-C",
