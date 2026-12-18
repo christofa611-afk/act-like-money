@@ -41,6 +41,9 @@ def render_and_queue(payload: dict, tmp: Path, dry: bool, stub: bool) -> dict:
         rep = assemble(payload, str(tmp / f"{payload['post_id']}.mp4"), stub=stub)
         media = rep["out"]
         item["footage"] = rep["segments"]
+        item["ai_fallbacks"] = rep.get("ai_fallbacks", [])
+        print(f"[{payload['format']}] visuals: " + ", ".join(sorted({sg.get('source', 'stock') for sg in rep['segments']}))
+              + (f" | fallback: {rep['ai_fallbacks'][0]}" if rep.get("ai_fallbacks") else ""), flush=True)
     item["media"] = media
     if dry:
         item["queue"] = {"ok": False, "error": "dry run (not sent to Buffer)"}

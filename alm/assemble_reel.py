@@ -163,7 +163,7 @@ def assemble(payload: dict, out_path: str, stub: bool = False) -> dict:
                      f"testsrc2=size=1080x1920:rate=30:duration={dur + 0.5:.2f}", clip_path])
             else:
                 fcfg = cfg.get("footage", {})
-                if fcfg.get("source", "ai_first") == "ai_first":
+                if fcfg.get("source", "ai_first") == "ai_first" and not report.get("ai_disabled"):
                     from .ai_visuals import VisualError, make_clip
                     try:
                         ai_left = fcfg.get("ai_video_clips_per_reel", 2) - sum(
@@ -173,6 +173,7 @@ def assemble(payload: dict, out_path: str, stub: bool = False) -> dict:
                         report["segments"].append({"source": c["source"], "prompt": c["prompt"][-160:]})
                     except VisualError as exc:
                         report.setdefault("ai_fallbacks", []).append(f"seg {i}: {exc}")
+                        report["ai_disabled"] = True  # keep the rest of this reel visually consistent (stock)
             if not clip_path and not stub:
                 from .footage import pick_clip
                 for q in [seg["broll_query"]] + random.sample(GENERIC_QUERIES, 3):
