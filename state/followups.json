@@ -42,32 +42,32 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 4,
+    "attempts": 5,
     "fb_object_id": "122097520107590631",
-    "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AQxwXHGafS0FgQe7UwgxYwI'}"
+    "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AYlPcf6hSOKzMhyhrW-kRF-'}"
   },
   {
     "commented": false,
     "labelled": false,
-    "attempts": 2,
+    "attempts": 3,
     "post_id": "20261219-A",
     "buffer_id": "6b24c1e251188606e615fc3f",
     "due_ts": 1797683400,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
     "label": true,
     "fb_object_id": "122098848729590631",
-    "last_error": "label: 122098848729590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AkTdmYpdabN0mS-t-KsTkEc'} | comment: 122098848729590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Aniu6q-J3wua8oxbP0UoaxX'}"
+    "last_error": "label: 122098848729590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AMCXY0dMXmYOgV030siToi8'} | comment: 122098848729590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AUA3bQZhLBmrCsJrK0taQ22'}"
   },
   {
     "commented": false,
     "labelled": true,
-    "attempts": 1,
+    "attempts": 2,
     "post_id": "20261219-B",
     "fb_object_id": "122097706617590631",
     "due_ts": 1797700500,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
     "label": false,
-    "last_error": "comment: 122097706617590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'ASXu6iUWsjhAI6hRV1ToZt0'}"
+    "last_error": "comment: 122097706617590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AaSn3jjngbNEg8C1ccYTW5H'}"
   },
   {
     "commented": false,
