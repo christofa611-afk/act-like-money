@@ -20,9 +20,9 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 4,
+    "attempts": 5,
     "fb_object_id": "122097977631590631",
-    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Aa93XrUWxQ0lbtvyUYo0Gzg'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A2RlrboCREHwYVqyMf4UDio'}"
+    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A4RgN1oMDGCIpP_zWsn9H_R'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A3afNjfV98CUbos8otMDiQR'}"
   },
   {
     "post_id": "20261218-B",
@@ -31,9 +31,9 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 3,
+    "attempts": 4,
     "fb_object_id": "122097519951590631",
-    "last_error": "comment: 122097519951590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'An-PfUoTMoLqaM2-VZxqYkF'}"
+    "last_error": "comment: 122097519951590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AuTx1ezvcNTivc9jxdjrqeh'}"
   },
   {
     "post_id": "20261218-C",
@@ -42,9 +42,9 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 1,
+    "attempts": 2,
     "fb_object_id": "122097520107590631",
-    "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'APgLjonjXLEE4unQPY2WZ2G'}"
+    "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AdcRsgie9vRhK3I5bRQVvc9'}"
   },
   {
     "commented": false,
