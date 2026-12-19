@@ -20,9 +20,9 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 5,
+    "attempts": 6,
     "fb_object_id": "122097977631590631",
-    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A4RgN1oMDGCIpP_zWsn9H_R'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A3afNjfV98CUbos8otMDiQR'}"
+    "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A2Y_RvbwkLKN3RadlT331Px'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AlzkKixNF4JXlY103nFeKFx'}"
   },
   {
     "post_id": "20261218-B",
@@ -31,9 +31,9 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 4,
+    "attempts": 5,
     "fb_object_id": "122097519951590631",
-    "last_error": "comment: 122097519951590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AuTx1ezvcNTivc9jxdjrqeh'}"
+    "last_error": "comment: 122097519951590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AO0WncWx-8GM0IDrVMbPzHI'}"
   },
   {
     "post_id": "20261218-C",
@@ -42,19 +42,21 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 2,
+    "attempts": 3,
     "fb_object_id": "122097520107590631",
-    "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AdcRsgie9vRhK3I5bRQVvc9'}"
+    "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AeTMfpkjIRolqDuiH4PfMl8'}"
   },
   {
     "commented": false,
     "labelled": false,
-    "attempts": 0,
+    "attempts": 1,
     "post_id": "20261219-A",
     "buffer_id": "6b24c1e251188606e615fc3f",
     "due_ts": 1797683400,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
-    "label": true
+    "label": true,
+    "fb_object_id": "122098848729590631",
+    "last_error": "label: 122098848729590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AR-jGugpaqKbBfMjuZjPlEl'} | comment: 122098848729590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AMC7tPwfk46RIRqGgsp3M8L'}"
   },
   {
     "commented": false,
