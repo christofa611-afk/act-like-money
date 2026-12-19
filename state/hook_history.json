@@ -52,5 +52,11 @@
     "format": "C",
     "hook": "5 Myths You\u2019re Paying For Every Month",
     "category": "single_income_budget"
+  },
+  {
+    "date": "2026-12-20",
+    "format": "C",
+    "hook": "Grocery bill $212 + $45 gas pump = panic mode",
+    "category": "rising_living_costs"
   }
 ]

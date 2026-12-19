@@ -78,5 +78,15 @@
     "slot": "midday",
     "hook": "\u00a350 vanished from my paycheck",
     "dueAt": "2026-12-20T17:15:00.000Z"
+  },
+  {
+    "post_id": "20261220-C",
+    "buffer_id": "6b269d03f5ecdd771ccf0b1c",
+    "status": "draft",
+    "format": "C",
+    "category": "rising_living_costs",
+    "slot": "evening",
+    "hook": "Grocery bill $212 + $45 gas pump = panic mode",
+    "dueAt": "2026-12-21T00:30:00.000Z"
   }
 ]

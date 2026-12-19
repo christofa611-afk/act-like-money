@@ -4,223 +4,206 @@
   "publish_date": "2026-12-20",
   "slot": "evening",
   "pain_point": {
-    "category": "single_income_budget",
-    "audience_segment": "Single-income families juggling rent, bills, and groceries",
-    "statement": "I’m staring at my $1,200 rent bill and still can’t find $30 for the kids’ school shoes.",
-    "real_world_scenario": "Rent due on the 1st and the school just sent a $30 shoes notice the same day.",
+    "category": "rising_living_costs",
+    "audience_segment": "Single‑income households living paycheck to paycheck, trying to stretch every dollar",
+    "statement": "My grocery bill just hit $212, the gas pump added $45, and I’m left scrambling to make ends meet.",
+    "real_world_scenario": "At the checkout the total rings $212, then I see the gas pump $45 and my kid’s shoes $30 – I’m $287 over my weekly budget.",
     "region_focus": [
       "US"
     ]
   },
   "solution": {
-    "summary": "By ditching brand‑name groceries, wasting power, costly car trips, overpaying rent and phone, you can free up nearly $200 each month without extra income.",
+    "summary": "Bust five common cost‑of‑living myths and free up about $80 each month.",
     "steps": [
       {
-        "action": "Swap brand‑name for store‑brand groceries",
-        "detail": "Check the weekly circular, buy generics, and you’ll save about $15 each week."
+        "action": "Switch",
+        "detail": "to a discount grocery store and use coupons to shave $30 off your monthly grocery spend."
       },
       {
-        "action": "Turn off standby power and adjust thermostat",
-        "detail": "Unplug chargers, set AC to 78°F and lower water heater to 120°F; roughly $20 saved each month."
+        "action": "Turn off",
+        "detail": "lights, install LED bulbs and lower thermostat 2° to save $15 each month."
       },
       {
-        "action": "Replace occasional drives with public transit or car‑share",
-        "detail": "Use the bus or a rideshare app for trips under 5 mi; saves about $50 per month."
+        "action": "Carpool",
+        "detail": "twice weekly with a neighbor to cut gas costs by $20 per month."
       },
       {
-        "action": "Ask landlord for a rent discount",
-        "detail": "Explain your single‑income situation and request a 5% discount or month‑to‑month lease; could free up $50."
+        "action": "Downgrade",
+        "detail": "your phone plan to a $10 cheaper tier, saving $10 monthly."
       },
       {
-        "action": "Switch to a prepaid phone plan",
-        "detail": "Drop to a $30 prepaid plan and cancel extra data; saves $15 each month."
+        "action": "Cancel",
+        "detail": "one unused streaming subscription to pocket an extra $5 each month."
       }
     ],
     "realistic_math": {
       "currency": "USD",
       "line_items": [
         {
-          "label": "Generic grocery savings",
-          "amount": 60,
-          "highlight": true,
-          "note": "$15/week ×4"
+          "label": "Discount grocery savings",
+          "amount": 30,
+          "highlight": true
         },
         {
-          "label": "Utility power‑down savings",
-          "amount": 20,
-          "highlight": false,
-          "note": "$20/mo"
+          "label": "LED & thermostat savings",
+          "amount": 15
         },
         {
-          "label": "Transit/car‑share savings",
-          "amount": 50,
-          "highlight": false,
-          "note": "$50/mo"
+          "label": "Carpool gas savings",
+          "amount": 20
         },
         {
-          "label": "Rent negotiation savings",
-          "amount": 50,
-          "highlight": false,
-          "note": "$50/mo"
+          "label": "Phone plan downgrade",
+          "amount": 10
         },
         {
-          "label": "Phone plan downgrade savings",
-          "amount": 15,
-          "highlight": false,
-          "note": "$15/mo"
+          "label": "Streaming cancellation",
+          "amount": 5
         }
       ],
-      "result_label": "Potential monthly savings",
-      "result_amount": 195,
-      "assumptions": "Based on a typical US single‑income household with $2,200 monthly take‑home pay and average expenses; savings assume full implementation of each fix."
+      "result_label": "Total monthly savings",
+      "result_amount": 80,
+      "assumptions": "Based on a typical US single‑income household earning $2,800 net per month; savings are incremental and assume you adopt each fix immediately."
     },
-    "timeframe": "Implement these fixes over the next week.",
-    "educational_disclaimer": "I’m not a licensed financial advisor; this is educational content based on typical US budgeting."
+    "timeframe": "Start each fix this week; savings appear on next month’s bill.",
+    "educational_disclaimer": "I’m not a licensed financial advisor. This is general education and not personalized advice."
   },
   "hook": {
-    "text_overlay": "5 Myths You’re Paying For Every Month",
-    "open_loop_first_3s": "Number 1 is the hidden cost nobody on one income talks about.",
-    "pattern_interrupt_visual": "Quick cut to a flashing $0 on screen with a slam sound"
+    "text_overlay": "Grocery bill $212 + $45 gas pump = panic mode",
+    "open_loop_first_3s": "Number 1 is the one most people overlook, even though it could shave $30 off your grocery spend.",
+    "pattern_interrupt_visual": "Flash of $212 total, quick cut to a shocked expression"
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Money Myths Keeping Single-Income Families Broke in 2026",
+    "header_pill": "5 Cost‑of‑Living Myths Busted for Single‑Income Families 2026",
     "countdown": [
       {
         "n": 5,
-        "trap_or_myth": "You need brand‑name groceries",
-        "realistic_fix": "Buy store‑brand items; save about $15 each week"
+        "trap_or_myth": "Myth: You have to shop at the big chain for the best prices",
+        "realistic_fix": "Switch to a discount grocer and use coupons – you can save $30 a month."
       },
       {
         "n": 4,
-        "trap_or_myth": "Utilities can’t be lowered",
-        "realistic_fix": "Turn off standby power, set AC to 78°F, lower water heater; save $20/mo"
+        "trap_or_myth": "Myth: Leaving lights on won’t affect the bill much",
+        "realistic_fix": "Turn off lights, use LED bulbs and set thermostat 2° lower – save $15 monthly."
       },
       {
         "n": 3,
-        "trap_or_myth": "You must keep your car",
-        "realistic_fix": "Use public transit or a car‑share for short trips; save $50/mo"
+        "trap_or_myth": "Myth: Driving alone is the only way to get to work",
+        "realistic_fix": "Carpool twice a week – cut gas by $20 each month."
       },
       {
         "n": 2,
-        "trap_or_myth": "Rent is set in stone",
-        "realistic_fix": "Ask landlord for a 5% discount or month‑to‑month lease; save $50/mo"
+        "trap_or_myth": "Myth: Your current phone plan is the cheapest you can get",
+        "realistic_fix": "Downgrade to a $10 cheaper plan – save $10 monthly."
       },
       {
         "n": 1,
-        "trap_or_myth": "Your phone plan is fixed",
-        "realistic_fix": "Switch to a $30 prepaid plan, drop extra data; save $15/mo"
+        "trap_or_myth": "Myth: You need every streaming service you signed up for",
+        "realistic_fix": "Cancel one unused subscription – save $5 each month."
       }
     ],
-    "end_payoff": "Save this for payday and tick off one fix each paycheck to watch your budget grow.",
-    "target_duration_s": 26.5,
+    "end_payoff": "Save this for payday and tick off one fix each paycheck to keep more of your hard‑earned money.",
+    "target_duration_s": 30.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Feeling the rent hit and still short for school shoes? Let’s bust the myths draining your cash.",
-        "on_screen_text": "5 Myths You’re Paying For Every Month",
-        "broll_query": "person looking at bills at kitchen table"
+        "voiceover": "When your grocery bill hits $212 and the gas pump adds $45…",
+        "on_screen_text": "Grocery bill $212 + $45 gas pump = panic mode",
+        "broll_query": "grocery checkout total flashing"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.5,
-        "voiceover": "Myth five: you need brand‑name groceries. Fix: buy the store brand, you’ll save about fifteen dollars each week.",
-        "on_screen_text": "5. Brand‑name = $15/week",
-        "broll_query": "grocery aisle generic products"
+        "t_end": 7.5,
+        "voiceover": "Myth five: You have to shop at the big chain for the best prices. Switch to a discount grocer and use coupons – you can save $30 a month.",
+        "on_screen_text": "5. Discount grocer = $30",
+        "broll_query": "discount grocery aisle"
       },
       {
-        "t_start": 6.5,
-        "t_end": 10.5,
-        "voiceover": "Myth four: utilities can’t be lowered. Fix: turn off standby, set AC to 78°F, lower water heater; shave off twenty dollars a month.",
-        "on_screen_text": "4. Trim power = $20/mo",
-        "broll_query": "hand unplugging charger thermostat"
+        "t_start": 7.5,
+        "t_end": 12.5,
+        "voiceover": "Myth four: Leaving lights on won’t affect the bill much. Turn off lights, use LED bulbs and set thermostat two degrees lower – save $15 monthly.",
+        "on_screen_text": "4. LEDs & thermostat = $15",
+        "broll_query": "LED light switch"
       },
       {
-        "t_start": 10.5,
-        "t_end": 14.5,
-        "voiceover": "Myth three: you must keep your car. Fix: use public transit or a car‑share for short trips, save about fifty dollars each month.",
-        "on_screen_text": "3. Car‑share = $50/mo",
-        "broll_query": "bus stop rideshare app"
+        "t_start": 12.5,
+        "t_end": 17.5,
+        "voiceover": "Myth three: Driving alone is the only way to get to work. Carpool twice a week – cut gas by $20 each month.",
+        "on_screen_text": "3. Carpool = $20",
+        "broll_query": "carpool meeting"
       },
       {
-        "t_start": 14.5,
-        "t_end": 18.5,
-        "voiceover": "Myth two: rent is set in stone. Fix: ask your landlord for a five percent discount or a month‑to‑month lease, could free up fifty dollars.",
-        "on_screen_text": "2. Rent negotiate = $50/mo",
-        "broll_query": "person talking to landlord"
-      },
-      {
-        "t_start": 18.5,
+        "t_start": 17.5,
         "t_end": 22.5,
-        "voiceover": "Myth one: your phone plan is fixed. Fix: switch to a thirty‑dollar prepaid plan, drop extra data, save fifteen dollars monthly.",
-        "on_screen_text": "1. Phone downgrade = $15/mo",
-        "broll_query": "phone plan screen"
+        "voiceover": "Myth two: Your current phone plan is the cheapest you can get. Downgrade to a $10 cheaper plan – save $10 monthly.",
+        "on_screen_text": "2. Phone downgrade = $10",
+        "broll_query": "phone plan comparison"
       },
       {
         "t_start": 22.5,
-        "t_end": 26.5,
-        "voiceover": "Put these moves together, you could save nearly two hundred dollars each month. Save this for payday and tick off one fix each paycheck.",
+        "t_end": 27.5,
+        "voiceover": "Myth one: You need every streaming service you signed up for. Cancel one unused subscription – save $5 each month.",
+        "on_screen_text": "1. Cancel service = $5",
+        "broll_query": "streaming app cancel"
+      },
+      {
+        "t_start": 27.5,
+        "t_end": 30.0,
+        "voiceover": "Save this for payday and tick off one fix each paycheck to keep more of your hard‑earned money.",
         "on_screen_text": "Save this for payday",
-        "broll_query": "happy person holding saved cash"
+        "broll_query": "hand writing checklist"
       }
     ]
   },
   "caption": {
-    "body": "Rent hit on the 1st and the school just sent a $30 shoes notice. You’re watching the same dollars disappear. Here are five quick myth‑busting fixes you can start this week:\n\n5️⃣ Switch to store‑brand groceries – save ~$15/week.\n4️⃣ Turn off standby power and set AC to 78°F – save ~$20/month.\n3️⃣ Use bus or car‑share for short trips – save ~$50/month.\n2️⃣ Ask your landlord for a 5% rent discount – save ~$50/month.\n1️⃣ Drop to a $30 prepaid phone plan – save ~$15/month.\n\nFull step-by-step toolkit linked in the first comment below.\n\nWhich of these fixes feels most doable for you right now?\n\nWhich monthly expense is hardest to cut on one income right now?\n\nEducational example only, not financial advice.",
-    "discussion_prompt": "Which monthly expense is hardest to cut on one income right now?",
-    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+    "body": "Your grocery bill just hit $212, the gas pump added $45, and you’re left scrambling to make ends meet. Here are 5 cost‑of‑living myths you can bust this week to save about $80 a month: 5️⃣ Switch to a discount grocer – $30 saved. 4️⃣ Use LEDs & lower thermostat – $15 saved. 3️⃣ Carpool twice a week – $20 saved. 2️⃣ Downgrade phone plan – $10 saved. 1️⃣ Cancel an unused streaming service – $5 saved. Working on the income side too? A beginner guide is linked in the first comment below. Which myth are you tackling first?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which myth are you tackling first?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
   "hashtags": [
     "#SingleIncomeBudget",
-    "#PaycheckToPaycheck",
-    "#SaveMoneyOnGroceries",
     "#CostOfLiving",
-    "#EmergencyFund"
+    "#PaycheckToPaycheck",
+    "#SaveMoneyOnGroceries"
   ],
   "seo": {
-    "primary_keyword": "single income budget",
+    "primary_keyword": "cost of living",
     "secondary_keywords": [
+      "single income budget",
       "paycheck to paycheck",
-      "low income budgeting",
-      "budget for single parents",
-      "save money on groceries"
+      "save money on groceries",
+      "low income budgeting"
     ],
-    "alt_text": "Vertical reel showing five money myths and realistic fixes for single‑income households, with on‑screen numbers and relatable footage."
+    "alt_text": "A vertical reel showing five cost‑of‑living myths being busted with quick tips and savings amounts for a single‑income household."
   },
   "voiceover": {
     "engine": "edge-tts",
     "voice": "en-US-AndrewMultilingualNeural",
     "speed": 1.0,
-    "script_full": "Feeling the rent hit and still short for school shoes? Let’s bust the myths draining your cash. Myth five: you need brand‑name groceries. Fix: buy the store brand, you’ll save about fifteen dollars each week. Myth four: utilities can’t be lowered. Fix: turn off standby, set AC to 78°F, lower water heater; shave off twenty dollars a month. Myth three: you must keep your car. Fix: use public transit or a car‑share for short trips, save about fifty dollars each month. Myth two: rent is set in stone. Fix: ask your landlord for a five percent discount or a month‑to‑month lease, could free up fifty dollars. Myth one: your phone plan is fixed. Fix: switch to a thirty‑dollar prepaid plan, drop extra data, save fifteen dollars monthly. Put these moves together, you could save nearly two hundred dollars each month. Save this for payday and tick off one fix each paycheck."
+    "script_full": "When your grocery bill hits $212 and the gas pump adds $45… Myth five: You have to shop at the big chain for the best prices. Switch to a discount grocer and use coupons – you can save $30 a month. Myth four: Leaving lights on won’t affect the bill much. Turn off lights, use LED bulbs and set thermostat two degrees lower – save $15 monthly. Myth three: Driving alone is the only way to get to work. Carpool twice a week – cut gas by $20 each month. Myth two: Your current phone plan is the cheapest you can get. Downgrade to a $10 cheaper plan – save $10 monthly. Myth one: You need every streaming service you signed up for. Cancel one unused subscription – save $5 each month. Save this for payday and tick off one fix each paycheck to keep more of your hard‑earned money."
   },
   "broll": {
-    "orientation": "portrait",
     "queries": [
-      "person looking at bills at kitchen table",
-      "grocery aisle generic products",
-      "hand unplugging charger thermostat",
-      "bus stop rideshare app",
-      "person talking to landlord",
-      "phone plan screen",
-      "happy person holding saved cash"
+      "grocery checkout total flashing",
+      "discount grocery aisle",
+      "LED light switch",
+      "carpool meeting",
+      "phone plan comparison",
+      "streaming app cancel",
+      "hand writing checklist"
     ],
-    "avoid": [
-      "faces close-up",
-      "hands close-up",
-      "text",
-      "logos",
-      "watermark"
-    ]
+    "orientation": "portrait"
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "First hook uses a specific rent‑and‑shoes moment to grab attention, then each countdown item pairs a myth with a concrete weekly or monthly saving.",
-      "custom_math": "Savings are calculated by multiplying weekly grocery savings ($15) by 4 weeks and adding monthly utility, transit, rent, and phone savings for a total of $195 per month.",
-      "dynamic_editing": "Fast cuts every 4 seconds, kinetic captions synced to voice, and a flashing $0 visual in the first 2.5 seconds keep viewers engaged.",
-      "distinct_value": "Provides a ready‑to‑use checklist that single‑income families can implement in one week without extra income."
+      "original_framing": "Each myth is illustrated with real‑world stock clips that match everyday situations, making the advice feel tangible.",
+      "custom_math": "Savings calculations are based on typical US household expenses and show exact monthly impact.",
+      "dynamic_editing": "Fast cuts, number overlays and kinetic captions keep viewers engaged throughout the 30‑second reel.",
+      "distinct_value": "Provides actionable, low‑cost fixes that anyone on one income can start this week."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -480,18 +463,18 @@
   },
   "post_id": "20261220-C",
   "_warnings": [
-    "[pace_words_per_second] segment 1 pace 4.5 words/s is outside natural range",
-    "[pace_words_per_second] segment 2 pace 5.8 words/s is outside natural range",
-    "[pace_words_per_second] segment 3 pace 5.8 words/s is outside natural range",
-    "[pace_words_per_second] segment 4 pace 6.2 words/s is outside natural range",
-    "[pace_words_per_second] segment 5 pace 5.2 words/s is outside natural range",
-    "[pace_words_per_second] segment 6 pace 6.0 words/s is outside natural range"
+    "[pace_words_per_second] segment 1 pace 5.8 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 5.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.6 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 4.4 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 4.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 7.2 words/s is outside natural range"
   ],
   "affiliate": {
     "product_id": "online_money",
     "url": "https://selar.com/8c0n588438",
-    "match_type": "direct",
-    "score": 0.633,
-    "pinned_comment": "As promised, the toolkit: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }
