@@ -1,0 +1,368 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-20",
+  "slot": "midday",
+  "pain_point": {
+    "category": "paycheck_to_paycheck",
+    "audience_segment": "single‑income households living paycheck to paycheck in the UK",
+    "statement": "I can’t figure out where that extra £50 disappears right after payday.",
+    "real_world_scenario": "At the grocery checkout, the total jumps to £78 even though I only expected £58.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "solution": {
+    "summary": "Swap cheap staples and cut one takeaway to free £50 this month, then stash it in a separate savings envelope.",
+    "steps": [
+      {
+        "action": "Swap",
+        "detail": "Buy the store‑brand version of one staple (e.g., cereal) and set aside the £20 you’d spend on the name‑brand in a cash envelope."
+      },
+      {
+        "action": "Skip",
+        "detail": "Leave the takeaway for tonight and move the £30 you’d spend into your emergency‑fund envelope."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Cereal swap saving",
+          "amount": 20,
+          "highlight": true
+        },
+        {
+          "label": "Takeaway skip saving",
+          "amount": 30,
+          "highlight": true
+        }
+      ],
+      "result_label": "Total weekly savings",
+      "result_amount": 50,
+      "assumptions": "Based on a typical UK net monthly pay of £1,500, grocery spend £250, takeaway £30 per week."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I'm not a financial advisor. This is general education and you should consider your own situation before acting."
+  },
+  "hook": {
+    "text_overlay": "£50 vanished from my paycheck",
+    "open_loop_first_3s": "Ever wonder where that extra £50 disappears right after payday?",
+    "pattern_interrupt_visual": "Zoom‑in on a £50 note flashing on screen"
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 18.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "£50 vanished from my paycheck before I even opened my email.",
+        "on_screen_text": "£50 vanished from paycheck",
+        "broll_query": "morning coffee shop"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "I was at the checkout, the total hit £78 and I hadn't budgeted that extra.",
+        "on_screen_text": "Unexpected £78 grocery bill",
+        "broll_query": "woman grocery aisle evening"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "Here’s a simple fix: swap one brand of cereal for the store label and use a £20 cash envelope.",
+        "on_screen_text": "Swap cereal, use cash envelope",
+        "broll_query": "store shelf cereal"
+      },
+      {
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "Next, pause one takeaway this week and put that £30 into your emergency fund.",
+        "on_screen_text": "Skip takeaway, save £30",
+        "broll_query": "takeaway shop front"
+      },
+      {
+        "t_start": 14.0,
+        "t_end": 18.0,
+        "voiceover": "Do both and you’ll free up £50 this month without feeling pinched.",
+        "on_screen_text": "Free £50 this month",
+        "broll_query": "happy person at bus stop"
+      }
+    ],
+    "end_payoff": "Save £50 this week by swapping a cereal and skipping one takeaway – your first step to an emergency fund."
+  },
+  "caption": {
+    "body": "Ever notice a £50 dip right after payday? I felt the same when my grocery bill jumped to £78 at the checkout. I swapped my favourite cereal for the store brand and used a £20 cash envelope, then skipped a usual takeaway and tucked the £30 I’d have spent into my emergency fund. That simple switch freed up £50 this month without feeling hungry. Give it a try this week and start building that first safety net.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich everyday expense feels hardest to trim on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which everyday expense feels hardest to trim on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#EmergencyFund",
+    "#SaveMoneyOnGroceries"
+  ],
+  "seo": {
+    "primary_keyword": "paycheck to paycheck",
+    "secondary_keywords": [
+      "single income budget",
+      "emergency fund",
+      "save money on groceries"
+    ],
+    "alt_text": "Vertical reel showing grocery aisle, cash envelope, takeaway shop, and a person smiling at a bus stop, with bold text overlays about saving £50."
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the problem around a concrete £50 loss at checkout, then showed two everyday swaps that anyone can do.",
+      "custom_math": "Calculated £20 cereal brand saving plus £30 takeaway skip equals £50 total, based on typical UK spend patterns.",
+      "dynamic_editing": "Quick cuts every 2‑4 seconds, kinetic white‑on‑black captions, zoom‑punch on the £50 graphic, and cash‑envelope visual to reinforce each step.",
+      "distinct_value": "Provides a hyper‑specific, weekly‑actionable plan with real numbers, not generic advice, tailored to UK single‑income households."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "£50 vanished from my paycheck before I even opened my email. I was at the checkout, the total hit £78 and I hadn't budgeted that extra. Here’s a simple fix: swap one brand of cereal for the store label and use a £20 cash envelope. Next, pause one takeaway this week and put that £30 into your emergency fund. Do both and you’ll free up £50 this month without feeling pinched."
+  },
+  "broll": {
+    "queries": [
+      "morning coffee shop",
+      "woman grocery aisle evening",
+      "store shelf cereal",
+      "takeaway shop front",
+      "happy person at bus stop"
+    ],
+    "orientation": "portrait"
+  },
+  "post_id": "20261220-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 4.3 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 4.8 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

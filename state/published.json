@@ -58,5 +58,25 @@
     "slot": "evening",
     "hook": "5 Money Traps Keeping Single-Income Families Broke in 2026",
     "dueAt": "2026-12-20T00:30:00+00:00"
+  },
+  {
+    "post_id": "20261220-A",
+    "buffer_id": "6b26577226775268ff42b598",
+    "status": "scheduled",
+    "format": "A",
+    "category": "retirement_catchup_40plus",
+    "slot": "morning",
+    "hook": "Only $900 left for retirement after bills? Here\u2019s how to lock it down.",
+    "dueAt": "2026-12-20T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261220-B",
+    "buffer_id": "6b26586326775268ff43151d",
+    "status": "draft",
+    "format": "B",
+    "category": "paycheck_to_paycheck",
+    "slot": "midday",
+    "hook": "\u00a350 vanished from my paycheck",
+    "dueAt": "2026-12-20T17:15:00.000Z"
   }
 ]

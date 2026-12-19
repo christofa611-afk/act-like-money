@@ -1,0 +1,306 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-20",
+  "slot": "morning",
+  "pain_point": {
+    "category": "retirement_catchup_40plus",
+    "audience_segment": "Single‑income adults over 40 trying to squeeze retirement savings into a tight budget",
+    "statement": "I’m 42, my paycheck barely covers rent and bills, and I’m terrified I’ll have nothing left for retirement.",
+    "real_world_scenario": "Payday arrives, you see the rent due on the 1st, the utility bill in the mailbox, and realize there’s no extra cash to put toward your 401(k).",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "One way to free up cash for retirement is to trim discretionary costs and redirect the savings straight into your 401(k) or Roth IRA each month.",
+    "steps": [
+      {
+        "action": "Audit grocery spending",
+        "detail": "Plan meals, use coupons, and shop the sales aisle to shave $50 off your monthly grocery bill."
+      },
+      {
+        "action": "Set up automatic retirement transfer",
+        "detail": "Log into your payroll portal, increase the contribution percentage by 1% ($100), and let the money move on payday."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 3200
+        },
+        {
+          "label": "Rent",
+          "amount": -1100,
+          "highlight": true
+        },
+        {
+          "label": "Utilities",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -300,
+          "highlight": true
+        },
+        {
+          "label": "Transportation",
+          "amount": -150
+        },
+        {
+          "label": "Debt payment",
+          "amount": -200
+        },
+        {
+          "label": "Health insurance",
+          "amount": -200
+        },
+        {
+          "label": "Miscellaneous",
+          "amount": -200
+        }
+      ],
+      "result_label": "Potential retirement boost",
+      "result_amount": 900,
+      "assumptions": "Single adult, mid‑tier US city (e.g., Indianapolis), paid bi‑weekly, after‑tax monthly take‑home $3,200."
+    },
+    "timeframe": "Start this week and see an extra $150 in retirement savings each month.",
+    "educational_disclaimer": "This is general education, not personalized advice; consult a financial professional for your specific situation."
+  },
+  "hook": {
+    "text_overlay": "Only $900 left for retirement after bills? Here’s how to lock it down.",
+    "open_loop_first_3s": "What if you could turn that $900 into a real retirement safety net without cutting your rent?",
+    "pattern_interrupt_visual": "Quick zoom on the $900 figure flashing gold."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $3,200 Take‑Home Pay Can Still Feed a $900 Retirement Boost",
+    "subheadline": "Single adult, mid‑tier US city, monthly pay after taxes",
+    "highlight_number": "$900/mo",
+    "actionable_step": "Increase your 401(k) contribution by $100 this week via your employer portal.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "You just got paid and the rent, utilities and grocery bill are already staring you down – and you wonder if there’s any money left for a 401(k).  Here’s the math: $3,200 take‑home minus $1,100 rent, $150 utilities, $300 groceries, $150 transport, $200 debt, $200 health insurance and $200 misc equals $900 free cash.  That $900 can be funneled straight into retirement, and a $100 boost this week makes a real difference.  Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels hardest to trim when you’re trying to save for retirement?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels hardest to trim when you’re trying to save for retirement?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SingleIncome",
+    "#BudgetingTips",
+    "#StartingOverAt40",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "retirement catch-up after 40",
+    "secondary_keywords": [
+      "single income budgeting",
+      "starting over at 40",
+      "paycheck to paycheck",
+      "retirement savings"
+    ],
+    "alt_text": "Breakdown card showing a $3,200 monthly take‑home pay, $2,300 in expenses, leaving $900 for retirement contributions, with highlighted rent and groceries amounts."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Shows a realistic post‑paycheck snapshot that reveals hidden retirement cash.",
+      "custom_math": "Uses income minus expenses to calculate the exact amount left for retirement each month.",
+      "dynamic_editing": "Highlights key expense lines in gold to draw the eye to the $900 result.",
+      "distinct_value": "Provides a concrete weekly action to boost retirement savings without sacrificing essential bills."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261220-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-20",
+  "slot": "evening",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Single-income families juggling rent, bills, and groceries",
+    "statement": "I’m staring at my $1,200 rent bill and still can’t find $30 for the kids’ school shoes.",
+    "real_world_scenario": "Rent due on the 1st and the school just sent a $30 shoes notice the same day.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "By ditching brand‑name groceries, wasting power, costly car trips, overpaying rent and phone, you can free up nearly $200 each month without extra income.",
+    "steps": [
+      {
+        "action": "Swap brand‑name for store‑brand groceries",
+        "detail": "Check the weekly circular, buy generics, and you’ll save about $15 each week."
+      },
+      {
+        "action": "Turn off standby power and adjust thermostat",
+        "detail": "Unplug chargers, set AC to 78°F and lower water heater to 120°F; roughly $20 saved each month."
+      },
+      {
+        "action": "Replace occasional drives with public transit or car‑share",
+        "detail": "Use the bus or a rideshare app for trips under 5 mi; saves about $50 per month."
+      },
+      {
+        "action": "Ask landlord for a rent discount",
+        "detail": "Explain your single‑income situation and request a 5% discount or month‑to‑month lease; could free up $50."
+      },
+      {
+        "action": "Switch to a prepaid phone plan",
+        "detail": "Drop to a $30 prepaid plan and cancel extra data; saves $15 each month."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Generic grocery savings",
+          "amount": 60,
+          "highlight": true,
+          "note": "$15/week ×4"
+        },
+        {
+          "label": "Utility power‑down savings",
+          "amount": 20,
+          "highlight": false,
+          "note": "$20/mo"
+        },
+        {
+          "label": "Transit/car‑share savings",
+          "amount": 50,
+          "highlight": false,
+          "note": "$50/mo"
+        },
+        {
+          "label": "Rent negotiation savings",
+          "amount": 50,
+          "highlight": false,
+          "note": "$50/mo"
+        },
+        {
+          "label": "Phone plan downgrade savings",
+          "amount": 15,
+          "highlight": false,
+          "note": "$15/mo"
+        }
+      ],
+      "result_label": "Potential monthly savings",
+      "result_amount": 195,
+      "assumptions": "Based on a typical US single‑income household with $2,200 monthly take‑home pay and average expenses; savings assume full implementation of each fix."
+    },
+    "timeframe": "Implement these fixes over the next week.",
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is educational content based on typical US budgeting."
+  },
+  "hook": {
+    "text_overlay": "5 Myths You’re Paying For Every Month",
+    "open_loop_first_3s": "Number 1 is the hidden cost nobody on one income talks about.",
+    "pattern_interrupt_visual": "Quick cut to a flashing $0 on screen with a slam sound"
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Money Myths Keeping Single-Income Families Broke in 2026",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "You need brand‑name groceries",
+        "realistic_fix": "Buy store‑brand items; save about $15 each week"
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Utilities can’t be lowered",
+        "realistic_fix": "Turn off standby power, set AC to 78°F, lower water heater; save $20/mo"
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "You must keep your car",
+        "realistic_fix": "Use public transit or a car‑share for short trips; save $50/mo"
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Rent is set in stone",
+        "realistic_fix": "Ask landlord for a 5% discount or month‑to‑month lease; save $50/mo"
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Your phone plan is fixed",
+        "realistic_fix": "Switch to a $30 prepaid plan, drop extra data; save $15/mo"
+      }
+    ],
+    "end_payoff": "Save this for payday and tick off one fix each paycheck to watch your budget grow.",
+    "target_duration_s": 26.5,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Feeling the rent hit and still short for school shoes? Let’s bust the myths draining your cash.",
+        "on_screen_text": "5 Myths You’re Paying For Every Month",
+        "broll_query": "person looking at bills at kitchen table"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.5,
+        "voiceover": "Myth five: you need brand‑name groceries. Fix: buy the store brand, you’ll save about fifteen dollars each week.",
+        "on_screen_text": "5. Brand‑name = $15/week",
+        "broll_query": "grocery aisle generic products"
+      },
+      {
+        "t_start": 6.5,
+        "t_end": 10.5,
+        "voiceover": "Myth four: utilities can’t be lowered. Fix: turn off standby, set AC to 78°F, lower water heater; shave off twenty dollars a month.",
+        "on_screen_text": "4. Trim power = $20/mo",
+        "broll_query": "hand unplugging charger thermostat"
+      },
+      {
+        "t_start": 10.5,
+        "t_end": 14.5,
+        "voiceover": "Myth three: you must keep your car. Fix: use public transit or a car‑share for short trips, save about fifty dollars each month.",
+        "on_screen_text": "3. Car‑share = $50/mo",
+        "broll_query": "bus stop rideshare app"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 18.5,
+        "voiceover": "Myth two: rent is set in stone. Fix: ask your landlord for a five percent discount or a month‑to‑month lease, could free up fifty dollars.",
+        "on_screen_text": "2. Rent negotiate = $50/mo",
+        "broll_query": "person talking to landlord"
+      },
+      {
+        "t_start": 18.5,
+        "t_end": 22.5,
+        "voiceover": "Myth one: your phone plan is fixed. Fix: switch to a thirty‑dollar prepaid plan, drop extra data, save fifteen dollars monthly.",
+        "on_screen_text": "1. Phone downgrade = $15/mo",
+        "broll_query": "phone plan screen"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 26.5,
+        "voiceover": "Put these moves together, you could save nearly two hundred dollars each month. Save this for payday and tick off one fix each paycheck.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "happy person holding saved cash"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Rent hit on the 1st and the school just sent a $30 shoes notice. You’re watching the same dollars disappear. Here are five quick myth‑busting fixes you can start this week:\n\n5️⃣ Switch to store‑brand groceries – save ~$15/week.\n4️⃣ Turn off standby power and set AC to 78°F – save ~$20/month.\n3️⃣ Use bus or car‑share for short trips – save ~$50/month.\n2️⃣ Ask your landlord for a 5% rent discount – save ~$50/month.\n1️⃣ Drop to a $30 prepaid phone plan – save ~$15/month.\n\nFull step-by-step toolkit linked in the first comment below.\n\nWhich of these fixes feels most doable for you right now?\n\nWhich monthly expense is hardest to cut on one income right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense is hardest to cut on one income right now?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#SaveMoneyOnGroceries",
+    "#CostOfLiving",
+    "#EmergencyFund"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "low income budgeting",
+      "budget for single parents",
+      "save money on groceries"
+    ],
+    "alt_text": "Vertical reel showing five money myths and realistic fixes for single‑income households, with on‑screen numbers and relatable footage."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Feeling the rent hit and still short for school shoes? Let’s bust the myths draining your cash. Myth five: you need brand‑name groceries. Fix: buy the store brand, you’ll save about fifteen dollars each week. Myth four: utilities can’t be lowered. Fix: turn off standby, set AC to 78°F, lower water heater; shave off twenty dollars a month. Myth three: you must keep your car. Fix: use public transit or a car‑share for short trips, save about fifty dollars each month. Myth two: rent is set in stone. Fix: ask your landlord for a five percent discount or a month‑to‑month lease, could free up fifty dollars. Myth one: your phone plan is fixed. Fix: switch to a thirty‑dollar prepaid plan, drop extra data, save fifteen dollars monthly. Put these moves together, you could save nearly two hundred dollars each month. Save this for payday and tick off one fix each paycheck."
+  },
+  "broll": {
+    "orientation": "portrait",
+    "queries": [
+      "person looking at bills at kitchen table",
+      "grocery aisle generic products",
+      "hand unplugging charger thermostat",
+      "bus stop rideshare app",
+      "person talking to landlord",
+      "phone plan screen",
+      "happy person holding saved cash"
+    ],
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "First hook uses a specific rent‑and‑shoes moment to grab attention, then each countdown item pairs a myth with a concrete weekly or monthly saving.",
+      "custom_math": "Savings are calculated by multiplying weekly grocery savings ($15) by 4 weeks and adding monthly utility, transit, rent, and phone savings for a total of $195 per month.",
+      "dynamic_editing": "Fast cuts every 4 seconds, kinetic captions synced to voice, and a flashing $0 visual in the first 2.5 seconds keep viewers engaged.",
+      "distinct_value": "Provides a ready‑to‑use checklist that single‑income families can implement in one week without extra income."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261220-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 4.5 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 5.8 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 5.8 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 6.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 5.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 6.0 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "direct",
+    "score": 0.633,
+    "pinned_comment": "As promised, the toolkit: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
+  }
+}

@@ -34,5 +34,23 @@
     "format": "C",
     "hook": "5 Money Traps Keeping Single-Income Families Broke in 2026",
     "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-20",
+    "format": "A",
+    "hook": "Only $900 left for retirement after bills? Here\u2019s how to lock it down.",
+    "category": "retirement_catchup_40plus"
+  },
+  {
+    "date": "2026-12-20",
+    "format": "B",
+    "hook": "\u00a350 vanished from my paycheck",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2026-12-20",
+    "format": "C",
+    "hook": "5 Myths You\u2019re Paying For Every Month",
+    "category": "single_income_budget"
   }
 ]
