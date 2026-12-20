@@ -49,46 +49,48 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 5,
+    "attempts": 6,
     "post_id": "20261219-A",
     "buffer_id": "6b24c1e251188606e615fc3f",
     "due_ts": 1797683400,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
     "label": true,
     "fb_object_id": "122098848729590631",
-    "last_error": "label: 122098848729590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AqQAx1-E_YCvI6qwfZr42Ky'} | comment: 122098848729590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AmHTZomiJirg-PDI0j9VSwI'}"
+    "last_error": "label: 122098848729590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Ak-iwP7JcnLdPT_5hjE_2HJ'} | comment: 122098848729590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AaP8VuxnwCyeHi7Dmjhiiap'}"
   },
   {
     "commented": false,
     "labelled": true,
-    "attempts": 4,
+    "attempts": 5,
     "post_id": "20261219-B",
     "fb_object_id": "122097706617590631",
     "due_ts": 1797700500,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
     "label": false,
-    "last_error": "comment: 122097706617590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'ABNac8bJg56UP8bs-Mrk1Vl'}"
+    "last_error": "comment: 122097706617590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Aq5AvBxqUJYyIhx86F_2V8t'}"
   },
   {
     "commented": false,
     "labelled": true,
-    "attempts": 2,
+    "attempts": 3,
     "post_id": "20261219-C",
     "fb_object_id": "122097710907590631",
     "due_ts": 1797726600,
     "comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results.",
     "label": false,
-    "last_error": "comment: 122097710907590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AEMyCL0SKWf9F6lA7gCxsUh'}"
+    "last_error": "comment: 122097710907590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Asf_YQCXTrSPZur0t9eqNyr'}"
   },
   {
     "commented": false,
     "labelled": false,
-    "attempts": 0,
+    "attempts": 1,
     "post_id": "20261220-A",
     "buffer_id": "6b26577226775268ff42b598",
     "due_ts": 1797769800,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
-    "label": true
+    "label": true,
+    "fb_object_id": "122099831223590631",
+    "last_error": "label: 122099831223590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Ae4ByVQbw3AxPcBxvM41M9J'} | comment: 122099831223590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A-u5Nqb1N2pTscH1fMfS8s9'}"
   },
   {
     "commented": false,
