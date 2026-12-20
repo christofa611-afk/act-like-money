@@ -4,180 +4,156 @@
   "publish_date": "2026-12-21",
   "slot": "midday",
   "pain_point": {
-    "category": "single_income_budget",
-    "audience_segment": "Single‑income households juggling rent, bills and unexpected car costs.",
-    "statement": "My rent is due tomorrow and a $70 car repair just showed up, leaving nothing for groceries.",
-    "real_world_scenario": "Standing at the grocery checkout, the total rings higher than the balance left after rent and the repair bill.",
+    "category": "income_gap_side_income",
+    "audience_segment": "Single‑income households trying to stretch one paycheck and cover a shortfall each month",
+    "statement": "Your side‑gig only patches a $200 hole after all the bills, and you’re still scrambling to make ends meet.",
+    "real_world_scenario": "You receive a $2,500 net paycheck, then rent, utilities, car payment, groceries, insurance and phone bill eat it all, leaving a $200 gap that your current side hustle can’t fill.",
     "region_focus": [
       "US"
     ]
   },
   "solution": {
-    "summary": "Trim a few grocery items, use a coupon, cut gas spend, use a cash envelope, and move $20 to an emergency fund – all doable this week.",
+    "summary": "Cover a $200 monthly shortfall by cutting a cheap habit, adding a modest dog‑walking gig, and logging tiny $5 wins each week.",
     "steps": [
       {
-        "action": "Swap",
-        "detail": "Replace three name‑brand items with the store brand to save about $15 on your next grocery run."
+        "action": "Skip",
+        "detail": "Skip buying coffee outside for a week. At $5 a cup that’s about $35 saved."
       },
       {
-        "action": "Apply",
-        "detail": "Enter a $10 digital coupon on your grocery app before checkout for an instant discount."
+        "action": "Sign up",
+        "detail": "Sign up on a local dog‑walking app and walk two dogs a week, $25 per walk – that’s $100 a month."
       },
       {
-        "action": "Limit",
-        "detail": "Pump only $30 of gas instead of $45, which trims $15 from the weekly fuel bill."
+        "action": "Track",
+        "detail": "Create a simple spreadsheet or free budgeting app and record any $5 win (cash‑back, coupons, extra chores) – aim for $65 total."
       },
       {
-        "action": "Envelope",
-        "detail": "Place $10 cash in a labeled envelope for ‘misc’ purchases to curb impulse spending."
-      },
-      {
-        "action": "Transfer",
-        "detail": "Set up an automatic $20 transfer to a savings account today to start an emergency fund."
+        "action": "Reassess",
+        "detail": "At month‑end add the $35, $100 and $65. You’ll have covered the $200 gap without taking on debt."
       }
     ],
     "realistic_math": {
       "currency": "USD",
       "line_items": [
         {
-          "label": "Store brand swap",
-          "amount": 15
+          "label": "Coffee cut",
+          "amount": 35
         },
         {
-          "label": "$10 coupon",
-          "amount": 10
+          "label": "Dog‑walking earnings",
+          "amount": 100
         },
         {
-          "label": "Gas reduction",
-          "amount": 15
-        },
-        {
-          "label": "Cash envelope",
-          "amount": 10
+          "label": "Other $5 wins",
+          "amount": 65
         }
       ],
-      "result_label": "Weekly Savings",
-      "result_amount": 50,
-      "assumptions": "Based on a $2,800 monthly take‑home pay, typical grocery spend $400 and gas $150 per month."
+      "result_label": "Monthly gap covered",
+      "result_amount": 200,
+      "assumptions": "Coffee $5 per day for 7 days = $35. Dog walks 2 × $25 per week for 4 weeks = $100. $5 win logged 13 times in the month = $65."
     },
-    "timeframe": "This week",
-    "educational_disclaimer": "I'm not a licensed financial advisor; this is general budgeting education and you should adapt it to your own situation."
+    "timeframe": "Do these three actions this week and you’ll close the $200 gap by month‑end.",
+    "educational_disclaimer": "I’m not a licensed financial advisor. This is general education and not personalized advice."
   },
   "hook": {
-    "text_overlay": "Rent $1,200 + $70 car repair = $0 left for food?",
-    "open_loop_first_3s": "Rent's due tomorrow and a surprise $70 car repair just hit my account—how do I stretch that paycheck?",
-    "pattern_interrupt_visual": "Fast zoom on $1,200 and $70 numbers, then cut to an empty wallet."
+    "text_overlay": "Your $200 side‑income gap is draining your paycheck",
+    "open_loop_first_3s": "You just got paid $2,500, but after rent, utilities, car, groceries, insurance and phone you’re still $200 short.",
+    "pattern_interrupt_visual": "Number $200 slams on screen with a quick zoom punch"
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
-    "target_duration_s": 28.0,
+    "target_duration_s": 16.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Rent's due tomorrow and a surprise $70 car repair just hit my account.",
-        "on_screen_text": "Rent $1,200 + $70 car repair = $0 left for food?",
-        "broll_query": "empty wallet on table"
+        "voiceover": "Your $200 side‑income gap is draining your paycheck.",
+        "on_screen_text": "Your $200 side‑income gap",
+        "broll_query": "busy city street evening"
       },
       {
         "t_start": 2.5,
         "t_end": 6.0,
-        "voiceover": "How do I stretch that paycheck until the next payday?",
-        "on_screen_text": "How do I stretch that paycheck?",
-        "broll_query": "payday calendar close-up"
+        "voiceover": "You just got paid $2,500, but after rent, utilities, car, groceries, insurance and phone you’re left with nothing.",
+        "on_screen_text": "Paycheck = $2,500",
+        "broll_query": "paycheck envelope kitchen table"
       },
       {
         "t_start": 6.0,
-        "t_end": 10.0,
-        "voiceover": "Swap three name‑brand items for the store label – that saves about fifteen dollars.",
-        "on_screen_text": "Save $15 on groceries",
-        "broll_query": "grocery aisle shelves"
+        "t_end": 9.5,
+        "voiceover": "Skip buying coffee outside for a week and save about $35.",
+        "on_screen_text": "Save $35 coffee",
+        "broll_query": "coffee shop morning"
       },
       {
-        "t_start": 10.0,
-        "t_end": 14.0,
-        "voiceover": "Apply a ten‑dollar digital coupon at checkout for an instant cut.",
-        "on_screen_text": "$10 coupon",
-        "broll_query": "woman scanning phone at checkout"
+        "t_start": 9.5,
+        "t_end": 13.0,
+        "voiceover": "Sign up to walk dogs twice a week, earn $25 each walk, that’s $100 a month.",
+        "on_screen_text": "Earn $100 dog walks",
+        "broll_query": "dog walking park"
       },
       {
-        "t_start": 14.0,
-        "t_end": 18.0,
-        "voiceover": "Limit your gas fill to thirty dollars instead of forty‑five, trimming fifteen dollars.",
-        "on_screen_text": "Save $15 on gas",
-        "broll_query": "car pump nozzle"
-      },
-      {
-        "t_start": 18.0,
-        "t_end": 22.0,
-        "voiceover": "Put ten dollars in a cash envelope for misc purchases to stop impulse buys.",
-        "on_screen_text": "$10 cash envelope",
-        "broll_query": "cash envelope on kitchen table"
-      },
-      {
-        "t_start": 22.0,
-        "t_end": 25.0,
-        "voiceover": "Transfer twenty dollars straight into a savings account today.",
-        "on_screen_text": "Start $20 emergency fund",
-        "broll_query": "hand typing banking app"
-      },
-      {
-        "t_start": 25.0,
-        "t_end": 28.0,
-        "voiceover": "That adds up to fifty dollars extra this week, and a small safety net starts now.",
-        "on_screen_text": "Add $50 this week",
-        "broll_query": "person smiling at phone"
+        "t_start": 13.0,
+        "t_end": 16.0,
+        "voiceover": "Log any $5 win in a simple spreadsheet and hit $65 more by month’s end.",
+        "on_screen_text": "Track $5 wins",
+        "broll_query": "desk budgeting laptop"
       }
     ],
-    "end_payoff": "Add $50 this week and start a tiny emergency fund."
+    "end_payoff": "Cover the $200 gap this week and stop living paycheck to paycheck."
   },
   "caption": {
-    "body": "Your rent is due and a $70 car repair just drained your account, leaving the grocery line feeling like a nightmare. Swap a few name‑brands for the store label, use a $10 digital coupon, pump only $30 of gas, stash $10 in a cash envelope, and move $20 into a savings account today. That’s $50 extra this week and a tiny emergency fund getting started.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich single expense do you think you could trim this week without feeling the pinch?\n\nEducational example only, not financial advice.",
-    "discussion_prompt": "Which single expense do you think you could trim this week without feeling the pinch?",
+    "body": "Your side‑gig only patches a $200 hole after the bills, and you’re still scrambling. Cut the $5 coffee habit for a week, add two $25 dog‑walking shifts each week, and log any $5 win you spot. Those three moves add up to $200 and close the gap without extra debt. \nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich tiny habit could you change right now to free up cash for a side gig?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which tiny habit could you change right now to free up cash for a side gig?",
     "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
   "hashtags": [
     "#SingleIncomeBudget",
     "#PaycheckToPaycheck",
-    "#LowIncomeBudgeting",
-    "#EmergencyFund"
+    "#SideIncome",
+    "#LowIncomeBudgeting"
   ],
   "seo": {
     "primary_keyword": "single income budget",
     "secondary_keywords": [
       "paycheck to paycheck",
-      "emergency fund",
+      "side income",
+      "low income budgeting",
       "budget for single parents"
     ],
-    "alt_text": "A quick visual guide showing how a single‑income household can save $50 in a week by swapping grocery brands, using coupons, cutting gas, using a cash envelope, and transferring money to an emergency fund."
+    "alt_text": "Vertical reel showing a busy kitchen, coffee shop, dog walking in a park, and a laptop screen with a simple spreadsheet, overlaid with bold white text highlighting a $200 shortfall and three easy actions to close it."
   },
   "voiceover": {
     "engine": "edge-tts",
     "voice": "en-US-AndrewMultilingualNeural",
     "speed": 1.0,
-    "script_full": "Rent's due tomorrow and a surprise $70 car repair just hit my account. How do I stretch that paycheck until the next payday? Swap three name‑brand items for the store label – that saves about fifteen dollars. Apply a ten‑dollar digital coupon at checkout for an instant cut. Limit your gas fill to thirty dollars instead of forty‑five, trimming fifteen dollars. Put ten dollars in a cash envelope for misc purchases to stop impulse buys. Transfer twenty dollars straight into a savings account today. That adds up to fifty dollars extra this week, and a small safety net starts now."
+    "script_full": "Your $200 side‑income gap is draining your paycheck. You just got paid $2,500, but after rent, utilities, car, groceries, insurance and phone you’re left with nothing. Skip buying coffee outside for a week and save about $35. Sign up to walk dogs twice a week, earn $25 each walk, that’s $100 a month. Log any $5 win in a simple spreadsheet and hit $65 more by month’s end."
   },
   "broll": {
     "queries": [
-      "empty wallet on table",
-      "payday calendar close-up",
-      "grocery aisle shelves",
-      "woman scanning phone at checkout",
-      "car pump nozzle",
-      "cash envelope on kitchen table",
-      "hand typing banking app",
-      "person smiling at phone"
+      "busy city street evening",
+      "paycheck envelope kitchen table",
+      "coffee shop morning",
+      "dog walking park",
+      "desk budgeting laptop"
     ],
-    "orientation": "portrait"
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Framed the pain as a concrete rent‑plus‑repair crunch at the grocery checkout, then walked through five tiny weekly tweaks.",
-      "custom_math": "Calculated exact $15 grocery brand swap, $10 coupon, $15 gas cut, $10 envelope, totaling $50 saved, plus a $20 emergency transfer.",
-      "dynamic_editing": "Fast number slam on $1,200 and $70, kinetic captions synced to each tip, quick zoom punches on each b‑roll beat.",
-      "distinct_value": "Gives a realistic, step‑by‑step weekly plan that anyone with a single income can start without extra cash."
+      "original_framing": "Framed the $200 gap as a concrete paycheck moment and paired each micro‑action with a visual of the related activity.",
+      "custom_math": "Calculated $35 coffee savings (7 × $5), $100 dog‑walking earnings (2 walks × $25 × 2 weeks), and $65 from weekly $5 wins (13 × $5).",
+      "dynamic_editing": "Quick 0.5‑second cuts, number slam on $200, kinetic captions syncing to each beat, zoom punches on on‑screen numbers for visual impact.",
+      "distinct_value": "Provides a realistic, week‑long plan anyone can start without extra cash, using everyday habits and a simple tracking sheet."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -370,7 +346,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -380,22 +356,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -412,13 +373,15 @@
   },
   "post_id": "20261221-B",
   "_warnings": [
-    "[pace_words_per_second] segment 7 pace 5.3 words/s is outside natural range"
+    "[pace_words_per_second] segment 1 pace 5.1 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.6 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 5.0 words/s is outside natural range"
   ],
   "affiliate": {
-    "product_id": "cash_smasher",
-    "url": "https://selar.com/i2wz2l5841",
+    "product_id": "small_business_systems",
+    "url": "https://selar.com/f99y67v70h",
     "match_type": "bridge",
-    "score": 0.5,
-    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything: https://selar.com/i2wz2l5841\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+    "score": 0.55,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a ready-made kit of templates, pricing worksheets and trackers for anyone running a small side business or freelancing alongside a job: https://selar.com/f99y67v70h\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
   }
 }

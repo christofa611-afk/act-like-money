@@ -1,0 +1,463 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-21",
+  "slot": "evening",
+  "pain_point": {
+    "category": "small_business_side_hustle",
+    "audience_segment": "Single-income entrepreneurs juggling side hustle and personal bills",
+    "statement": "Your side hustle is draining your savings every month.",
+    "real_world_scenario": "You just paid a $400 equipment upgrade, but your sales are only $1,200 and you still owe $500 in invoices.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "solution": {
+    "summary": "Here’s how to turn a cash‑draining side hustle into a lean, cash‑positive operation in one month.",
+    "steps": [
+      {
+        "action": "Move",
+        "detail": "Open a separate business checking account and transfer all business cash in. Keep personal money out."
+      },
+      {
+        "action": "Add",
+        "detail": "Introduce a 2% late fee on invoices past due and send reminders on day 5."
+      },
+      {
+        "action": "Set aside",
+        "detail": "Reserve 15% of gross sales ($180) into a tax savings account."
+      },
+      {
+        "action": "Pay",
+        "detail": "Allocate a fixed $200 weekly payroll from business profits; any surplus goes to growth fund."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "Avoid credit card fees",
+          "amount": 30,
+          "highlight": false
+        },
+        {
+          "label": "Late fee revenue",
+          "amount": 10,
+          "highlight": false
+        },
+        {
+          "label": "Reduce personal spend",
+          "amount": 200,
+          "highlight": false
+        },
+        {
+          "label": "Set aside tax",
+          "amount": -180,
+          "highlight": false
+        }
+      ],
+      "result_label": "Monthly net cash boost",
+      "result_amount": 60,
+      "assumptions": "Side hustle gross $1,200/month. 10% invoices late, 2% late fee. Credit card annual fee $30. Personal spend reduction $200/month. Tax set aside 15% of gross."
+    },
+    "timeframe": "One month to see the cash boost.",
+    "educational_disclaimer": "This is educational content; no personalized financial advice."
+  },
+  "hook": {
+    "text_overlay": "4 Cash‑Burning Myths",
+    "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
+    "pattern_interrupt_visual": "Number 4 appears on screen with a slam."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "4 Cash‑Burning Myths",
+    "countdown": [
+      {
+        "n": 4,
+        "trap_or_myth": "Mixing business and personal expenses",
+        "realistic_fix": "Open a separate business checking account and move all business cash in."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Not invoicing clients promptly, leading to late payments",
+        "realistic_fix": "Add a 2% late fee for invoices past due and send reminders on day 5."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Assuming all sales are taxable and not setting aside tax",
+        "realistic_fix": "Set aside 15% of gross sales ($180) into a tax savings account."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Paying yourself first even when the business is losing money",
+        "realistic_fix": "Set a fixed weekly payroll of $200 and treat it as a budget line; any remaining cash goes to a separate growth fund."
+      }
+    ],
+    "end_payoff": "Save this for payday and tick off one fix per paycheck.",
+    "target_duration_s": 25.5,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Number 1 is the one nobody on one income talks about.",
+        "on_screen_text": "4 Cash‑Burning Myths",
+        "broll_query": "side hustle cash flow"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.5,
+        "voiceover": "Trap 4: Mixing business and personal expenses. Fix: Open a separate business checking account and move all business cash in.",
+        "on_screen_text": "4. Mix-up",
+        "broll_query": "separate bank accounts"
+      },
+      {
+        "t_start": 7.5,
+        "t_end": 12.5,
+        "voiceover": "Trap 3: Not invoicing clients promptly, leading to late payments. Fix: Add a 2% late fee for invoices past due and send reminders on day 5.",
+        "on_screen_text": "3. Late Fees",
+        "broll_query": "sending invoice email"
+      },
+      {
+        "t_start": 12.5,
+        "t_end": 17.5,
+        "voiceover": "Trap 2: Assuming all sales are taxable and not setting aside tax. Fix: Set aside 15% of gross sales ($180) into a tax savings account.",
+        "on_screen_text": "2. Tax",
+        "broll_query": "tax calculator"
+      },
+      {
+        "t_start": 17.5,
+        "t_end": 22.5,
+        "voiceover": "Trap 1: Paying yourself first even when the business is losing money. Fix: Set a fixed weekly payroll of $200 and treat it as a budget line; any remaining cash goes to a separate growth fund.",
+        "on_screen_text": "1. Pay Yourself",
+        "broll_query": "payroll calculation"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 25.5,
+        "voiceover": "Save this for payday and tick off one fix per paycheck.",
+        "on_screen_text": "Payday Fixes",
+        "broll_query": "cash register"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Your side hustle is draining your savings every month. You just paid a $400 equipment upgrade, but your sales are only $1,200 and you still owe $500 in invoices. Here are 4 cash‑burning myths and how to stop them: 1️⃣ Pay yourself first even when you’re losing money. 2️⃣ Assuming all sales are taxable. 3️⃣ Not invoicing promptly. 4️⃣ Mixing business and personal expenses. Fixes: separate accounts, add late fees, set aside tax, fixed payroll. Save this for payday and tick off one fix per paycheck.\n\nFull step-by-step toolkit linked in the first comment below.\n\nWhich of these cash‑burning myths applies to your side hustle?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which of these cash‑burning myths applies to your side hustle?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": [
+    "#SideIncome",
+    "#SmallBusiness",
+    "#PaycheckToPaycheck",
+    "#EmergencyFund",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "side hustle cash flow",
+    "secondary_keywords": [
+      "small business budgeting",
+      "cash flow management",
+      "side hustle tips",
+      "budgeting for entrepreneurs"
+    ],
+    "alt_text": "Illustration of a side hustle owner juggling cash flow and expenses, showing a split between business and personal accounts."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Number 1 is the one nobody on one income talks about. Trap 4: Mixing business and personal expenses. Fix: Open a separate business checking account and move all business cash in. Trap 3: Not invoicing clients promptly, leading to late payments. Fix: Add a 2% late fee for invoices past due and send reminders on day 5. Trap 2: Assuming all sales are taxable and not setting aside tax. Fix: Set aside 15% of gross sales ($180) into a tax savings account. Trap 1: Paying yourself first even when the business is losing money. Fix: Set a fixed weekly payroll of $200 and treat it as a budget line; any remaining cash goes to a separate growth fund. Save this for payday and tick off one fix per paycheck."
+  },
+  "broll": {
+    "queries": [
+      "side hustle cash flow",
+      "separate bank accounts",
+      "sending invoice email",
+      "tax calculator",
+      "payroll calculation",
+      "cash register"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "We frame the side hustle cash drain and show four realistic fixes.",
+      "custom_math": "We calculate monthly savings from avoiding credit card fees, late fee revenue, reduced personal spend, and tax allocation.",
+      "dynamic_editing": "We keep the reel short, using a countdown to maintain interest.",
+      "distinct_value": "The countdown format delivers quick, actionable fixes for side hustle cash flow."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261221-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 4.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 5.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 5.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 7.2 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "internet_marketing_bible",
+    "url": "https://selar.com/sj6un2sr54",
+    "match_type": "direct",
+    "score": 0.8,
+    "pinned_comment": "As promised, the toolkit: a 105-page guide to the marketing side of an online side business: finding customers and keeping them. https://selar.com/sj6un2sr54\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
+  }
+}
