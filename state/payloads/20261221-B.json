@@ -1,0 +1,424 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-21",
+  "slot": "midday",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Single‑income households juggling rent, bills and unexpected car costs.",
+    "statement": "My rent is due tomorrow and a $70 car repair just showed up, leaving nothing for groceries.",
+    "real_world_scenario": "Standing at the grocery checkout, the total rings higher than the balance left after rent and the repair bill.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "Trim a few grocery items, use a coupon, cut gas spend, use a cash envelope, and move $20 to an emergency fund – all doable this week.",
+    "steps": [
+      {
+        "action": "Swap",
+        "detail": "Replace three name‑brand items with the store brand to save about $15 on your next grocery run."
+      },
+      {
+        "action": "Apply",
+        "detail": "Enter a $10 digital coupon on your grocery app before checkout for an instant discount."
+      },
+      {
+        "action": "Limit",
+        "detail": "Pump only $30 of gas instead of $45, which trims $15 from the weekly fuel bill."
+      },
+      {
+        "action": "Envelope",
+        "detail": "Place $10 cash in a labeled envelope for ‘misc’ purchases to curb impulse spending."
+      },
+      {
+        "action": "Transfer",
+        "detail": "Set up an automatic $20 transfer to a savings account today to start an emergency fund."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Store brand swap",
+          "amount": 15
+        },
+        {
+          "label": "$10 coupon",
+          "amount": 10
+        },
+        {
+          "label": "Gas reduction",
+          "amount": 15
+        },
+        {
+          "label": "Cash envelope",
+          "amount": 10
+        }
+      ],
+      "result_label": "Weekly Savings",
+      "result_amount": 50,
+      "assumptions": "Based on a $2,800 monthly take‑home pay, typical grocery spend $400 and gas $150 per month."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I'm not a licensed financial advisor; this is general budgeting education and you should adapt it to your own situation."
+  },
+  "hook": {
+    "text_overlay": "Rent $1,200 + $70 car repair = $0 left for food?",
+    "open_loop_first_3s": "Rent's due tomorrow and a surprise $70 car repair just hit my account—how do I stretch that paycheck?",
+    "pattern_interrupt_visual": "Fast zoom on $1,200 and $70 numbers, then cut to an empty wallet."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 28.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Rent's due tomorrow and a surprise $70 car repair just hit my account.",
+        "on_screen_text": "Rent $1,200 + $70 car repair = $0 left for food?",
+        "broll_query": "empty wallet on table"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "How do I stretch that paycheck until the next payday?",
+        "on_screen_text": "How do I stretch that paycheck?",
+        "broll_query": "payday calendar close-up"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "Swap three name‑brand items for the store label – that saves about fifteen dollars.",
+        "on_screen_text": "Save $15 on groceries",
+        "broll_query": "grocery aisle shelves"
+      },
+      {
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "Apply a ten‑dollar digital coupon at checkout for an instant cut.",
+        "on_screen_text": "$10 coupon",
+        "broll_query": "woman scanning phone at checkout"
+      },
+      {
+        "t_start": 14.0,
+        "t_end": 18.0,
+        "voiceover": "Limit your gas fill to thirty dollars instead of forty‑five, trimming fifteen dollars.",
+        "on_screen_text": "Save $15 on gas",
+        "broll_query": "car pump nozzle"
+      },
+      {
+        "t_start": 18.0,
+        "t_end": 22.0,
+        "voiceover": "Put ten dollars in a cash envelope for misc purchases to stop impulse buys.",
+        "on_screen_text": "$10 cash envelope",
+        "broll_query": "cash envelope on kitchen table"
+      },
+      {
+        "t_start": 22.0,
+        "t_end": 25.0,
+        "voiceover": "Transfer twenty dollars straight into a savings account today.",
+        "on_screen_text": "Start $20 emergency fund",
+        "broll_query": "hand typing banking app"
+      },
+      {
+        "t_start": 25.0,
+        "t_end": 28.0,
+        "voiceover": "That adds up to fifty dollars extra this week, and a small safety net starts now.",
+        "on_screen_text": "Add $50 this week",
+        "broll_query": "person smiling at phone"
+      }
+    ],
+    "end_payoff": "Add $50 this week and start a tiny emergency fund."
+  },
+  "caption": {
+    "body": "Your rent is due and a $70 car repair just drained your account, leaving the grocery line feeling like a nightmare. Swap a few name‑brands for the store label, use a $10 digital coupon, pump only $30 of gas, stash $10 in a cash envelope, and move $20 into a savings account today. That’s $50 extra this week and a tiny emergency fund getting started.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich single expense do you think you could trim this week without feeling the pinch?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which single expense do you think you could trim this week without feeling the pinch?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#EmergencyFund"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "emergency fund",
+      "budget for single parents"
+    ],
+    "alt_text": "A quick visual guide showing how a single‑income household can save $50 in a week by swapping grocery brands, using coupons, cutting gas, using a cash envelope, and transferring money to an emergency fund."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Rent's due tomorrow and a surprise $70 car repair just hit my account. How do I stretch that paycheck until the next payday? Swap three name‑brand items for the store label – that saves about fifteen dollars. Apply a ten‑dollar digital coupon at checkout for an instant cut. Limit your gas fill to thirty dollars instead of forty‑five, trimming fifteen dollars. Put ten dollars in a cash envelope for misc purchases to stop impulse buys. Transfer twenty dollars straight into a savings account today. That adds up to fifty dollars extra this week, and a small safety net starts now."
+  },
+  "broll": {
+    "queries": [
+      "empty wallet on table",
+      "payday calendar close-up",
+      "grocery aisle shelves",
+      "woman scanning phone at checkout",
+      "car pump nozzle",
+      "cash envelope on kitchen table",
+      "hand typing banking app",
+      "person smiling at phone"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the pain as a concrete rent‑plus‑repair crunch at the grocery checkout, then walked through five tiny weekly tweaks.",
+      "custom_math": "Calculated exact $15 grocery brand swap, $10 coupon, $15 gas cut, $10 envelope, totaling $50 saved, plus a $20 emergency transfer.",
+      "dynamic_editing": "Fast number slam on $1,200 and $70, kinetic captions synced to each tip, quick zoom punches on each b‑roll beat.",
+      "distinct_value": "Gives a realistic, step‑by‑step weekly plan that anyone with a single income can start without extra cash."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261221-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 7 pace 5.3 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything: https://selar.com/i2wz2l5841\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

@@ -58,5 +58,17 @@
     "format": "C",
     "hook": "Grocery bill $212 + $45 gas pump = panic mode",
     "category": "rising_living_costs"
+  },
+  {
+    "date": "2026-12-21",
+    "format": "A",
+    "hook": "\u00a3150 credit\u2011card bill just ate your paycheck \u2013 how to free \u00a3110?",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-21",
+    "format": "B",
+    "hook": "Rent $1,200 + $70 car repair = $0 left for food?",
+    "category": "single_income_budget"
   }
 ]

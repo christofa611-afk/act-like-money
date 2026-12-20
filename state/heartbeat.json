@@ -1,5 +1,8 @@
 {
   "stage": "done",
-  "ts": "2026-12-19T15:04:40.962430+00:00",
-  "failures": []
+  "ts": "2026-12-20T10:19:25.746624+00:00",
+  "failures": [
+    "20261221-B: render failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md",
+    "2026-12-21-C: no valid payload"
+  ]
 }

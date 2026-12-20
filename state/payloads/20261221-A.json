@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-21",
+  "slot": "morning",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "Single‑income households in the UK struggling with credit‑card debt.",
+    "statement": "My credit‑card bill just ate £150 of my paycheck and I’m left scrambling for cash to buy petrol.",
+    "real_world_scenario": "You check your bank on payday and see a £150 credit‑card minimum payment due the same day you need to fill up the car for work.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "solution": {
+    "summary": "A simple £1,600 take‑home budget that trims non‑essential costs and frees an extra £110 each month to put toward your credit‑card balance.",
+    "steps": [
+      {
+        "action": "Track",
+        "detail": "Record every purchase for a week using a free app or spreadsheet to see where money disappears."
+      },
+      {
+        "action": "Shift",
+        "detail": "Move £20 from grocery spending and £30 from transport into an extra credit‑card payment – that’s £50 of the £110 extra you can free up."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 1600,
+          "highlight": false
+        },
+        {
+          "label": "Rent",
+          "amount": -650,
+          "highlight": false
+        },
+        {
+          "label": "Utilities & council tax",
+          "amount": -220,
+          "highlight": false
+        },
+        {
+          "label": "Food",
+          "amount": -250,
+          "highlight": false
+        },
+        {
+          "label": "Transport",
+          "amount": -120,
+          "highlight": false
+        },
+        {
+          "label": "Phone & internet",
+          "amount": -40,
+          "highlight": false
+        },
+        {
+          "label": "Insurance",
+          "amount": -60,
+          "highlight": false
+        },
+        {
+          "label": "Credit‑card min payment",
+          "amount": -150,
+          "highlight": true
+        }
+      ],
+      "result_label": "Extra for debt payoff",
+      "result_amount": 110,
+      "assumptions": "Assume one adult, no children, living in a mid‑size UK city; net monthly salary £1,600, paid monthly."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I'm not a licensed adviser; this is general education and not personalized financial advice."
+  },
+  "hook": {
+    "text_overlay": "£150 credit‑card bill just ate your paycheck – how to free £110?",
+    "open_loop_first_3s": "What if you could turn that £150 surprise into an extra £110 for debt each month?",
+    "pattern_interrupt_visual": "Number slam of £150 → £110 saved, quick cut to budget grid."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a £1,600 Take‑Home Pay Can Free £110 for Debt in 2026",
+    "subheadline": "One‑adult UK household, monthly pay, basic living costs",
+    "highlight_number": "£110/mo",
+    "actionable_step": "Add the extra £110 to your credit‑card payment this week",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "I just opened my bank on payday and saw a £150 credit‑card bill staring back at me, right when I needed to buy petrol for work.\n\nMy net salary is £1,600. After rent (£650), utilities and council tax (£220), food (£250), transport (£120), phone (£40) and insurance (£60), I’m left with £110. That £110 can go straight toward the credit‑card balance, turning a £150 minimum into a £260 payment.\n\nStart by writing down every spend for a week, then move £20 from groceries and £30 from transport into an extra credit‑card payment. Add the extra £110 this week and watch the balance shrink.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels hardest to trim when you’re on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels hardest to trim when you’re on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SingleIncomeBudget",
+    "#GetOutOfDebt",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "get out of debt",
+    "secondary_keywords": [
+      "single income budget",
+      "debt payoff",
+      "UK budgeting"
+    ],
+    "alt_text": "Breakdown card showing a £1,600 UK take‑home pay, expenses like rent and utilities, and a £110 leftover highlighted in gold to add to credit‑card debt."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the debt‑payoff problem as a single‑income payday shock and showed a concrete budget to free cash.",
+      "custom_math": "Displayed income and each expense as line items that sum to a £110 surplus, then highlighted that amount as extra debt payment.",
+      "dynamic_editing": "Used a fast number‑slam animation from £150 to £110 and a zoom on the highlighted £110 to draw the eye.",
+      "distinct_value": "Provides a realistic UK‑specific budget with exact numbers, not generic percentages."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261221-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
