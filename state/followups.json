@@ -72,25 +72,25 @@
   {
     "commented": false,
     "labelled": true,
-    "attempts": 5,
+    "attempts": 6,
     "post_id": "20261219-C",
     "fb_object_id": "122097710907590631",
     "due_ts": 1797726600,
     "comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results.",
     "label": false,
-    "last_error": "comment: 122097710907590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AjfI_2TyuP99bs--luP5xaL'}"
+    "last_error": "comment: 122097710907590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AarMvKYDyj9AjXACfUfw2rl'}"
   },
   {
     "commented": false,
     "labelled": false,
-    "attempts": 3,
+    "attempts": 4,
     "post_id": "20261220-A",
     "buffer_id": "6b26577226775268ff42b598",
     "due_ts": 1797769800,
     "comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed.",
     "label": true,
     "fb_object_id": "122099831223590631",
-    "last_error": "label: 122099831223590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AHVltOwkA6GryqEthoj6L7b'} | comment: 122099831223590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AjeSYXm95_dqBOpNe1AMDjd'}"
+    "last_error": "label: 122099831223590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AHhMFfO1nrFpaDJ1g1ULgI1'} | comment: 122099831223590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A_q8wtFFYrefCsBd50khOOS'}"
   },
   {
     "commented": false,
