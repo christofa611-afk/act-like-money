@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-22",
+  "slot": "morning",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Single‑income households living paycheck‑to‑paycheck in the US",
+    "statement": "My rent, gas and grocery bills keep jumping and I end each month with nothing left.",
+    "real_world_scenario": "Rent due on the 1st, gas pump $150, grocery checkout $450 – the total hits my bank account before payday.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "One week of focused price‑checking can free enough cash to build a small emergency buffer even as costs rise.",
+    "steps": [
+      {
+        "action": "Track grocery prices",
+        "detail": "Pick three staple items, note the price at your usual store and at the cheapest nearby competitor, then shop the lower price for the rest of the month."
+      },
+      {
+        "action": "Ask for a utility discount",
+        "detail": "Call your electric provider and request any low‑income or budget‑billing option; many offer a $10‑$20 monthly credit."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 3200
+        },
+        {
+          "label": "Rent",
+          "amount": -1200,
+          "highlight": true
+        },
+        {
+          "label": "Utilities",
+          "amount": -200
+        },
+        {
+          "label": "Groceries",
+          "amount": -450,
+          "highlight": true
+        },
+        {
+          "label": "Gas",
+          "amount": -150
+        },
+        {
+          "label": "Health insurance",
+          "amount": -250
+        },
+        {
+          "label": "Cell phone",
+          "amount": -80
+        },
+        {
+          "label": "Car repair",
+          "amount": -300,
+          "highlight": true
+        },
+        {
+          "label": "Credit‑card payment",
+          "amount": -150
+        }
+      ],
+      "result_label": "Left for savings",
+      "result_amount": 420,
+      "assumptions": "One adult, single income, take‑home $3,200/month after taxes, living in a mid‑cost US city, bills as of Dec 2026."
+    },
+    "timeframe": "Start this week and see the $50‑plus difference by next payday.",
+    "educational_disclaimer": "I'm not a licensed advisor; this is general education and not personalized financial advice."
+  },
+  "hook": {
+    "text_overlay": "How $420 survived a $2,780 bill shock",
+    "open_loop_first_3s": "Your paycheck looks fine, but those hidden costs are stealing it—here’s the exact math and a quick fix.",
+    "pattern_interrupt_visual": "Zoom on the $420 result number, then flash highlighted expense lines."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $3,200 Single‑Income Paycheck Still Saves $420 in 2026",
+    "subheadline": "One adult, mid‑cost US city, take‑home pay after taxes, assumptions listed",
+    "highlight_number": "$420/mo",
+    "actionable_step": "Track grocery prices for 3 staples this week and shop the cheapest store to free $50",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "You stare at the rent notice, a $150 gas receipt, and a $450 grocery total and wonder how you’ll stretch that paycheck to the next month. \n\nHere’s the math: $3,200 income minus $1,200 rent, $200 utilities, $450 groceries, $150 gas, $250 health insurance, $80 cell phone, $300 car repair, and $150 credit‑card payment leaves exactly $420 left for savings. That $420 isn’t magic—it’s what’s left after the unavoidable bills. \n\nStart by tracking the price of three grocery staples this week and always buy the cheapest option; you’ll easily carve out $50‑$60 to add to that $420 buffer. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly bill feels the hardest to shrink on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly bill feels the hardest to shrink on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SingleIncome",
+    "#PaycheckToPaycheck",
+    "#CostOfLiving",
+    "#BudgetingTips"
+  ],
+  "seo": {
+    "primary_keyword": "cost of living",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck"
+    ],
+    "alt_text": "Breakdown card showing $3,200 income, $2,780 expenses, and $420 left for savings, with highlighted rent, grocery and car repair amounts."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Shows exact cash flow for a single earner facing rising costs, highlighting where cuts can free savings.",
+      "custom_math": "Income minus listed expenses equals $420 leftover, demonstrating realistic weekly price‑check impact.",
+      "dynamic_editing": "Gold‑highlighted lines pop as the camera zooms, ending on the $420 figure.",
+      "distinct_value": "Provides a concrete, week‑long action that anyone can try without extra income."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261222-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

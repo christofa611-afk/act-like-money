@@ -108,5 +108,35 @@
     "slot": "evening",
     "hook": "4 Cash\u2011Burning Myths",
     "dueAt": "2026-12-22T00:30:00.000Z"
+  },
+  {
+    "post_id": "20261222-A",
+    "buffer_id": "6b291393ef20f70279abf147",
+    "status": "scheduled",
+    "format": "A",
+    "category": "rising_living_costs",
+    "slot": "morning",
+    "hook": "How $420 survived a $2,780 bill shock",
+    "dueAt": "2026-12-22T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261222-B",
+    "buffer_id": "6b2914c630765c7d27f42809",
+    "status": "draft",
+    "format": "B",
+    "category": "emergency_savings",
+    "slot": "midday",
+    "hook": "Energy bill $180 just landed\u2014no emergency fund",
+    "dueAt": "2026-12-22T17:15:00.000Z"
+  },
+  {
+    "post_id": "20261222-C",
+    "buffer_id": "6b29160fef20f70279ad2366",
+    "status": "draft",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "Energy bill $80? Can you still stretch your paycheck?",
+    "dueAt": "2026-12-23T00:30:00.000Z"
   }
 ]

@@ -1,0 +1,494 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-22",
+  "slot": "evening",
+  "pain_point": {
+    "category": "low_income_budgeting",
+    "audience_segment": "Single‑income households struggling to stretch every paycheck",
+    "statement": "Energy bill $80 just hit and I’m left wondering how I’ll afford groceries this week.",
+    "real_world_scenario": "You’re at the checkout, the total rings up $80 for the latest electricity bill and you’ve already paid rent, groceries and transport for the month.",
+    "region_focus": [
+      "AU"
+    ]
+  },
+  "solution": {
+    "summary": "By busting five common money myths you can free up about $125 each month without any extra income.",
+    "steps": [
+      {
+        "action": "Shop",
+        "detail": "Visit a discount grocery store once a week and target $5‑$10 cheaper items to shave $50 off your monthly spend."
+      },
+      {
+        "action": "Call",
+        "detail": "Phone your provider, ask for a cheaper plan and lock in a $10 monthly discount."
+      },
+      {
+        "action": "Share",
+        "detail": "Use a car‑share service for short trips instead of driving, saving roughly $15 per month on fuel and parking."
+      },
+      {
+        "action": "Cancel",
+        "detail": "Review your subscriptions, cancel one you haven’t used in the past 30 days and keep $20 each month."
+      },
+      {
+        "action": "Move",
+        "detail": "Set aside $30 into a separate “payday stash” account today to build a small buffer."
+      }
+    ],
+    "realistic_math": {
+      "currency": "AUD",
+      "line_items": [
+        {
+          "label": "Grocery switch",
+          "amount": 50,
+          "highlight": true,
+          "note": "$5‑$10 cheaper items weekly"
+        },
+        {
+          "label": "Phone downgrade",
+          "amount": 10,
+          "highlight": true,
+          "note": "Negotiated lower plan"
+        },
+        {
+          "label": "Car‑share savings",
+          "amount": 15,
+          "highlight": true,
+          "note": "Fuel & parking cut"
+        },
+        {
+          "label": "Cancel subscription",
+          "amount": 20,
+          "highlight": true,
+          "note": "One unused service"
+        },
+        {
+          "label": "Payday stash",
+          "amount": 30,
+          "highlight": true,
+          "note": "Small buffer"
+        }
+      ],
+      "result_label": "Monthly Savings",
+      "result_amount": 125,
+      "assumptions": "Based on a typical AUD 3,200 take‑home pay and average household costs; fixes applied for one month."
+    },
+    "timeframe": "Apply these fixes over the next two weeks",
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education based on common budgeting strategies."
+  },
+  "hook": {
+    "text_overlay": "Energy bill $80? Can you still stretch your paycheck?",
+    "open_loop_first_3s": "Number 1 is the hidden cost nobody on one income sees.",
+    "pattern_interrupt_visual": "Flash of $80 bill graphic with rapid zoom."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Money Myths Draining Single‑Income Households in 2026",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "You can’t cut the grocery bill",
+        "realistic_fix": "Shop a cheaper store once a week and shave $50 off your month."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Your phone plan is fixed",
+        "realistic_fix": "Call to downgrade for $10 less each month."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "You need a car every day",
+        "realistic_fix": "Use car‑share for short trips and save $15."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "All subscriptions are essential",
+        "realistic_fix": "Cancel one you haven’t used in 30 days, keep $20."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "You never set aside a buffer",
+        "realistic_fix": "Move $30 into a separate payday stash today."
+      }
+    ],
+    "end_payoff": "Apply these five fixes and you could save $125 this month. Save this for payday and tick off one fix per paycheck.",
+    "target_duration_s": 20.4,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.4,
+        "voiceover": "Energy bill $80 just landed and your paycheck’s already thin.",
+        "on_screen_text": "Energy bill $80?",
+        "broll_query": "energy bill receipt"
+      },
+      {
+        "t_start": 2.4,
+        "t_end": 5.4,
+        "voiceover": "Myth five: you can’t cut the grocery bill. Fix: shop a cheaper store once a week and shave $50 off your month.",
+        "on_screen_text": "5️⃣ Grocery myth – $50 fix",
+        "broll_query": "grocery aisle discount"
+      },
+      {
+        "t_start": 5.4,
+        "t_end": 8.4,
+        "voiceover": "Myth four: your phone plan is set in stone. Fix: call your provider and downgrade for $10 less each month.",
+        "on_screen_text": "4️⃣ Phone myth – $10 fix",
+        "broll_query": "phone bill call"
+      },
+      {
+        "t_start": 8.4,
+        "t_end": 11.4,
+        "voiceover": "Myth three: you need to drive every day. Fix: use car‑share for short trips and save $15.",
+        "on_screen_text": "3️⃣ Car myth – $15 fix",
+        "broll_query": "car share app"
+      },
+      {
+        "t_start": 11.4,
+        "t_end": 14.4,
+        "voiceover": "Myth two: every subscription is essential. Fix: cancel one you haven’t used in 30 days and keep $20.",
+        "on_screen_text": "2️⃣ Subscription myth – $20 fix",
+        "broll_query": "subscription list"
+      },
+      {
+        "t_start": 14.4,
+        "t_end": 17.4,
+        "voiceover": "Myth one: you never set aside a buffer. Fix: move $30 into a separate payday stash today.",
+        "on_screen_text": "1️⃣ Buffer myth – $30 fix",
+        "broll_query": "payday savings jar"
+      },
+      {
+        "t_start": 17.4,
+        "t_end": 20.4,
+        "voiceover": "Apply these five fixes and you could save $125 this month. Save this for payday and tick off one fix per paycheck.",
+        "on_screen_text": "Save $125 this month!",
+        "broll_query": "payday savings jar"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Energy bill $80 just hit and your paycheck’s already thin. Here are 5 myths that drain your cash and a quick fix for each:\n\n5️⃣ Think you can’t cut the grocery bill – shop the $5‑$10 cheaper store once a week.\n4️⃣ Believing your phone plan is fixed – call to downgrade for $10 less.\n3️⃣ Assuming you need a car every day – car‑share for short trips saves $15.\n2️⃣ Thinking all subscriptions are essential – cancel one you haven’t used in 30 days, saves $20.\n1️⃣ Forgetting to set aside a tiny buffer – move $30 to a separate “payday stash” today.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels impossible to trim on a single income right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels impossible to trim on a single income right now?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#LowIncomeBudgeting",
+    "#PaycheckToPaycheck",
+    "#SaveMoneyOnGroceries",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "low income budgeting",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "save money on groceries",
+      "cost of living"
+    ],
+    "alt_text": "A countdown reel debunking five money myths for single‑income households, showing realistic fixes that add up to $125 in monthly savings."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speed": 1.0,
+    "script_full": "Energy bill $80 just landed and your paycheck’s already thin. Myth five: you can’t cut the grocery bill. Fix: shop a cheaper store once a week and shave $50 off your month. Myth four: your phone plan is set in stone. Fix: call your provider and downgrade for $10 less each month. Myth three: you need to drive every day. Fix: use car‑share for short trips and save $15. Myth two: every subscription is essential. Fix: cancel one you haven’t used in 30 days and keep $20. Myth one: you never set aside a buffer. Fix: move $30 into a separate payday stash today. Apply these five fixes and you could save $125 this month. Save this for payday and tick off one fix per paycheck."
+  },
+  "broll": {
+    "queries": [
+      "energy bill receipt",
+      "grocery aisle discount",
+      "phone bill call",
+      "car share app",
+      "subscription list",
+      "payday savings jar"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Uses a countdown visual to debunk common money myths for single‑income households.",
+      "custom_math": "Shows how each fix adds up to $125 extra savings per month.",
+      "dynamic_editing": "Quick cuts and number overlays keep viewers engaged under 30 seconds.",
+      "distinct_value": "Provides concrete, low‑cost actions you can start this week."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261222-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 7.3 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 6.7 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 5.7 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 6.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 5.7 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 7.3 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.583,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

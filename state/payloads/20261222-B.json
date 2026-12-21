@@ -1,0 +1,373 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-22",
+  "slot": "midday",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "Single‑income families living paycheck to paycheck in Canada",
+    "statement": "My energy bill just came in at $180 and I have zero emergency cash.",
+    "real_world_scenario": "Opening the envelope with the $180 energy bill on the kitchen table after work, realizing there’s nothing left in the savings jar.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "solution": {
+    "summary": "Create a $60 emergency buffer in a week by trimming a small subscription, selling something you don’t need, and automating a tiny transfer.",
+    "steps": [
+      {
+        "action": "Cancel",
+        "detail": "Cancel a $12 streaming subscription and move that money to a savings jar."
+      },
+      {
+        "action": "Sell",
+        "detail": "Sell an unused gadget on Facebook Marketplace for about $30 and put the cash in your emergency fund."
+      },
+      {
+        "action": "Set up",
+        "detail": "Set up an automatic $20 transfer to a high‑interest savings account each payday."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "Cancelled subscription",
+          "amount": 12,
+          "highlight": true
+        },
+        {
+          "label": "Sold unused item",
+          "amount": 30
+        },
+        {
+          "label": "Auto transfer per paycheck",
+          "amount": 20
+        }
+      ],
+      "result_label": "Added emergency fund",
+      "result_amount": 62,
+      "assumptions": "Assumes you have a $12 monthly subscription you don’t need, an item you can sell for $30, and can set aside $20 each payday."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a financial advisor; this is general education and not personalized advice."
+  },
+  "hook": {
+    "text_overlay": "Energy bill $180 just landed—no emergency fund",
+    "open_loop_first_3s": "Your $180 energy bill just hit, and you’re wondering where the cash went.",
+    "pattern_interrupt_visual": "Number slam $180 pops, quick zoom"
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 17.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Your $180 energy bill just hit, and you’re wondering where the cash went.",
+        "on_screen_text": "Energy bill $180",
+        "broll_query": "energy meter reading"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "First, cancel a $12 streaming subscription and stash that money.",
+        "on_screen_text": "Cancel $12 sub",
+        "broll_query": "woman at laptop coffee"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 9.5,
+        "voiceover": "Next, list an unused gadget on Facebook Marketplace and aim for $30.",
+        "on_screen_text": "Sell $30",
+        "broll_query": "garage sale box"
+      },
+      {
+        "t_start": 9.5,
+        "t_end": 13.0,
+        "voiceover": "Finally, set up an automatic $20 transfer to a high‑interest savings account each payday.",
+        "on_screen_text": "Auto $20 transfer",
+        "broll_query": "bank app phone"
+      },
+      {
+        "t_start": 13.0,
+        "t_end": 17.0,
+        "voiceover": "Do this this week and you’ll have $62 ready for the next surprise bill.",
+        "on_screen_text": "$62 emergency fund",
+        "broll_query": "hand holding envelope"
+      }
+    ],
+    "end_payoff": "Do this this week and you’ll have $62 ready for the next surprise bill."
+  },
+  "caption": {
+    "body": "That $180 energy bill just emptied your account and you have zero emergency cash. You can flip that around in just a few days: cancel a $12 subscription, sell an unused item for $30, and set a $20 auto‑transfer to a savings account. That’s $62 of buffer before the month ends.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich quick fix feels most doable for you right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which quick fix feels most doable for you right now?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#EmergencyFund",
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "emergency fund",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck",
+      "low income budgeting"
+    ],
+    "alt_text": "Portrait reel showing a home energy meter, a person canceling a subscription on a laptop, a garage sale box, a phone banking app, and a hand holding an envelope with cash, overlaid with bold white text."
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the emergency fund problem around a sudden $180 energy bill that hits a single‑income household.",
+      "custom_math": "Calculated a $62 buffer by adding $12 from a cancelled subscription, $30 from selling an item, and $20 from an automatic transfer.",
+      "dynamic_editing": "Quick cuts each beat, kinetic white‑on‑black captions, zoom‑punch on the $180 number, and a final cash‑jar graphic.",
+      "distinct_value": "Shows a realistic, step‑by‑step $60 emergency fund built in one week with money most people already has."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Your $180 energy bill just hit, and you’re wondering where the cash went. First, cancel a $12 streaming subscription and stash that money. Next, list an unused gadget on Facebook Marketplace and aim for $30. Finally, set up an automatic $20 transfer to a high‑interest savings account each payday. Do this this week and you’ll have $62 ready for the next surprise bill."
+  },
+  "broll": {
+    "queries": [
+      "energy meter reading",
+      "woman at laptop coffee",
+      "garage sale box",
+      "bank app phone",
+      "hand holding envelope"
+    ],
+    "orientation": "portrait"
+  },
+  "post_id": "20261222-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 3 pace 4.0 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

@@ -82,5 +82,23 @@
     "format": "C",
     "hook": "4 Cash\u2011Burning Myths",
     "category": "small_business_side_hustle"
+  },
+  {
+    "date": "2026-12-22",
+    "format": "A",
+    "hook": "How $420 survived a $2,780 bill shock",
+    "category": "rising_living_costs"
+  },
+  {
+    "date": "2026-12-22",
+    "format": "B",
+    "hook": "Energy bill $180 just landed\u2014no emergency fund",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2026-12-22",
+    "format": "C",
+    "hook": "Energy bill $80? Can you still stretch your paycheck?",
+    "category": "low_income_budgeting"
   }
 ]
