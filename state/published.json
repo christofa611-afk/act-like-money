@@ -138,5 +138,25 @@
     "slot": "evening",
     "hook": "Energy bill $80? Can you still stretch your paycheck?",
     "dueAt": "2026-12-23T00:30:00.000Z"
+  },
+  {
+    "post_id": "20261223-A",
+    "buffer_id": "6b2a62390a319e7d228e00b2",
+    "status": "scheduled",
+    "format": "A",
+    "category": "emergency_savings",
+    "slot": "morning",
+    "hook": "Can you still save $290 when your bill hits $180?",
+    "dueAt": "2026-12-23T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261223-B",
+    "buffer_id": "6b2a63a80a319e7d228e540f",
+    "status": "draft",
+    "format": "B",
+    "category": "starting_over_40plus",
+    "slot": "midday",
+    "hook": "Forty-two. Zero saved. Here's the number that matters.",
+    "dueAt": "2026-12-23T17:15:00.000Z"
   }
 ]

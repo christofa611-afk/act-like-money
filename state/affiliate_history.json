@@ -83,5 +83,15 @@
     "date": "2026-12-22",
     "format": "C",
     "product_id": "online_money"
+  },
+  {
+    "date": "2026-12-23",
+    "format": "A",
+    "product_id": "online_money"
+  },
+  {
+    "date": "2026-12-23",
+    "format": "B",
+    "product_id": "cash_smasher"
   }
 ]

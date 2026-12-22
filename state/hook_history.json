@@ -100,5 +100,17 @@
     "format": "C",
     "hook": "Energy bill $80? Can you still stretch your paycheck?",
     "category": "low_income_budgeting"
+  },
+  {
+    "date": "2026-12-23",
+    "format": "A",
+    "hook": "Can you still save $290 when your bill hits $180?",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2026-12-23",
+    "format": "B",
+    "hook": "Forty-two. Zero saved. Here's the number that matters.",
+    "category": "starting_over_40plus"
   }
 ]

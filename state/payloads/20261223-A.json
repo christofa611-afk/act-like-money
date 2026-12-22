@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-23",
+  "slot": "morning",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "Single‑income households living paycheck to paycheck in Canada",
+    "statement": "My electricity bill just hit $180 and I still have zero saved for emergencies.",
+    "real_world_scenario": "You just opened the $180 electricity bill on the 5th of the month, rent is $1,200, and your take‑home pay is $2,400.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "solution": {
+    "summary": "Even with rent and utilities eating most of your paycheck, you can still carve out a few hundred dollars for emergencies by trimming small categories and automating the save.",
+    "steps": [
+      {
+        "action": "Cut",
+        "detail": "Reduce grocery spend by $50 using a list and weekly specials."
+      },
+      {
+        "action": "Negotiate",
+        "detail": "Call your phone provider to drop the $15 extra line or switch to a cheaper plan."
+      },
+      {
+        "action": "Automate",
+        "detail": "Schedule a $100 direct deposit into a high‑interest savings account every payday."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 2400,
+          "highlight": false
+        },
+        {
+          "label": "Rent",
+          "amount": -1200,
+          "highlight": true
+        },
+        {
+          "label": "Electricity",
+          "amount": -180,
+          "highlight": true
+        },
+        {
+          "label": "Groceries",
+          "amount": -300,
+          "highlight": true
+        },
+        {
+          "label": "Transit",
+          "amount": -150,
+          "highlight": false
+        },
+        {
+          "label": "Phone",
+          "amount": -80,
+          "highlight": false
+        },
+        {
+          "label": "Other bills",
+          "amount": -200,
+          "highlight": false
+        }
+      ],
+      "result_label": "Potential emergency fund this month",
+      "result_amount": 290,
+      "assumptions": "Single adult, Toronto (tier‑1), net monthly income $2,400 after tax, basic bills only."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education and you should consider your own situation."
+  },
+  "hook": {
+    "text_overlay": "Can you still save $290 when your bill hits $180?",
+    "open_loop_first_3s": "Your $180 electricity shock doesn’t have to wipe out your emergency fund – watch how we squeeze $290 out of a $2,400 paycheck.",
+    "pattern_interrupt_visual": "Quick zoom on the $180 bill, then flash the $290 savings number."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $2,400 Single‑Income Budget Can Still Build an Emergency Fund",
+    "subheadline": "One‑person, Toronto, net pay $2,400/month, basic bills only.",
+    "highlight_number": "$290/mo",
+    "actionable_step": "Set up an automatic $100 transfer to your high‑interest savings account this week.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "The electricity bill landed on my kitchen table today – $180 for a month of heating, and my rent is already $1,200. With a net paycheck of $2,400, I’m staring at zero left for anything else.\n\nIf I list the basics – $1,200 rent, $180 electricity, $300 groceries, $150 transit, $80 phone, $200 other bills – that’s $2,110 in costs. Subtract that from $2,400 and I still have $290 sitting idle. That $290 can be the seed of an emergency fund.\n\nStart by setting up an automatic $100 transfer to a high‑interest savings account this week, then use the remaining $190 for any unexpected expense. It’s a tiny habit that builds a safety net fast.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels hardest to shrink on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels hardest to shrink on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#EmergencyFund",
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "emergency fund",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck",
+      "save money on groceries"
+    ],
+    "alt_text": "Breakdown card showing a $2,400 monthly income, expenses (rent $1,200, electricity $180, groceries $300, transit $150, phone $80, other $200) and a $290 leftover for emergency savings, highlighted in gold and emerald."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "A single‑income, high‑cost city budget broken down to show leftover for emergency savings.",
+      "custom_math": "Take‑home $2,400 minus rent $1,200, electricity $180, groceries $300, transit $150, phone $80, other $200 equals $290 available for savings.",
+      "dynamic_editing": "Highlighted expense lines appear in gold while the final $290 result pops in emerald.",
+      "distinct_value": "Shows that even in expensive cities, a modest $100 automatic transfer can start an emergency fund."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261223-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
