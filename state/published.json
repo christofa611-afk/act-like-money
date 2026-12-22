@@ -158,5 +158,15 @@
     "slot": "midday",
     "hook": "Forty-two. Zero saved. Here's the number that matters.",
     "dueAt": "2026-12-23T17:15:00.000Z"
+  },
+  {
+    "post_id": "20261223-C",
+    "buffer_id": "6b2aaa51d98eb5b0fea14964",
+    "status": "draft",
+    "format": "C",
+    "category": "single_income_budget",
+    "slot": "evening",
+    "hook": "Rent $1,200 + $80 bill = $0 left",
+    "dueAt": "2026-12-24T00:30:00.000Z"
   }
 ]

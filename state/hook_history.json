@@ -112,5 +112,11 @@
     "format": "B",
     "hook": "Forty-two. Zero saved. Here's the number that matters.",
     "category": "starting_over_40plus"
+  },
+  {
+    "date": "2026-12-23",
+    "format": "C",
+    "hook": "Rent $1,200 + $80 bill = $0 left",
+    "category": "single_income_budget"
   }
 ]

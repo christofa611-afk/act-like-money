@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-23",
+  "slot": "evening",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Single-income households, paycheck to paycheck, low income budgeters, debt payers, first emergency fund builders, adults starting over after 40",
+    "statement": "Rent $1,200, then an $80 utility shock. How can you still save?",
+    "real_world_scenario": "You get your paycheck, see the rent notice, and a surprise $80 bill lands on the same day.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "You’re juggling rent, utility shock, and other recurring bills that leave nothing for savings.",
+    "steps": [
+      {
+        "action": "Call",
+        "detail": "Call the grocery store and ask for a loyalty discount on your $50 grocery bill."
+      },
+      {
+        "action": "Switch",
+        "detail": "Switch to a cheaper gas plan at your station for the $30 gas bill."
+      },
+      {
+        "action": "Call",
+        "detail": "Call your credit card issuer and ask for a lower interest rate on the $25 monthly interest."
+      },
+      {
+        "action": "Cancel",
+        "detail": "Cancel your $40 streaming subscription and switch to a cheaper bundle."
+      },
+      {
+        "action": "Set up",
+        "detail": "Set up a payment plan with the utility company for the $80 bill."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Take-home pay",
+          "amount": 2400,
+          "highlight": true
+        },
+        {
+          "label": "Rent",
+          "amount": -1200
+        },
+        {
+          "label": "Utility",
+          "amount": -80
+        },
+        {
+          "label": "Streaming",
+          "amount": -40
+        },
+        {
+          "label": "Gas",
+          "amount": -30
+        },
+        {
+          "label": "Credit interest",
+          "amount": -25
+        },
+        {
+          "label": "Grocery",
+          "amount": -50
+        }
+      ],
+      "result_label": "Remaining after fixes",
+      "result_amount": 975,
+      "assumptions": "Assuming a monthly take‑home pay of $2,400 and the listed expenses."
+    },
+    "timeframe": "This can be done within the first week of your paycheck.",
+    "educational_disclaimer": "This is educational information, not financial advice."
+  },
+  "hook": {
+    "text_overlay": "Rent $1,200 + $80 bill = $0 left",
+    "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
+    "pattern_interrupt_visual": "Quick zoom on the rent notice and utility bill"
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Money Traps Keeping Single‑Income Families Broke in 2026",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "$50 grocery bill sneaks in",
+        "realistic_fix": "Call the store for a loyalty discount"
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "$30 gas bill drags your paycheck",
+        "realistic_fix": "Switch to a cheaper plan at your station"
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "$25 credit card interest eats savings",
+        "realistic_fix": "Call issuer, ask for a lower rate"
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "$40 streaming plan you barely use",
+        "realistic_fix": "Cancel it and switch to a cheaper bundle"
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "$80 utility bill after you think you’re safe",
+        "realistic_fix": "Set up a payment plan with the company"
+      }
+    ],
+    "end_payoff": "Save this for payday – tackle one fix each month and watch the extra cash grow",
+    "target_duration_s": 20.5,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Rent $1,200, then an $80 utility shock. How can you still save?",
+        "on_screen_text": "Rent $1,200 + $80 bill = $0 left",
+        "broll_query": "rent notice"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 5.5,
+        "voiceover": "Number 5 – $50 grocery bill sneaks in. Call the store for a loyalty discount.",
+        "on_screen_text": "5 – Grocery $50",
+        "broll_query": "grocery store discount"
+      },
+      {
+        "t_start": 5.5,
+        "t_end": 8.5,
+        "voiceover": "Number 4 – $30 gas bill drags your paycheck. Switch to a cheaper plan at your station.",
+        "on_screen_text": "4 – Gas $30",
+        "broll_query": "gas station cheaper plan"
+      },
+      {
+        "t_start": 8.5,
+        "t_end": 11.5,
+        "voiceover": "Number 3 – $25 credit card interest eats savings. Call issuer, ask for a lower rate.",
+        "on_screen_text": "3 – Credit interest $25",
+        "broll_query": "credit card call"
+      },
+      {
+        "t_start": 11.5,
+        "t_end": 14.5,
+        "voiceover": "Number 2 – $40 streaming plan you barely use. Cancel it and switch to a cheaper bundle.",
+        "on_screen_text": "2 – Streaming $40",
+        "broll_query": "streaming subscription cancel"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 17.5,
+        "voiceover": "Number 1 – $80 utility bill after you think you’re safe. Set up a payment plan with the company.",
+        "on_screen_text": "1 – Utility $80",
+        "broll_query": "utility payment plan"
+      },
+      {
+        "t_start": 17.5,
+        "t_end": 20.5,
+        "voiceover": "Save this for payday – tackle one fix each month and watch the extra cash grow.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "utility bill shock"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Rent $1,200, then an $80 utility shock. How can you still save? 5 – Call the store for a loyalty discount. 4 – Switch to a cheaper gas plan. 3 – Call issuer for lower interest. 2 – Cancel streaming and switch bundles. 1 – Set up a payment plan. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense is hardest to cut on one income right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense is hardest to cut on one income right now?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#EmergencyFund",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "low income budgeting",
+      "cost of living"
+    ],
+    "alt_text": "A countdown reel showing how to reduce common monthly expenses for single‑income households."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Rent $1,200, then an $80 utility shock. How can you still save? Number 5 – $50 grocery bill sneaks in. Call the store for a loyalty discount. Number 4 – $30 gas bill drags your paycheck. Switch to a cheaper plan at your station. Number 3 – $25 credit card interest eats savings. Call issuer, ask for a lower rate. Number 2 – $40 streaming plan you barely use. Cancel it and switch to a cheaper bundle. Number 1 – $80 utility bill after you think you’re safe. Set up a payment plan with the company. Save this for payday – tackle one fix each month and watch the extra cash grow."
+  },
+  "broll": {
+    "queries": [
+      "rent notice",
+      "grocery store discount",
+      "gas station cheaper plan",
+      "credit card call",
+      "streaming subscription cancel",
+      "utility payment plan",
+      "utility bill shock"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Vertical countdown reel with bold numbers",
+      "custom_math": "Show monthly savings after fixes",
+      "dynamic_editing": "Cut to close‑up of numbers",
+      "distinct_value": "Real, actionable fixes for the average paycheck"
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261223-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 5.7 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 5.3 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 5.7 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 6.3 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 5.3 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
