@@ -1,5 +1,30 @@
 {
+  "category_weights": {
+    "low_income_budgeting": 1.065,
+    "paycheck_to_paycheck": 1.114,
+    "retirement_catchup_40plus": 1.211,
+    "debt_payoff": 0.943,
+    "rising_living_costs": 0.968,
+    "emergency_savings": 0.79
+  },
+  "best_slots": {
+    "A:morning": 12
+  },
   "notes": [
-    "REACH BELOW TARGET (3 of 25,000 views in 28 days): open with the most scroll-stopping, specific money moment in the first 1.5 s, use a number in the hook, keep reels under 35 s, and favour the best-performing topic above."
-  ]
+    "Top hooks lately (learn the pattern, don't copy): 'Only $900 left for retirement after bills? Here\u2019s how to lock it down.', 'Can you squeeze $50 out of a $2,200 paycheck?', 'Rent due, bill arrives\u2014how to still save?'",
+    "Weakest hooks lately (avoid this style): 'Can you still save $290 when your bill hits $180?', '\u00a3150 credit\u2011card bill just ate your paycheck \u2013 how to free \u00a3110?', 'How $420 survived a $2,780 bill shock'",
+    "Format A: avg 12 views, engagement rate 8.2% over 6 posts",
+    "DOUBLE DOWN: 'retirement catchup 40plus' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
+  ],
+  "daily_view_avg": 12,
+  "page_seo_suggestion": {
+    "bio": "Real money fixes for one-income households, paycheck-to-paycheck budgets and starting over after 40. Education, not financial advice.",
+    "keywords": [
+      "budgeting on a low income",
+      "paycheck to paycheck",
+      "retirement catchup 40plus",
+      "single income budget",
+      "starting over at 40"
+    ]
+  }
 }
