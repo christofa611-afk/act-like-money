@@ -118,5 +118,23 @@
     "format": "C",
     "hook": "Rent $1,200 + $80 bill = $0 left",
     "category": "single_income_budget"
+  },
+  {
+    "date": "2026-12-24",
+    "format": "A",
+    "hook": "Got hit with a $1,200 rental repair bill?",
+    "category": "low_income_budgeting"
+  },
+  {
+    "date": "2026-12-24",
+    "format": "B",
+    "hook": "$15,000 repair bill?",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2026-12-24",
+    "format": "C",
+    "hook": "\u20ac1,200 repair bill hit you on payday? Here\u2019s how to cut the pain.",
+    "category": "starting_over_40plus"
   }
 ]

@@ -168,5 +168,35 @@
     "slot": "evening",
     "hook": "Rent $1,200 + $80 bill = $0 left",
     "dueAt": "2026-12-24T00:30:00.000Z"
+  },
+  {
+    "post_id": "20261224-A",
+    "buffer_id": "6b2bb19814f0d75afdc66d2f",
+    "status": "scheduled",
+    "format": "A",
+    "category": "low_income_budgeting",
+    "slot": "morning",
+    "hook": "Got hit with a $1,200 rental repair bill?",
+    "dueAt": "2026-12-24T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261224-B",
+    "buffer_id": "6b2bb29d1bf8cb8027aec404",
+    "status": "draft",
+    "format": "B",
+    "category": "paycheck_to_paycheck",
+    "slot": "midday",
+    "hook": "$15,000 repair bill?",
+    "dueAt": "2026-12-24T17:15:00.000Z"
+  },
+  {
+    "post_id": "20261224-C",
+    "buffer_id": "6b2bb3f7c75a63e3dce9b16f",
+    "status": "draft",
+    "format": "C",
+    "category": "starting_over_40plus",
+    "slot": "evening",
+    "hook": "\u20ac1,200 repair bill hit you on payday? Here\u2019s how to cut the pain.",
+    "dueAt": "2026-12-25T00:30:00.000Z"
   }
 ]

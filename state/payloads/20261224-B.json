@@ -1,0 +1,388 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-24",
+  "slot": "midday",
+  "pain_point": {
+    "category": "paycheck_to_paycheck",
+    "audience_segment": "Single‑income households living paycheck to paycheck in the US.",
+    "statement": "I just got a fifteen‑thousand‑dollar repair bill on a rental truck and my paycheck can’t cover it.",
+    "real_world_scenario": "Rental truck returned with damage, repair estimate $15,000 arrives the day after my payday.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "Free $150 this week to start an emergency fund and avoid high‑interest debt on a $15K repair bill.",
+    "steps": [
+      {
+        "action": "Skip",
+        "detail": "Skip buying coffee for the week – save $50 by brewing at home."
+      },
+      {
+        "action": "Cancel",
+        "detail": "Cancel a streaming subscription you don’t use – saves $30 this month."
+      },
+      {
+        "action": "Allocate",
+        "detail": "Put the $70 you earned from an extra shift into a separate savings account."
+      },
+      {
+        "action": "Call",
+        "detail": "Call your credit union, ask for a 12‑month 0% loan to cover the repair and set up a $150 automatic transfer each payday."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Coffee skip",
+          "amount": 50
+        },
+        {
+          "label": "Streaming cancel",
+          "amount": 30
+        },
+        {
+          "label": "Extra shift saved",
+          "amount": 70
+        }
+      ],
+      "result_label": "Weekly cash freed",
+      "result_amount": 150,
+      "assumptions": "Based on a $50 daily coffee habit, a $30 monthly streaming service, and one extra shift paying $70."
+    },
+    "timeframe": "Do these actions this week.",
+    "educational_disclaimer": "I’m not a financial advisor. This is general education; consider your own situation before acting."
+  },
+  "hook": {
+    "text_overlay": "$15,000 repair bill?",
+    "open_loop_first_3s": "I just got a fifteen‑thousand‑dollar repair bill on a rental truck and my paycheck can’t cover it.",
+    "pattern_interrupt_visual": "Quick zoom on a flashing $15,000 number."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 18.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Rental truck repair bill fifteen thousand dollars, right after payday.",
+        "on_screen_text": "$15,000 repair bill",
+        "broll_query": "rental truck lot"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "Here's a quick way to stop the debt from sinking you: cut three easy expenses and put that cash toward a zero‑interest payment plan.",
+        "on_screen_text": "Cut three expenses",
+        "broll_query": "grocery aisle evening"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "First, skip the fifty dollar coffee habit this week. Second, cancel a thirty dollar streaming service. Third, put seventy dollars from that extra shift into a savings account.",
+        "on_screen_text": "Save $150",
+        "broll_query": "coffee shop morning"
+      },
+      {
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "Then call your credit union, ask for a twelve‑month zero percent loan to cover the repair, and set up an automatic one‑fifty dollar transfer each payday.",
+        "on_screen_text": "0% loan plan",
+        "broll_query": "phone call desk"
+      },
+      {
+        "t_start": 14.0,
+        "t_end": 18.0,
+        "voiceover": "Result? You keep your paycheck intact, avoid high‑interest credit cards, and start building an emergency fund.",
+        "on_screen_text": "Protect your paycheck",
+        "broll_query": "home desk budgeting"
+      }
+    ],
+    "end_payoff": "Start the three cuts today and call the credit union tomorrow – you’ll have a plan in under a week."
+  },
+  "caption": {
+    "body": "Got hit with a $15,000 repair bill on a rental truck right after payday? That kind of surprise can wipe out a whole month’s budget.\n\nHere’s a quick, doable plan: skip your daily coffee, cancel an unused streaming service, and stash the extra shift money. That frees $150 this week. Then call your credit union for a 0% 12‑month loan and set up an automatic transfer so the bill never eats your paycheck again.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich expense could you cut right now to free up cash for an emergency fund?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which expense could you cut right now to free up cash for an emergency fund?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#EmergencyFund",
+    "#SingleIncomeBudget",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "paycheck to paycheck",
+    "secondary_keywords": [
+      "single income budget",
+      "emergency fund",
+      "low income budgeting"
+    ],
+    "alt_text": "Vertical video showing a rental truck, coffee shop, streaming app icon, phone call, and budgeting desk with on‑screen text highlighting a $15,000 repair bill and $150 saved."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Rental truck repair bill fifteen thousand dollars, right after payday. Here's a quick way to stop the debt from sinking you: cut three easy expenses and put that cash toward a zero‑interest payment plan. First, skip the fifty dollar coffee habit this week. Second, cancel a thirty dollar streaming service. Third, put seventy dollars from that extra shift into a savings account. Then call your credit union, ask for a twelve‑month zero percent loan to cover the repair, and set up an automatic one‑fifty dollar transfer each payday. Result? You keep your paycheck intact, avoid high‑interest credit cards, and start building an emergency fund."
+  },
+  "broll": {
+    "queries": [
+      "rental truck lot",
+      "grocery aisle evening",
+      "coffee shop morning",
+      "phone call desk",
+      "home desk budgeting"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the $15,000 shock as a single‑income story and linked it to three tiny weekly cuts.",
+      "custom_math": "Created a $150 savings calculation from coffee, streaming, and extra shift, matching real‑world prices.",
+      "dynamic_editing": "Used rapid number slam, kinetic captions, and zoom punches on each expense beat to keep attention.",
+      "distinct_value": "Gives a concrete weekly cash‑freeing plan that avoids high‑interest loans, tailored for single‑income households."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261224-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 6.9 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 7.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 6.5 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 4.0 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

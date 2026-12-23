@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-24",
+  "slot": "evening",
+  "pain_point": {
+    "category": "starting_over_40plus",
+    "audience_segment": "single‑income adults over 40 trying to rebuild finances after a big unexpected car expense",
+    "statement": "I just got a €1,200 repair bill for my rental car after the credit‑card insurance said ‘no coverage’, and my paycheck is already gone.",
+    "real_world_scenario": "You’re at the checkout on payday, rent is due the 1st, and a €1,200 car repair invoice lands in your inbox the same day.",
+    "region_focus": [
+      "EU"
+    ]
+  },
+  "solution": {
+    "summary": "Bust the five money myths that drain your cash and take three quick actions this week to shave roughly €200 off your monthly outgoings.",
+    "steps": [
+      {
+        "action": "Call",
+        "detail": "Your credit‑card issuer, ask for a written clarification and request a provisional credit for the rental damage."
+      },
+      {
+        "action": "Switch",
+        "detail": "To a local car‑share service charging €0.10 per kilometre – can save up to €80 a month versus traditional rentals."
+      },
+      {
+        "action": "Apply",
+        "detail": "The 50/30/20 budgeting rule and set a €200 buffer for unexpected car costs."
+      },
+      {
+        "action": "Set up",
+        "detail": "An automatic €50 transfer to a high‑interest savings account each payday for an emergency fund."
+      },
+      {
+        "action": "Negotiate",
+        "detail": "With the repair shop for a 5% discount or a payment plan – typically saves about €20 on the bill."
+      }
+    ],
+    "realistic_math": {
+      "currency": "EUR",
+      "line_items": [
+        {
+          "label": "Savings from insurance clarification",
+          "amount": 30
+        },
+        {
+          "label": "Savings from car‑share switch",
+          "amount": 80
+        },
+        {
+          "label": "Buffer budgeting benefit",
+          "amount": 20
+        },
+        {
+          "label": "Automatic emergency‑fund transfer",
+          "amount": 50
+        },
+        {
+          "label": "Negotiated repair discount",
+          "amount": 20
+        }
+      ],
+      "result_label": "Monthly Savings",
+      "result_amount": 200,
+      "assumptions": "Take‑home pay €2,000 per month. Typical costs: rent €800, utilities €150, groceries €250, car‑rental €250, other €200. The five fixes together reduce outgoings by about €200 each month."
+    },
+    "timeframe": "Implement all five steps within the next week.",
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education based on common budgeting practices."
+  },
+  "hook": {
+    "text_overlay": "€1,200 repair bill hit you on payday? Here’s how to cut the pain.",
+    "open_loop_first_3s": "Number 1 is the trick nobody over 40 knows to stop the bill from draining your paycheck.",
+    "pattern_interrupt_visual": "Fast zoom on shocked face + flashing €1,200 text"
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Money Myths Keeping 40+ Starters Broke in 2026",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Credit‑card rental insurance always covers everything",
+        "realistic_fix": "Call your card issuer, ask for written clarification and a provisional credit"
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "You have to stick with the same rental company",
+        "realistic_fix": "Switch to a €0.10/km car‑share – save up to €80/month"
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Budgeting is impossible after 40",
+        "realistic_fix": "Use the 50/30/20 rule and keep a €200 buffer for car surprises"
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Emergency funds are only for big crises",
+        "realistic_fix": "Set an automatic €50 payday transfer to a high‑interest savings account"
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "You can’t negotiate repair costs",
+        "realistic_fix": "Call the workshop, ask for a 5% discount or payment plan – shave about €20"
+      }
+    ],
+    "end_payoff": "Save this for payday and tick off one fix each paycheck to keep more cash in your pocket.",
+    "target_duration_s": 27.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "€1,200 repair bill hit you on payday? Here’s how to cut the pain.",
+        "on_screen_text": "€1,200 repair bill hit you on payday?",
+        "broll_query": "shocked person looking at bill"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.5,
+        "voiceover": "Myth five: Credit‑card rental insurance always covers everything. Fix: Call your card issuer, ask for written clarification and a provisional credit.",
+        "on_screen_text": "5. Credit‑card insurance myth – Call issuer",
+        "broll_query": "phone call customer service"
+      },
+      {
+        "t_start": 6.5,
+        "t_end": 10.5,
+        "voiceover": "Myth four: You have to stick with the same rental company. Fix: Switch to a local car‑share at €0.10 per kilometre – you can save up to €80 a month.",
+        "on_screen_text": "4. Rental company myth – Switch to car‑share",
+        "broll_query": "car share app on phone"
+      },
+      {
+        "t_start": 10.5,
+        "t_end": 14.5,
+        "voiceover": "Myth three: Budgeting is impossible after 40. Fix: Apply the 50/30/20 rule and set aside a €200 buffer for unexpected car costs.",
+        "on_screen_text": "3. Budget myth – 50/30/20 rule",
+        "broll_query": "budget spreadsheet"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 18.5,
+        "voiceover": "Myth two: Emergency funds are only for big crises. Fix: Set up an automatic €50 transfer to a high‑interest savings account each payday.",
+        "on_screen_text": "2. Emergency fund myth – Auto‑transfer",
+        "broll_query": "bank app transfer"
+      },
+      {
+        "t_start": 18.5,
+        "t_end": 22.5,
+        "voiceover": "Myth one: You can’t negotiate repair costs. Fix: Call the workshop, ask for a 5% discount or a payment plan – that can shave €20 off the bill.",
+        "on_screen_text": "1. Repair cost myth – Negotiate",
+        "broll_query": "mechanic handshake"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 27.0,
+        "voiceover": "Save this for payday and tick off one fix each paycheck to keep more cash in your pocket.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "calendar marking payday"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Got a €1,200 car repair bill right after payday and your rent’s due? Here’s a 5‑step myth‑buster countdown that can shave around €200 off your monthly outgoings.\n\n5️⃣ Credit‑card insurance myth – call your issuer for clarification.\n4️⃣ Rental company myth – switch to a €0.10/km car‑share.\n3️⃣ Budget myth – use the 50/30/20 rule with a €200 buffer.\n2️⃣ Emergency fund myth – set an automatic €50 payday transfer.\n1️⃣ Repair cost myth – negotiate a 5% discount or payment plan.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these myths have you believed the longest?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which of these myths have you believed the longest?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#StartingOverAt40",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#EmergencyFund",
+    "#SaveMoneyOnGroceries"
+  ],
+  "seo": {
+    "primary_keyword": "starting over at 40",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck",
+      "emergency fund",
+      "budget for single parents"
+    ],
+    "alt_text": "A woman looks stressed at a laptop with a €1,200 car repair bill, while a countdown graphic shows five money myths and fixes."
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Uses a clear countdown visual with bold numbers to focus attention.",
+      "custom_math": "Shows €200 monthly savings from combined fixes.",
+      "dynamic_editing": "Fast cuts and zooms keep pace with 1.0x speech speed.",
+      "distinct_value": "Delivers actionable fixes tailored for 40‑plus starters on one income."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "€1,200 repair bill hit you on payday? Here’s how to cut the pain. Myth five: Credit‑card rental insurance always covers everything. Fix: Call your card issuer, ask for written clarification and a provisional credit. Myth four: You have to stick with the same rental company. Fix: Switch to a local car‑share at €0.10 per kilometre – you can save up to €80 a month. Myth three: Budgeting is impossible after 40. Fix: Apply the 50/30/20 rule and set aside a €200 buffer for unexpected car costs. Myth two: Emergency funds are only for big crises. Fix: Set up an automatic €50 transfer to a high‑interest savings account each payday. Myth one: You can’t negotiate repair costs. Fix: Call the workshop, ask for a 5% discount or a payment plan – that can shave €20 off the bill. Save this for payday and tick off one fix each paycheck to keep more cash in your pocket."
+  },
+  "broll": {
+    "queries": [
+      "shocked person looking at bill",
+      "phone call customer service",
+      "car share app on phone",
+      "budget spreadsheet",
+      "bank app transfer",
+      "mechanic handshake",
+      "calendar marking payday"
+    ],
+    "orientation": "portrait"
+  },
+  "post_id": "20261224-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 7.5 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 5.5 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 5.8 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 7.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 4.0 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "small_business_systems",
+    "url": "https://selar.com/f99y67v70h",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a ready-made kit of templates, pricing worksheets and trackers for anyone running a small side business or freelancing alongside a job: https://selar.com/f99y67v70h\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

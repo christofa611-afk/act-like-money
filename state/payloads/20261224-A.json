@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-24",
+  "slot": "morning",
+  "pain_point": {
+    "category": "low_income_budgeting",
+    "audience_segment": "Single‑income adults in Australia juggling unexpected car costs",
+    "statement": "I just got hit with a $1,200 rental‑van repair bill after my credit‑card insurance fell through – my paycheck is gone!",
+    "real_world_scenario": "You receive a $1,200 repair invoice for the rental van you used to move house, right after your monthly salary lands in the account.",
+    "region_focus": [
+      "AU"
+    ]
+  },
+  "solution": {
+    "summary": "You can cover the unexpected $1,200 repair and still tuck away $150 each month by tightening a few everyday costs.",
+    "steps": [
+      {
+        "action": "Trim grocery spend",
+        "detail": "Shop the discount aisle and plan meals to save about $100 a month."
+      },
+      {
+        "action": "Reduce utility usage",
+        "detail": "Turn off standby power and lower the thermostat by 2 °C, shaving $50 off your bill."
+      },
+      {
+        "action": "Negotiate the repair",
+        "detail": "Ask the rental company for a payment plan or discount to keep the charge at $1,200."
+      }
+    ],
+    "realistic_math": {
+      "currency": "AUD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 3500,
+          "highlight": true
+        },
+        {
+          "label": "Rent (Sydney)",
+          "amount": -1600
+        },
+        {
+          "label": "Utilities",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -300
+        },
+        {
+          "label": "Fuel",
+          "amount": -100
+        },
+        {
+          "label": "Rental repair (negotiated)",
+          "amount": -1200,
+          "highlight": true
+        }
+      ],
+      "result_label": "Left for savings",
+      "result_amount": 150,
+      "assumptions": "One adult, single income, Sydney metro, monthly take‑home $3,500, 4‑week month."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a financial adviser; this is general education and you should consider your own situation before acting."
+  },
+  "hook": {
+    "text_overlay": "Got hit with a $1,200 rental repair bill?",
+    "open_loop_first_3s": "What if you could still save $150 each month even after that surprise expense?",
+    "pattern_interrupt_visual": "Zoom on the $1,200 number, then flash $150 in gold."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $3,500 Single-Income Budget Survives a $1,200 Rental Repair",
+    "subheadline": "One adult, Sydney, take‑home pay, 4‑week month",
+    "highlight_number": "$150/mo",
+    "actionable_step": "Set up an automatic $150 transfer to your emergency fund this week.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "You just got the bill for the rental van you used to move, and it’s $1,200 – right after your paycheck landed. Your take‑home pay is $3,500. After rent $1,600, utilities $150, groceries $300 and fuel $100 you’re left with $1,250. The repair slashes that down to $50, but by shaving $100 off groceries and $50 off utilities you free up $150 to stash away. Start by setting up an automatic $150 transfer to a separate savings account this week. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels impossible to trim when an unexpected bill shows up?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels impossible to trim when an unexpected bill shows up?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#LowIncomeBudgeting",
+    "#PaycheckToPaycheck",
+    "#EmergencyFund"
+  ],
+  "seo": {
+    "primary_keyword": "low income budgeting",
+    "secondary_keywords": [
+      "single income budget",
+      "emergency fund",
+      "car repair expense"
+    ],
+    "alt_text": "Breakdown card showing a $3,500 take‑home pay, $1,200 rental repair, and $150 left for savings after adjusting rent, utilities, groceries and fuel for a single adult in Sydney."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Shows a real‑world surprise repair cost and how small expense tweaks keep savings alive.",
+      "custom_math": "Uses positive income and negative expense items that sum to a $150 surplus.",
+      "dynamic_editing": "Highlights the $1,200 repair and $150 savings number in gold during the first few seconds.",
+      "distinct_value": "Provides a concrete, weekly‑actionable step for anyone on a single income in Australia."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261224-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
