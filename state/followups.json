@@ -107,14 +107,14 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 3,
+    "attempts": 4,
     "post_id": "20261222-A",
     "buffer_id": "6b291393ef20f70279abf147",
     "due_ts": 1797942600,
     "comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results.",
     "label": true,
     "fb_object_id": "122101755201590631",
-    "last_error": "label: 122101755201590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Ad6SbgMJQe10Lcr6tu49_N6'} | comment: 122101755201590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A3w02YCh8S6h5h2uTwpLEcz'}"
+    "last_error": "label: 122101755201590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'Am34rU_g_6HF6KiCJ2gzLpg'} | comment: 122101755201590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AmRGB463_iUm1bF-LWh4cIt'}"
   },
   {
     "commented": false,
