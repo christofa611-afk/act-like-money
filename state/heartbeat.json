@@ -1,4 +1,7 @@
 {
-  "stage": "quality_gate",
-  "ts": "2026-12-24T11:43:16.223183+00:00"
+  "stage": "done",
+  "ts": "2026-12-24T16:27:27.286469+00:00",
+  "failures": [
+    "20261225-C: render failed: no clean 1080p+ footage for segment 3 ('streaming app icons')"
+  ]
 }

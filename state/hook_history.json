@@ -148,5 +148,11 @@
     "format": "B",
     "hook": "\u20ac150 grocery bill ate my paycheck \u2013 where\u2019s the spare \u20ac50?",
     "category": "single_income_budget"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "C",
+    "hook": "5 Money Myths That Bleed Your Paycheck",
+    "category": "rising_living_costs"
   }
 ]

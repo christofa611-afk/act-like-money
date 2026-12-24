@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-25",
+  "slot": "evening",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "single‑income households in the UK struggling with every bill",
+    "statement": "My grocery bill just ate the whole paycheck and I still have the gas bill looming.",
+    "real_world_scenario": "You’re at the checkout on a Friday evening, the total rings at £78 after you’ve already paid £1,200 rent and £150 energy bill.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "solution": {
+    "summary": "Swap a few everyday habits to shave £30‑£50 off your monthly spend without feeling deprived.",
+    "steps": [
+      {
+        "action": "Switch",
+        "detail": "Buy the supermarket’s own label instead of name‑brand products; you’ll save about £15 each month."
+      },
+      {
+        "action": "Install",
+        "detail": "Add a programmable or smart thermostat and set heating lower when you’re out; saves roughly £10/month."
+      },
+      {
+        "action": "Cancel",
+        "detail": "Review your streaming subscriptions; drop any you don’t use to keep £8 each month."
+      },
+      {
+        "action": "Download",
+        "detail": "Sign up for a cashback app like Quidco and claim offers on grocery purchases for about £7 extra back."
+      },
+      {
+        "action": "Pack",
+        "detail": "Prepare your lunch at home instead of buying take‑away; you can save around £12 per month."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Switch to store brands",
+          "amount": 15
+        },
+        {
+          "label": "Smart thermostat",
+          "amount": 10
+        },
+        {
+          "label": "Cancel streaming",
+          "amount": 8
+        },
+        {
+          "label": "Cashback app",
+          "amount": 7
+        },
+        {
+          "label": "Pack lunch",
+          "amount": 12
+        }
+      ],
+      "result_label": "Monthly Savings",
+      "result_amount": 52,
+      "assumptions": "Based on a net take‑home pay of £1,800 per month for a single earner in the UK; savings are average estimates."
+    },
+    "timeframe": "Start these changes this week and see the £52 saved next payday.",
+    "educational_disclaimer": "I’m not a financial adviser; this is general education and you should consider your own situation before acting."
+  },
+  "hook": {
+    "text_overlay": "5 Money Myths That Bleed Your Paycheck",
+    "open_loop_first_3s": "Number 1 is the hidden cost nobody on one income mentions.",
+    "pattern_interrupt_visual": "Quick zoom on a shocked face with a £ sign popping."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Money Myths Keeping Single‑Income Families Broke in 2026",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Premium grocery brands",
+        "realistic_fix": "Switch to store brands – save £15"
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Heating left on all day",
+        "realistic_fix": "Install a smart thermostat – save £10"
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Paying for unused streaming services",
+        "realistic_fix": "Cancel unused streaming – save £8"
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Missing out on cashback offers",
+        "realistic_fix": "Use a cashback app – save £7"
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Buying take‑away every day",
+        "realistic_fix": "Pack lunch – save £12"
+      }
+    ],
+    "end_payoff": "Pick one fix, try it this week, and save this for payday to watch your budget breathe easier.",
+    "target_duration_s": 26.5,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Number 5 is the hidden cost nobody on one income mentions.",
+        "on_screen_text": "5. Premium grocery brands",
+        "broll_query": "UK supermarket aisles"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.5,
+        "voiceover": "Buying name‑brand food can add £15 a month—switch to the store’s own label.",
+        "on_screen_text": "Switch to discount brands – save £15",
+        "broll_query": "discount grocery shelves"
+      },
+      {
+        "t_start": 6.5,
+        "t_end": 10.5,
+        "voiceover": "Leaving heating on full blast? A programmable thermostat can cut £10 each month.",
+        "on_screen_text": "Install smart thermostat – save £10",
+        "broll_query": "thermostat setting"
+      },
+      {
+        "t_start": 10.5,
+        "t_end": 14.5,
+        "voiceover": "Paying for streaming services you never watch? Drop them and keep £8.",
+        "on_screen_text": "Cancel unused streaming – save £8",
+        "broll_query": "streaming app icons"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 18.5,
+        "voiceover": "Use a cashback app on grocery trips and earn about £7 back.",
+        "on_screen_text": "Use cashback app – save £7",
+        "broll_query": "mobile phone cashback app"
+      },
+      {
+        "t_start": 18.5,
+        "t_end": 22.5,
+        "voiceover": "Skipping take‑away and packing lunch can put £12 back in your pocket.",
+        "on_screen_text": "Pack lunch – save £12",
+        "broll_query": "home packed lunch"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 26.5,
+        "voiceover": "Pick one fix, try it this week, and save this for payday to watch your budget breathe easier.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "happy person reviewing budget"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Your £78 grocery bill just ate the whole paycheck after paying £1,200 rent and a £150 energy bill. Here are 5 myths that are secretly stealing your cash and simple swaps that can shave £52 off your monthly spend. 5️⃣ Switch to store brands – save £15. 4️⃣ Install a smart thermostat – save £10. 3️⃣ Cancel unused streaming – save £8. 2️⃣ Use a cashback app – save £7. 1️⃣ Pack your lunch – save £12. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these everyday costs feels hardest to cut for you?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which of these everyday costs feels hardest to cut for you?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#CostOfLiving",
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#SaveMoneyOnGroceries"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "single income budget",
+      "cost of living",
+      "save money on groceries"
+    ],
+    "alt_text": "Vertical reel showing five countdown items debunking money myths for UK single‑income households, with footage of grocery aisles, thermostat, streaming apps, cashback phone, packed lunch, ending with a payday reminder."
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Vertical portrait footage of everyday UK scenes",
+      "custom_math": "Shows £52 total monthly savings from five realistic fixes",
+      "dynamic_editing": "Fast cuts, on‑screen numbers counting down, kinetic captions",
+      "distinct_value": "Combines myth‑busting with immediate actionable savings"
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "Number 5 is the hidden cost nobody on one income mentions. Buying name‑brand food can add £15 a month—switch to the store’s own label. Leaving heating on full blast? A programmable thermostat can cut £10 each month. Paying for streaming services you never watch? Drop them and keep £8. Use a cashback app on grocery trips and earn about £7 back. Skipping take‑away and packing lunch can put £12 back in your pocket. Pick one fix, try it this week, and save this for payday to watch your budget breathe easier."
+  },
+  "broll": {
+    "queries": [
+      "UK supermarket aisles",
+      "discount grocery shelves",
+      "thermostat setting",
+      "streaming app icons",
+      "mobile phone cashback app",
+      "home packed lunch",
+      "happy person reviewing budget"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "post_id": "20261225-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 6 pace 4.5 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
