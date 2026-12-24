@@ -113,5 +113,15 @@
     "date": "2026-12-24",
     "format": "C",
     "product_id": "small_business_systems"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "A",
+    "product_id": "online_money"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "B",
+    "product_id": "cash_smasher"
   }
 ]

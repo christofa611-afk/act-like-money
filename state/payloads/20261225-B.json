@@ -1,0 +1,406 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-25",
+  "slot": "midday",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Single‑income households juggling rent, bills and groceries in the EU",
+    "statement": "My rent is due on the 1st and the energy bill just hit €120, leaving me with barely €30 for food.",
+    "real_world_scenario": "Payday on the 5th, rent €800 due 1st, energy bill €120 arrives, groceries €150, transport €80, phone €30.",
+    "region_focus": [
+      "EU"
+    ]
+  },
+  "solution": {
+    "summary": "Free €50 this week by trimming groceries and energy, then stash it in a savings account.",
+    "steps": [
+      {
+        "action": "Swap groceries",
+        "detail": "Buy store‑brand items and use discount cards to cut €10 from your weekly grocery bill."
+      },
+      {
+        "action": "Reduce energy use",
+        "detail": "Lower thermostat by 2 °C and unplug standby appliances to save about €15 on the next bill."
+      },
+      {
+        "action": "Bulk‑cook meals",
+        "detail": "Plan and cook a week’s meals in bulk, freeze portions, and you can shave €25 off grocery costs."
+      }
+    ],
+    "realistic_math": {
+      "currency": "EUR",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 1500
+        },
+        {
+          "label": "Rent",
+          "amount": -800
+        },
+        {
+          "label": "Energy bill",
+          "amount": -120
+        },
+        {
+          "label": "Groceries",
+          "amount": -150
+        },
+        {
+          "label": "Transport",
+          "amount": -80
+        },
+        {
+          "label": "Phone",
+          "amount": -30
+        }
+      ],
+      "result_label": "Remaining after bills",
+      "result_amount": 320,
+      "assumptions": "Net monthly salary €1,500 after taxes; typical fixed costs for a single‑income household in the EU."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a licensed advisor; this is general education on budgeting and the math behind it."
+  },
+  "hook": {
+    "text_overlay": "€150 grocery bill ate my paycheck – where’s the spare €50?",
+    "open_loop_first_3s": "Your rent and energy bill just left you with €30 for food – can you still find €50 to save?",
+    "pattern_interrupt_visual": "Zoom on a flashing €50 graphic."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 30.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "€150 grocery bill ate my paycheck – where’s the spare €50?",
+        "on_screen_text": "€150 grocery bill ate my paycheck – where’s the spare €50?",
+        "broll_query": "grocery checkout evening"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "Rent €800, energy €120, and I’m left with €30 for food. How do I pull out €50 without extra income?",
+        "on_screen_text": "Rent €800, energy €120, food €30 – need €50",
+        "broll_query": "bill payment desk"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 12.0,
+        "voiceover": "Swap brand‑name cereal for store‑brand and use the discount card – that saves €10 right away.",
+        "on_screen_text": "Save €10 on groceries",
+        "broll_query": "grocery aisle discount"
+      },
+      {
+        "t_start": 12.0,
+        "t_end": 18.0,
+        "voiceover": "Cut the thermostat by two degrees and unplug standby devices – you’ll shave €15 off the energy bill.",
+        "on_screen_text": "Save €15 on energy",
+        "broll_query": "home thermostat evening"
+      },
+      {
+        "t_start": 18.0,
+        "t_end": 24.0,
+        "voiceover": "Buy a week’s worth of meals in bulk, freeze leftovers, and you can trim €25 from grocery spending.",
+        "on_screen_text": "Save €25 on meals",
+        "broll_query": "bulk food packaging"
+      },
+      {
+        "t_start": 24.0,
+        "t_end": 30.0,
+        "voiceover": "Move that €50 you just saved into a separate savings account today and you’ve started an emergency fund.",
+        "on_screen_text": "Put €50 aside now",
+        "broll_query": "phone banking app"
+      }
+    ],
+    "end_payoff": "Put €50 aside now and start your emergency fund."
+  },
+  "caption": {
+    "body": "Your rent €800 and an unexpected €120 energy bill left you with only €30 for groceries – that’s a nightmare for anyone living on a single income. Here’s a quick three‑step plan you can start this week to carve out €50 and put it straight into an emergency fund: swap brand‑name items for store‑brand and use discount cards to shave €10 off groceries; lower your thermostat by 2 °C and unplug standby devices to save €15 on energy; bulk‑cook a week’s meals and freeze leftovers to trim another €25 from food costs. Move the €50 you saved into a separate savings account today and you’ve taken the first step toward a safety net.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels hardest to trim on a single income right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels hardest to trim on a single income right now?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#EmergencyFund"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "emergency fund",
+      "low income budgeting",
+      "cost of living"
+    ],
+    "alt_text": "A person looking at bills and groceries, finding ways to save €50 on a tight single‑income budget."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "€150 grocery bill ate my paycheck – where’s the spare €50? Rent €800, energy €120, and I’m left with €30 for food. How do I pull out €50 without extra income? Swap brand‑name cereal for store‑brand and use the discount card – that saves €10 right away. Cut the thermostat by two degrees and unplug standby devices – you’ll shave €15 off the energy bill. Buy a week’s worth of meals in bulk, freeze leftovers, and you can trim €25 from grocery spending. Move that €50 you just saved into a separate savings account today and you’ve started an emergency fund."
+  },
+  "broll": {
+    "queries": [
+      "grocery checkout evening",
+      "bill payment desk",
+      "grocery aisle discount",
+      "home thermostat evening",
+      "bulk food packaging",
+      "phone banking app"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the pain as a €30 food budget after rent and energy, then showed three concrete weekly tweaks that add up to €50.",
+      "custom_math": "Calculated net income €1,500 minus typical fixed costs, then identified €10, €15, €25 savings that total €50.",
+      "dynamic_editing": "Quick cuts each 6‑second beat, kinetic white captions with dark pill, zoom punch on the €50 graphic in the hook.",
+      "distinct_value": "Provides a realistic, week‑long action plan with exact euro amounts, tailored for EU single‑income households."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261225-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.7 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

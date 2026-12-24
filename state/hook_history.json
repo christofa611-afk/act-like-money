@@ -136,5 +136,17 @@
     "format": "C",
     "hook": "\u20ac1,200 repair bill hit you on payday? Here\u2019s how to cut the pain.",
     "category": "starting_over_40plus"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "A",
+    "hook": "How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "B",
+    "hook": "\u20ac150 grocery bill ate my paycheck \u2013 where\u2019s the spare \u20ac50?",
+    "category": "single_income_budget"
   }
 ]

@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-25",
+  "slot": "morning",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "Single‑income adults juggling rent, bills and credit‑card debt",
+    "statement": "My paycheck disappears the day the credit‑card bill hits and rent is due – I’m left with nothing.",
+    "real_world_scenario": "You open your $2,800 net paycheck and the credit‑card statement shows a $400 minimum payment on the same day rent is due.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "solution": {
+    "summary": "By mapping every mandatory cost you can see the $400 that remains each month and direct it toward the credit‑card balance to chip away at debt faster.",
+    "steps": [
+      {
+        "action": "Set up",
+        "detail": "an automatic $150 credit‑card payment for the next payday so it’s out of sight, out of mind."
+      },
+      {
+        "action": "Trim",
+        "detail": "your grocery list by $50 using a weekly meal plan and a $50 phone‑plan discount by calling your provider."
+      },
+      {
+        "action": "Reserve",
+        "detail": "the remaining $200 as a mini‑emergency buffer to avoid new debt if something unexpected pops up."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 2800
+        },
+        {
+          "label": "Rent",
+          "amount": -1200,
+          "highlight": true
+        },
+        {
+          "label": "Utilities & internet",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -300
+        },
+        {
+          "label": "Car payment & insurance",
+          "amount": -250
+        },
+        {
+          "label": "Credit‑card minimum",
+          "amount": -400,
+          "highlight": true
+        },
+        {
+          "label": "Phone & misc",
+          "amount": -100
+        }
+      ],
+      "result_label": "Left for extra debt payoff",
+      "result_amount": 400,
+      "assumptions": "Single adult, mid‑tier US city, monthly net income $2,800, all bills monthly."
+    },
+    "timeframe": "Start this week and repeat each month",
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education and not personalized advice."
+  },
+  "hook": {
+    "text_overlay": "How a $2,800 paycheck survives a $1,200 rent and $400 credit‑card shock",
+    "open_loop_first_3s": "Stuck with rent and a credit‑card bill that eat your paycheck? See the numbers that free $400.",
+    "pattern_interrupt_visual": "Zoom on the $400 result flashing in gold"
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $2,800 Single‑Income Paycheck Still Finds $400 for Debt Payoff",
+    "subheadline": "One adult, mid‑tier US city, monthly net $2,800 – all bills counted",
+    "highlight_number": "$400/mo",
+    "actionable_step": "Set up an automatic $150 credit‑card payment this week",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "You just got your paycheck and the credit‑card statement shows a $400 minimum payment, right when rent is due. \nYour take‑home is $2,800. Subtract rent $1,200, utilities $150, groceries $300, car $250, credit‑card $400 and phone $100. That leaves $400. That $400 can go straight to knocking down the balance. \nStart by setting up an automatic $150 payment to your credit‑card this week and keep the rest for a tiny emergency buffer. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly bill feels hardest to trim on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly bill feels hardest to trim on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SingleIncomeBudget",
+    "#GetOutOfDebt",
+    "#CostOfLiving",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff plan",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck",
+      "cost of living"
+    ],
+    "alt_text": "Breakdown card showing a $2,800 take‑home pay, expenses (rent $1,200, utilities $150, groceries $300, car $250, credit‑card $400, phone $100) leaving $400 left for extra debt payoff, highlighted in gold."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Shows a realistic month‑by‑month cash flow for a single earner facing rent and credit‑card pressure.",
+      "custom_math": "Income minus listed expenses equals $400, the exact amount available for extra debt payment.",
+      "dynamic_editing": "Gold‑highlighted numbers pop on screen while the rest stays white on a slate‑navy background.",
+      "distinct_value": "Provides an actionable, weekly‑step plan that anyone on a single income can start without extra money."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261225-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

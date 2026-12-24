@@ -1,28 +1,28 @@
 {
   "category_weights": {
-    "low_income_budgeting": 1.065,
-    "paycheck_to_paycheck": 1.114,
-    "retirement_catchup_40plus": 1.211,
-    "debt_payoff": 0.943,
-    "rising_living_costs": 0.968,
-    "emergency_savings": 0.79
+    "low_income_budgeting": 1.009,
+    "paycheck_to_paycheck": 1.075,
+    "retirement_catchup_40plus": 1.22,
+    "debt_payoff": 0.893,
+    "rising_living_costs": 1.267,
+    "emergency_savings": 0.643
   },
   "best_slots": {
-    "A:morning": 12
+    "A:morning": 19
   },
   "notes": [
-    "Top hooks lately (learn the pattern, don't copy): 'Only $900 left for retirement after bills? Here\u2019s how to lock it down.', 'Can you squeeze $50 out of a $2,200 paycheck?', 'Rent due, bill arrives\u2014how to still save?'",
-    "Weakest hooks lately (avoid this style): 'Can you still save $290 when your bill hits $180?', '\u00a3150 credit\u2011card bill just ate your paycheck \u2013 how to free \u00a3110?', 'How $420 survived a $2,780 bill shock'",
-    "Format A: avg 12 views, engagement rate 8.2% over 6 posts",
-    "DOUBLE DOWN: 'retirement catchup 40plus' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
+    "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Only $900 left for retirement after bills? Here\u2019s how to lock it down.', 'Can you squeeze $50 out of a $2,200 paycheck?'",
+    "Weakest hooks lately (avoid this style): 'Can you still save $290 when your bill hits $180?', '\u00a3150 credit\u2011card bill just ate your paycheck \u2013 how to free \u00a3110?', 'Rent due, bill arrives\u2014how to still save?'",
+    "Format A: avg 19 views, engagement rate 5.8% over 6 posts",
+    "DOUBLE DOWN: 'rising living costs' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
   ],
-  "daily_view_avg": 12,
+  "daily_view_avg": 19,
   "page_seo_suggestion": {
     "bio": "Real money fixes for one-income households, paycheck-to-paycheck budgets and starting over after 40. Education, not financial advice.",
     "keywords": [
       "budgeting on a low income",
       "paycheck to paycheck",
-      "retirement catchup 40plus",
+      "rising living costs",
       "single income budget",
       "starting over at 40"
     ]

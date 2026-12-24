@@ -198,5 +198,25 @@
     "slot": "evening",
     "hook": "\u20ac1,200 repair bill hit you on payday? Here\u2019s how to cut the pain.",
     "dueAt": "2026-12-25T00:30:00.000Z"
+  },
+  {
+    "post_id": "20261225-A",
+    "buffer_id": "6b2d03822880381f19525032",
+    "status": "scheduled",
+    "format": "A",
+    "category": "debt_payoff",
+    "slot": "morning",
+    "hook": "How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock",
+    "dueAt": "2026-12-25T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261225-B",
+    "buffer_id": "6b2d0494a67e7d5caa8c5038",
+    "status": "draft",
+    "format": "B",
+    "category": "single_income_budget",
+    "slot": "midday",
+    "hook": "\u20ac150 grocery bill ate my paycheck \u2013 where\u2019s the spare \u20ac50?",
+    "dueAt": "2026-12-25T17:15:00.000Z"
   }
 ]
