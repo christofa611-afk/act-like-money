@@ -3,200 +3,212 @@
   "format": "C",
   "publish_date": "2027-01-01",
   "slot": "evening",
-  "post_id": "20270101-C",
   "pain_point": {
-    "category": "debt_payoff",
-    "audience_segment": "People paying down cards and loans",
-    "statement": "Your card just had its best Christmas ever.",
-    "real_world_scenario": "Your card just had its best Christmas ever. Payday and bill pressure: Write every balance and rate on one page.",
+    "category": "content_creator_income",
+    "audience_segment": "Solo content creators juggling a single paycheck and rising living costs",
+    "statement": "Your streaming kit cost $400, internet $150, and marketing $200 – your paycheck feels like it's disappearing.",
+    "real_world_scenario": "You just got paid $2500, but your monthly expenses eat up most of it before you can save.",
     "region_focus": [
-      "US"
+      "AU"
     ]
   },
-  "hook": {
-    "text_overlay": "Your card just had its best Christmas ever.",
-    "open_loop_first_3s": "5 Things to Do If You Want 2027 to Be Your Payoff Year",
-    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
-  },
-  "caption": {
-    "discussion_prompt": "What's the first number you'd write down?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
-    "body": "Your card just had its best Christmas ever.\n\n5 Things to Do If You Want 2027 to Be Your Payoff Year\n\n5. Guessing the total. Write every balance and rate on one page.\n4. Paying random amounts. Pick one fixed number for the smallest or priciest debt.\n3. New charges. Take the card out of your phone wallet and shopping apps.\n2. Going it alone. Tell one person the total. Secrets are heavy.\n1. No finish date. Divide the balance by your payment and circle the month.\n\nSave this for payday, then come back for the next one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's the first number you'd write down?\n\nEducational example only, not financial advice."
-  },
-  "hashtags": [
-    "#PersonalFinance",
-    "#DebtFreeJourney",
-    "#DebtPayoff",
-    "#GetOutOfDebt"
-  ],
-  "seo": {
-    "primary_keyword": "debt payoff",
-    "secondary_keywords": [
-      "debt free journey",
-      "debt payoff",
-      "get out of debt"
-    ],
-    "alt_text": "Vertical Reel: 5 Things to Do If You Want 2027 to Be Your Payoff Year. Your card just had its best Christmas ever."
-  },
   "solution": {
-    "summary": "Write every balance and rate on one page.",
+    "summary": "Cut recurring costs, swap to free tools, and use DIY upgrades to keep more of your income.",
     "steps": [
       {
-        "action": "Do this",
-        "detail": "Write every balance and rate on one page."
+        "action": "Switch to free streaming services",
+        "detail": "Use free tiers on YouTube Live or Twitch instead of paid streaming software to save $120/month."
       },
       {
-        "action": "Do this",
-        "detail": "Pick one fixed number for the smallest or priciest debt."
+        "action": "Downgrade your internet plan",
+        "detail": "Switch to a cheaper ISP plan that still supports 4K streaming – save $50/month."
       },
       {
-        "action": "Do this",
-        "detail": "Take the card out of your phone wallet and shopping apps."
+        "action": "Upgrade gear yourself",
+        "detail": "Replace paid equipment upgrades with DIY solutions (e.g., build a mic stand) – save $80/month."
       },
       {
-        "action": "Do this",
-        "detail": "Tell one person the total. Secrets are heavy."
+        "action": "Use free editing software",
+        "detail": "Switch from paid editing suites to free options like DaVinci Resolve – save $100/month."
       },
       {
-        "action": "Do this",
-        "detail": "Divide the balance by your payment and circle the month."
+        "action": "Cut paid marketing spend",
+        "detail": "Rely on organic growth and free promotion tools – save $50/month."
       }
     ],
     "realistic_math": {
-      "currency": "USD",
+      "currency": "AUD",
       "line_items": [
         {
-          "label": "Figure 1 in the script",
-          "amount": 1
+          "label": "Save on streaming subscription",
+          "amount": 120
         },
         {
-          "label": "Figure 2 in the script",
-          "amount": 1
+          "label": "Save on internet",
+          "amount": 50
+        },
+        {
+          "label": "Save on DIY equipment",
+          "amount": 80
+        },
+        {
+          "label": "Save on editing software",
+          "amount": 100
+        },
+        {
+          "label": "Save on marketing",
+          "amount": 50
         }
       ],
-      "result_label": "Figures used in the script",
-      "result_amount": 2,
-      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+      "result_label": "Total Savings",
+      "result_amount": 400,
+      "assumptions": "Monthly take‑home $2500, current expenses $1170, new net $1730 after applying the five fixes."
     },
-    "timeframe": "Start this week",
-    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+    "timeframe": "This week",
+    "educational_disclaimer": "This is educational, illustrative, not financial advice."
+  },
+  "hook": {
+    "text_overlay": "5 Money Traps Draining Your Creator Income",
+    "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
+    "pattern_interrupt_visual": "Number 5 drops in with a shock value"
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Things to Do If You Want 2027 to Be Your Payoff Year",
+    "header_pill": "5 Money Traps Draining Your Creator Income",
     "countdown": [
       {
         "n": 5,
-        "trap_or_myth": "Guessing the total",
-        "realistic_fix": "Write every balance and rate on one page."
+        "trap_or_myth": "Free streaming services",
+        "realistic_fix": "Switch to free streaming tiers to save $120/month."
       },
       {
         "n": 4,
-        "trap_or_myth": "Paying random amounts",
-        "realistic_fix": "Pick one fixed number for the smallest or priciest debt."
+        "trap_or_myth": "Expensive internet",
+        "realistic_fix": "Downgrade to a cheaper plan to save $50/month."
       },
       {
         "n": 3,
-        "trap_or_myth": "New charges",
-        "realistic_fix": "Take the card out of your phone wallet and shopping apps."
+        "trap_or_myth": "Paid gear upgrades",
+        "realistic_fix": "DIY upgrades to save $80/month."
       },
       {
         "n": 2,
-        "trap_or_myth": "Going it alone",
-        "realistic_fix": "Tell one person the total. Secrets are heavy."
+        "trap_or_myth": "Paid editing software",
+        "realistic_fix": "Use free editors to save $100/month."
       },
       {
         "n": 1,
-        "trap_or_myth": "No finish date",
-        "realistic_fix": "Divide the balance by your payment and circle the month."
+        "trap_or_myth": "Paid marketing spend",
+        "realistic_fix": "Cut paid marketing to save $50/month."
       }
     ],
+    "end_payoff": "Save this for payday and tick off one fix per paycheck.",
+    "target_duration_s": 22.5,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Your card just had its best Christmas ever.",
-        "on_screen_text": "Your card just had its best Christmas ever.",
-        "broll_query": "notebook pen lamp"
+        "voiceover": "5 Money Traps Draining Your Creator Income",
+        "on_screen_text": "5 Money Traps",
+        "broll_query": "content creator workspace"
       },
       {
         "t_start": 2.5,
-        "t_end": 7.7,
-        "voiceover": "5 Things to Do If You Want 2027 to Be Your Payoff Year.",
-        "on_screen_text": "Counting down to #1",
-        "broll_query": "calendar pen circle"
+        "t_end": 5.5,
+        "voiceover": "Number 5: Free streaming services save you $120 a month.",
+        "on_screen_text": "5: Free streaming",
+        "broll_query": "streaming equipment"
       },
       {
-        "t_start": 7.7,
-        "t_end": 12.5,
-        "voiceover": "Five. Guessing the total. Write every balance and rate on one page.",
-        "on_screen_text": "5. Guessing the total",
-        "broll_query": "notebook pen lamp"
+        "t_start": 5.5,
+        "t_end": 8.5,
+        "voiceover": "Number 4: Cheaper internet saves $50 a month.",
+        "on_screen_text": "4: Cheaper internet",
+        "broll_query": "internet bill"
       },
       {
-        "t_start": 12.5,
-        "t_end": 18.1,
-        "voiceover": "Four. Paying random amounts. Pick one fixed number for the smallest or priciest debt.",
-        "on_screen_text": "4. Paying random amounts",
-        "broll_query": "calculator bills desk"
+        "t_start": 8.5,
+        "t_end": 11.5,
+        "voiceover": "Number 3: DIY equipment upgrades save $80 a month.",
+        "on_screen_text": "3: DIY gear",
+        "broll_query": "DIY gear"
       },
       {
-        "t_start": 18.1,
-        "t_end": 23.7,
-        "voiceover": "Three. New charges. Take the card out of your phone wallet and shopping apps.",
-        "on_screen_text": "3. New charges",
-        "broll_query": "phone wallet table"
+        "t_start": 11.5,
+        "t_end": 14.5,
+        "voiceover": "Number 2: Free editing software saves $100 a month.",
+        "on_screen_text": "2: Free editing",
+        "broll_query": "editing software"
       },
       {
-        "t_start": 23.7,
-        "t_end": 28.5,
-        "voiceover": "Two. Going it alone. Tell one person the total. Secrets are heavy.",
-        "on_screen_text": "2. Going it alone",
-        "broll_query": "two people coffee kitchen"
+        "t_start": 14.5,
+        "t_end": 17.5,
+        "voiceover": "Number 1: Cut marketing spend, save $50 a month.",
+        "on_screen_text": "1: Cut marketing",
+        "broll_query": "marketing plan"
       },
       {
-        "t_start": 28.5,
-        "t_end": 34.1,
-        "voiceover": "One. No finish date. Divide the balance by your payment and circle the month.",
-        "on_screen_text": "1. No finish date",
-        "broll_query": "calendar pen circle"
-      },
-      {
-        "t_start": 34.1,
-        "t_end": 38.5,
-        "voiceover": "Save this for payday, then come back for the next one.",
-        "on_screen_text": "Save this for payday",
-        "broll_query": "notebook coffee kitchen table"
+        "t_start": 17.5,
+        "t_end": 22.5,
+        "voiceover": "Save this for payday and tick off one fix per paycheck.",
+        "on_screen_text": "Payday fix",
+        "broll_query": "budget spreadsheet"
       }
+    ]
+  },
+  "caption": {
+    "body": "Your $2500 paycheck feels like it's vanishing? Free streaming: $120 saved. Cheaper internet: $50 saved. DIY gear: $80 saved. Free editing: $100 saved. Cut marketing: $50 saved.\nFull step-by-step toolkit linked in the first comment below.\n\nWhich monthly cost has been hardest to trim for you this year?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly cost has been hardest to trim for you this year?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#CostOfLiving",
+    "#SideIncome",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "content creator income",
+    "secondary_keywords": [
+      "content creator budgeting",
+      "creator cost saving",
+      "streaming expenses"
     ],
-    "target_duration_s": 38.5,
-    "end_payoff": "Save this for payday, then come back for the next one."
+    "alt_text": "A creator working on a laptop with a coffee mug, looking at a budget spreadsheet."
   },
   "voiceover": {
     "engine": "edge-tts",
-    "voice": "en-US-AndrewMultilingualNeural",
+    "voice": "en-AU-NatashaNeural",
     "speed": 1.0,
-    "script_full": "Your card just had its best Christmas ever. 5 Things to Do If You Want 2027 to Be Your Payoff Year. Five. Guessing the total. Write every balance and rate on one page. Four. Paying random amounts. Pick one fixed number for the smallest or priciest debt. Three. New charges. Take the card out of your phone wallet and shopping apps. Two. Going it alone. Tell one person the total. Secrets are heavy. One. No finish date. Divide the balance by your payment and circle the month. Save this for payday, then come back for the next one."
+    "script_full": "5 Money Traps Draining Your Creator Income Number 5: Free streaming services save you $120 a month. Number 4: Cheaper internet saves $50 a month. Number 3: DIY equipment upgrades save $80 a month. Number 2: Free editing software saves $100 a month. Number 1: Cut marketing spend, save $50 a month. Save this for payday and tick off one fix per paycheck."
   },
   "broll": {
     "queries": [
-      "notebook pen lamp",
-      "calendar pen circle",
-      "calculator bills desk",
-      "phone wallet table",
-      "two people coffee kitchen",
-      "notebook coffee kitchen table"
+      "content creator workspace",
+      "streaming equipment",
+      "internet bill",
+      "DIY gear",
+      "editing software",
+      "marketing plan",
+      "budget spreadsheet"
     ],
-    "orientation": "portrait"
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Original Act Like Money post about people paying down cards and loans",
-      "custom_math": "Worked numbers written for this post in the local currency",
-      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
-      "distinct_value": "One thing to do this week: Write every balance and rate on one page."
+      "original_framing": "Show a creator working on laptop",
+      "custom_math": "Show savings calculations",
+      "dynamic_editing": "Cut to numbers",
+      "distinct_value": "Clear cost reduction focus"
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -453,11 +465,6 @@
         "hard": false
       },
       {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
         "check": "script_matches_segments",
         "pass": true,
         "hard": true
@@ -474,14 +481,13 @@
       }
     ]
   },
+  "post_id": "20270101-C",
   "_warnings": [],
-  "_source": "library:2027-01.txt:61",
-  "_library_id": "7deed8f3",
   "affiliate": {
-    "product_id": "online_money",
-    "url": "https://selar.com/8c0n588438",
-    "match_type": "bridge",
-    "score": 0.45,
-    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+    "product_id": "youtube_success_blueprint",
+    "url": "https://selar.com/91j893378q",
+    "match_type": "direct",
+    "score": 1.083,
+    "pinned_comment": "As promised, the toolkit: a 90-day step-by-step plan for starting a YouTube channel as a slow-build side project (realistic timelines, no overnight promises). https://selar.com/91j893378q\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
   }
 }

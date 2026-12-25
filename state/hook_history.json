@@ -328,5 +328,41 @@
     "format": "C",
     "hook": "You're not fighting about the pizza.",
     "category": "single_income_budget"
+  },
+  {
+    "date": "2026-12-27",
+    "format": "B",
+    "hook": "50\u2011point credit hit from a $350 grocery bill",
+    "category": "credit_score_repair"
+  },
+  {
+    "date": "2026-12-29",
+    "format": "B",
+    "hook": "Lost $300 side\u2011gig cash?!",
+    "category": "income_gap_side_income"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "C",
+    "hook": "5 Money Traps Draining Your Creator Income",
+    "category": "content_creator_income"
+  },
+  {
+    "date": "2027-01-02",
+    "format": "B",
+    "hook": "Only $95 left after a $300 gig dip",
+    "category": "irregular_income"
+  },
+  {
+    "date": "2027-01-03",
+    "format": "C",
+    "hook": "\u20ac95 left on the table? 5 myths busted in 30 seconds.",
+    "category": "low_income_budgeting"
+  },
+  {
+    "date": "2027-01-04",
+    "format": "C",
+    "hook": "\u00a380 energy bill hit on payday? Here\u2019s the fix.",
+    "category": "starting_over_40plus"
   }
 ]

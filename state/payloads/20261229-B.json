@@ -3,153 +3,148 @@
   "format": "B",
   "publish_date": "2026-12-29",
   "slot": "midday",
-  "post_id": "20261229-B",
   "pain_point": {
-    "category": "starting_over_40plus",
-    "audience_segment": "Adults starting over financially after 40",
-    "statement": "You packed a whole life into a rental van, and now you're buying a can opener again.",
-    "real_world_scenario": "You packed a whole life into a rental van, and now you're buying a can opener again. Payday and bill pressure: Forget catching up with anyone. Your first goal is one month of rent.",
+    "category": "income_gap_side_income",
+    "audience_segment": "Single‑income households juggling a side‑gig that vanished and an overdue electric bill",
+    "statement": "Your side‑gig fell through and now the electric bill is staring you down, leaving a $300 gap in the budget.",
+    "real_world_scenario": "You just got your paycheck, but the freelance job that was supposed to cover the $120 electric bill didn’t pay, and the bill sits on the kitchen table unpaid.",
     "region_focus": [
       "US"
     ]
   },
-  "hook": {
-    "text_overlay": "Starting over at 44 feels embarrassing.",
-    "open_loop_first_3s": "You packed a whole life into a rental van, and now you're buying a can opener again.",
-    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
-  },
-  "caption": {
-    "discussion_prompt": "What was the first thing you had to buy again?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
-    "body": "Starting over at 44 feels embarrassing.\n\nYou packed a whole life into a rental van, and now you're buying a can opener again. Forget catching up with anyone. Your first goal is one month of rent.\n\nAt $1,100, that's $92 a week for twelve weeks. Keep it in an account with no card attached. One month ahead changes how you sleep.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat was the first thing you had to buy again?\n\nEducational example only, not financial advice."
-  },
-  "hashtags": [
-    "#PersonalFinance",
-    "#StartingOverAt40",
-    "#FreshStart",
-    "#StartingOver"
-  ],
-  "seo": {
-    "primary_keyword": "starting over 40plus",
-    "secondary_keywords": [
-      "starting over",
-      "starting over at 40",
-      "fresh start"
-    ],
-    "alt_text": "Vertical Reel: Starting over at 44 feels embarrassing.. You packed a whole life into a rental van, and now you're buying a can opener again."
-  },
   "solution": {
-    "summary": "Forget catching up with anyone. Your first goal is one month of rent.",
+    "summary": "A two‑step weekly plan: stash $50 from your paycheck and earn $30 from a quick gig, giving $80 extra to cover the electric bill and shrink the $300 side‑income gap.",
     "steps": [
       {
-        "action": "Do this",
-        "detail": "Forget catching up with anyone. Your first goal is one month of rent."
+        "action": "Set aside $50",
+        "detail": "Move $50 from your regular checking into a separate savings envelope or app today."
       },
       {
-        "action": "Do this",
-        "detail": "At $1,100, that's $92 a week for twelve weeks."
-      },
-      {
-        "action": "Do this",
-        "detail": "Keep it in an account with no card attached."
-      },
-      {
-        "action": "Do this",
-        "detail": "One month ahead changes how you sleep."
+        "action": "Take a 30‑minute gig",
+        "detail": "Open a local gig app, accept a short task and aim for $20‑$30 cash by tonight."
       }
     ],
     "realistic_math": {
       "currency": "USD",
       "line_items": [
         {
-          "label": "Figure 1 in the script",
-          "amount": 1100.0
+          "label": "Stash from paycheck",
+          "amount": 50,
+          "highlight": true,
+          "note": "saved"
         },
         {
-          "label": "Figure 2 in the script",
-          "amount": 92.0
+          "label": "Gig earnings",
+          "amount": 30,
+          "highlight": true,
+          "note": "quick cash"
         }
       ],
-      "result_label": "Figures used in the script",
-      "result_amount": 1192.0,
-      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+      "result_label": "Extra cash this week",
+      "result_amount": 80,
+      "assumptions": "Take‑home pay $2,000/month. Fixed costs $1,850, leaving $150 discretionary. You move $50 to a mini‑stash and earn $30 from a 30‑min gig."
     },
-    "timeframe": "Start this week",
-    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+    "timeframe": "Do both steps this week.",
+    "educational_disclaimer": "I’m not a licensed financial advisor. This is general education; consider your own situation before acting."
+  },
+  "hook": {
+    "text_overlay": "Lost $300 side‑gig cash?!",
+    "open_loop_first_3s": "Your side hustle fell through and the electric bill is staring you down, unpaid and urgent.",
+    "pattern_interrupt_visual": "Bold red $300 number slam with a quick zoom punch in the first 2.5 seconds."
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
+    "target_duration_s": 15.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Starting over at 44 feels embarrassing.",
-        "on_screen_text": "Starting over at 44 feels embarrassing.",
-        "broll_query": "moving boxes small apartment"
+        "voiceover": "Lost $300 from your side hustle?",
+        "on_screen_text": "Lost $300 side‑gig!",
+        "broll_query": "person looking at phone disappointed"
       },
       {
         "t_start": 2.5,
-        "t_end": 9.3,
-        "voiceover": "You packed a whole life into a rental van, and now you're buying a can opener again.",
-        "on_screen_text": "Buying a can opener again",
-        "broll_query": "moving boxes small apartment"
+        "t_end": 5.5,
+        "voiceover": "Your paycheck came in, but the freelance job fell through and now the electric bill is overdue.",
+        "on_screen_text": "Bill due, side‑gig fell",
+        "broll_query": "electric bill overdue"
       },
       {
-        "t_start": 9.3,
-        "t_end": 14.5,
-        "voiceover": "Forget catching up with anyone. Your first goal is one month of rent.",
-        "on_screen_text": "Goal one: one month of rent",
-        "broll_query": "apartment keys table"
+        "t_start": 5.5,
+        "t_end": 9.0,
+        "voiceover": "First, move $50 from your main checking into a separate stash this week.",
+        "on_screen_text": "Stash $50 now",
+        "broll_query": "coffee shop table budgeting"
       },
       {
-        "t_start": 14.5,
-        "t_end": 18.1,
-        "voiceover": "At $1,100, that's $92 a week for twelve weeks.",
-        "on_screen_text": "$92 x 12 weeks",
-        "broll_query": "calendar notebook desk"
+        "t_start": 9.0,
+        "t_end": 12.5,
+        "voiceover": "Next, open a local gig app and book a 30‑minute task to earn about $30 fast.",
+        "on_screen_text": "Book a quick gig",
+        "broll_query": "phone app gig search"
       },
       {
-        "t_start": 18.1,
-        "t_end": 21.7,
-        "voiceover": "Keep it in an account with no card attached.",
-        "on_screen_text": "No card attached",
-        "broll_query": "quiet kitchen morning coffee"
-      },
-      {
-        "t_start": 21.7,
-        "t_end": 24.5,
-        "voiceover": "One month ahead changes how you sleep.",
-        "on_screen_text": "One month ahead",
-        "broll_query": "bedroom window sunrise"
+        "t_start": 12.5,
+        "t_end": 15.0,
+        "voiceover": "That $80 extra covers the $120 electric bill and shrinks the $300 gap fast.",
+        "on_screen_text": "Bill paid, gap closed",
+        "broll_query": "happy hands holding paid bill"
       }
     ],
-    "target_duration_s": 24.5,
-    "end_payoff": "One month ahead changes how you sleep."
+    "end_payoff": "Cover that $120 electric bill and chip away at the $300 side‑gig gap by stashing $50 and grabbing a $30 gig this week."
+  },
+  "caption": {
+    "body": "That moment when your side‑gig disappears and the electric bill is staring you down. You feel the sting of $300 missing and wonder how to keep the lights on.\n\nHere’s a quick two‑step plan you can start today: pull $50 from your paycheck into a mini‑stash, then snag a 30‑minute gig for $20‑$30. That $80 extra can cover the bill and start closing the gap.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich tiny side‑income idea feels doable for you right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which tiny side‑income idea feels doable for you right now?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#SideIncome",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "side income",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "low income budgeting",
+      "cost of living"
+    ],
+    "alt_text": "A person reviewing an overdue electric bill while planning a quick side‑gig and a small savings stash."
   },
   "voiceover": {
     "engine": "edge-tts",
     "voice": "en-US-AndrewMultilingualNeural",
     "speed": 1.0,
-    "script_full": "Starting over at 44 feels embarrassing. You packed a whole life into a rental van, and now you're buying a can opener again. Forget catching up with anyone. Your first goal is one month of rent. At $1,100, that's $92 a week for twelve weeks. Keep it in an account with no card attached. One month ahead changes how you sleep."
+    "script_full": "Lost $300 from your side hustle? Your paycheck came in, but the freelance job fell through and now the electric bill is overdue. First, move $50 from your main checking into a separate stash this week. Next, open a local gig app and book a 30‑minute task to earn about $30 fast. That $80 extra covers the $120 electric bill and shrinks the $300 gap fast."
   },
   "broll": {
     "queries": [
-      "moving boxes small apartment",
-      "apartment keys table",
-      "calendar notebook desk",
-      "quiet kitchen morning coffee",
-      "bedroom window sunrise"
+      "person looking at phone disappointed",
+      "electric bill overdue",
+      "coffee shop table budgeting",
+      "phone app gig search",
+      "happy hands holding paid bill"
     ],
-    "orientation": "portrait"
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Original Act Like Money post about adults starting over financially after 40",
-      "custom_math": "Worked numbers written for this post in the local currency",
-      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
-      "distinct_value": "One thing to do this week: Forget catching up with anyone. Your first goal is one month of rent."
+      "original_framing": "Framed the income‑gap moment as a lost side‑gig and a specific electric bill, then gave a concrete two‑step weekly fix.",
+      "custom_math": "Calculated extra cash by adding a $50 stash and a $30 gig, totaling $80 to bridge the $120 bill and reduce the $300 gap.",
+      "dynamic_editing": "Quick number slam of $300, kinetic captions synced to each beat, zoom punch on the $50 stash text, fast cuts between bill and gig footage.",
+      "distinct_value": "Provides a realistic, one‑week action plan that anyone with a single paycheck can execute without extra money."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -357,7 +352,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -367,17 +362,12 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -387,14 +377,17 @@
       }
     ]
   },
-  "_warnings": [],
-  "_source": "library:2026-12.txt:9",
-  "_library_id": "f9fc3e7d",
+  "post_id": "20261229-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.7 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.6 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 5.6 words/s is outside natural range"
+  ],
   "affiliate": {
-    "product_id": "internet_marketing_bible",
-    "url": "https://selar.com/sj6un2sr54",
+    "product_id": "youtube_success_blueprint",
+    "url": "https://selar.com/91j893378q",
     "match_type": "bridge",
     "score": 0.4,
-    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a 105-page guide to the marketing side of an online side business: finding customers and keeping them. https://selar.com/sj6un2sr54\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a 90-day step-by-step plan for starting a YouTube channel as a slow-build side project (realistic timelines, no overnight promises). https://selar.com/91j893378q\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }

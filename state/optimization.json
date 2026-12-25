@@ -1,11 +1,11 @@
 {
   "category_weights": {
-    "low_income_budgeting": 0.624,
-    "paycheck_to_paycheck": 0.92,
-    "retirement_catchup_40plus": 1.301,
-    "debt_payoff": 0.827,
-    "rising_living_costs": 1.858,
-    "emergency_savings": 1.016
+    "low_income_budgeting": 0.598,
+    "paycheck_to_paycheck": 0.911,
+    "retirement_catchup_40plus": 1.332,
+    "debt_payoff": 0.747,
+    "rising_living_costs": 1.946,
+    "emergency_savings": 1.118
   },
   "best_slots": {
     "A:morning": 21

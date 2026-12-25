@@ -449,5 +449,65 @@
     "slot": "midday",
     "hook": "You're 52 with no pension.",
     "dueAt": "2027-01-04T17:15:00+00:00"
+  },
+  {
+    "post_id": "20261227-B",
+    "fb_object_id": "122104768311590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "credit_score_repair",
+    "slot": "midday",
+    "hook": "50\u2011point credit hit from a $350 grocery bill",
+    "dueAt": "2026-12-27T08:45:00+00:00"
+  },
+  {
+    "post_id": "20261229-B",
+    "buffer_id": "6b2e74156a8dfd2bf7ca6d41",
+    "status": "draft",
+    "format": "B",
+    "category": "income_gap_side_income",
+    "slot": "midday",
+    "hook": "Lost $300 side\u2011gig cash?!",
+    "dueAt": "2026-12-29T17:15:00.000Z"
+  },
+  {
+    "post_id": "20270101-C",
+    "buffer_id": "6b2e751973b72b98a4b0e2e7",
+    "status": "draft",
+    "format": "C",
+    "category": "content_creator_income",
+    "slot": "evening",
+    "hook": "5 Money Traps Draining Your Creator Income",
+    "dueAt": "2027-01-01T03:30:00.000Z"
+  },
+  {
+    "post_id": "20270102-B",
+    "buffer_id": "6b2e760f73b72b98a4b12d39",
+    "status": "draft",
+    "format": "B",
+    "category": "irregular_income",
+    "slot": "midday",
+    "hook": "Only $95 left after a $300 gig dip",
+    "dueAt": "2027-01-02T08:30:00.000Z"
+  },
+  {
+    "post_id": "20270103-C",
+    "buffer_id": "6b2e77526a8dfd2bf7cb70fb",
+    "status": "draft",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "\u20ac95 left on the table? 5 myths busted in 30 seconds.",
+    "dueAt": "2027-01-03T20:45:00.000Z"
+  },
+  {
+    "post_id": "20270104-C",
+    "buffer_id": "6b2e787220526577bb5df6de",
+    "status": "draft",
+    "format": "C",
+    "category": "starting_over_40plus",
+    "slot": "evening",
+    "hook": "\u00a380 energy bill hit on payday? Here\u2019s the fix.",
+    "dueAt": "2027-01-04T20:45:00.000Z"
   }
 ]

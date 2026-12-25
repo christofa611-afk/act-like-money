@@ -3,200 +3,175 @@
   "format": "C",
   "publish_date": "2027-01-04",
   "slot": "evening",
-  "post_id": "20270104-C",
   "pain_point": {
-    "category": "single_income_budget",
-    "audience_segment": "Households running on one income",
-    "statement": "You're not fighting about the pizza.",
-    "real_world_scenario": "You're not fighting about the pizza. Payday and bill pressure: Swap who pays the bills for one month.",
+    "category": "starting_over_40plus",
+    "audience_segment": "Single-income adults over 40 trying to rebuild after a job loss",
+    "statement": "My rent’s due on the 1st and the energy bill just jumped £80 – I have no cash left for groceries.",
+    "real_world_scenario": "April 1st, rent due, energy bill arrives, you stand at the grocery checkout with an empty wallet.",
     "region_focus": [
-      "US"
+      "UK"
     ]
   },
-  "hook": {
-    "text_overlay": "You're not fighting about the pizza.",
-    "open_loop_first_3s": "5 Rules for Living on One Income Without Fighting",
-    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
-  },
-  "caption": {
-    "discussion_prompt": "What's your rule for big purchases?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
-    "body": "You're not fighting about the pizza.\n\n5 Rules for Living on One Income Without Fighting\n\n5. One person knows everything. Swap who pays the bills for one month.\n4. Surprise purchases. Agree a number you'll both text about first.\n3. Talking when you're tired. Pick Saturday morning, not Tuesday night.\n2. No personal money. Even $10 each, no questions asked.\n1. Earner versus spender. Call it our income, because it is.\n\nSave this for payday, then come back for the next one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's your rule for big purchases?\n\nEducational example only, not financial advice."
-  },
-  "hashtags": [
-    "#PersonalFinance",
-    "#FamilyBudget",
-    "#SingleIncome",
-    "#OneIncomeFamily"
-  ],
-  "seo": {
-    "primary_keyword": "single income budget",
-    "secondary_keywords": [
-      "single income",
-      "one income family",
-      "family budget"
-    ],
-    "alt_text": "Vertical Reel: 5 Rules for Living on One Income Without Fighting. You're not fighting about the pizza."
-  },
   "solution": {
-    "summary": "Swap who pays the bills for one month.",
+    "summary": "Three quick swaps can free up £60 a month for anyone over 40 rebuilding on a single income.",
     "steps": [
       {
-        "action": "Do this",
-        "detail": "Swap who pays the bills for one month."
+        "action": "Switch",
+        "detail": "Compare energy suppliers online and move to the cheapest plan – you can save about £30 each month."
       },
       {
-        "action": "Do this",
-        "detail": "Agree a number you'll both text about first."
+        "action": "Enroll",
+        "detail": "Sign up for a grocery discount card like Tesco Clubcard or loyalty apps to shave roughly £20 off your weekly shop."
       },
       {
-        "action": "Do this",
-        "detail": "Pick Saturday morning, not Tuesday night."
-      },
-      {
-        "action": "Do this",
-        "detail": "Even $10 each, no questions asked."
-      },
-      {
-        "action": "Do this",
-        "detail": "Call it our income, because it is."
+        "action": "Call",
+        "detail": "Phone your mobile provider, ask for a better deal or switch to a cheaper plan – aim to cut £10 off your bill."
       }
     ],
     "realistic_math": {
-      "currency": "USD",
+      "currency": "GBP",
       "line_items": [
         {
-          "label": "Figure 1 in the script",
-          "amount": 10.0
+          "label": "Energy switch savings",
+          "amount": 30,
+          "highlight": true,
+          "note": "Based on typical UK tariffs"
         },
         {
-          "label": "Figure 2 in the script",
-          "amount": 10.0
+          "label": "Grocery discount card",
+          "amount": 20,
+          "highlight": true,
+          "note": "Average weekly discount"
+        },
+        {
+          "label": "Phone plan negotiation",
+          "amount": 10,
+          "highlight": true,
+          "note": "Typical carrier concession"
         }
       ],
-      "result_label": "Figures used in the script",
-      "result_amount": 20.0,
-      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+      "result_label": "Extra cash each month",
+      "result_amount": 60,
+      "assumptions": "Based on typical UK rates, using price comparison and discount programmes."
     },
-    "timeframe": "Start this week",
-    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+    "timeframe": "Implement these fixes within the next week.",
+    "educational_disclaimer": "I’m not a financial adviser; this is general education based on typical UK costs."
+  },
+  "hook": {
+    "text_overlay": "£80 energy bill hit on payday? Here’s the fix.",
+    "open_loop_first_3s": "Number 1 is the hidden cost that’s draining your paycheck every month.",
+    "pattern_interrupt_visual": "Quick zoom on a shocked face with a flashing £80 bill"
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Rules for Living on One Income Without Fighting",
+    "header_pill": "3 Money Myths Keeping 40‑Plus Starters Broke in 2027",
     "countdown": [
       {
-        "n": 5,
-        "trap_or_myth": "One person knows everything",
-        "realistic_fix": "Swap who pays the bills for one month."
-      },
-      {
-        "n": 4,
-        "trap_or_myth": "Surprise purchases",
-        "realistic_fix": "Agree a number you'll both text about first."
-      },
-      {
         "n": 3,
-        "trap_or_myth": "Talking when you're tired",
-        "realistic_fix": "Pick Saturday morning, not Tuesday night."
+        "trap_or_myth": "You think energy tariffs are fixed",
+        "realistic_fix": "Switch to a cheaper supplier – you could save £30 a month"
       },
       {
         "n": 2,
-        "trap_or_myth": "No personal money",
-        "realistic_fix": "Even $10 each, no questions asked."
+        "trap_or_myth": "Discounts don’t apply to groceries",
+        "realistic_fix": "Use a grocery discount card – shave £20 off your weekly shop"
       },
       {
         "n": 1,
-        "trap_or_myth": "Earner versus spender",
-        "realistic_fix": "Call it our income, because it is."
+        "trap_or_myth": "Your phone plan is cheaper elsewhere",
+        "realistic_fix": "Call and negotiate – drop £10 from your bill"
       }
     ],
+    "end_payoff": "Add £60/month. Save this for payday and watch your savings grow.",
+    "target_duration_s": 32.5,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "You're not fighting about the pizza.",
-        "on_screen_text": "You're not fighting about the pizza.",
-        "broll_query": "couple laptop kitchen"
+        "voiceover": "Rent £750, energy bill +£80, and your paycheck feels flat. Number 1 is the hidden cost that’s draining your paycheck every month.",
+        "on_screen_text": "Bill shock? Let’s fix it.",
+        "broll_query": "bill shock visual"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.1,
-        "voiceover": "5 Rules for Living on One Income Without Fighting.",
-        "on_screen_text": "Counting down to #1",
-        "broll_query": "family kitchen evening"
+        "t_end": 10.5,
+        "voiceover": "Myth 3: You think energy tariffs are fixed. Fix: Switch to a cheaper supplier – you could save £30 a month.",
+        "on_screen_text": "3. Energy tariffs aren’t fixed – Save £30",
+        "broll_query": "energy bill comparison website"
       },
       {
-        "t_start": 6.1,
-        "t_end": 11.3,
-        "voiceover": "Five. One person knows everything. Swap who pays the bills for one month.",
-        "on_screen_text": "5. One person knows everything",
-        "broll_query": "couple laptop kitchen"
+        "t_start": 10.5,
+        "t_end": 18.5,
+        "voiceover": "Myth 2: Discounts don’t apply to groceries. Fix: Use a grocery discount card – shave £20 off your weekly shop.",
+        "on_screen_text": "2. Grocery discounts work – Save £20",
+        "broll_query": "grocery discount card scanning"
       },
       {
-        "t_start": 11.3,
-        "t_end": 15.7,
-        "voiceover": "Four. Surprise purchases. Agree a number you'll both text about first.",
-        "on_screen_text": "4. Surprise purchases",
-        "broll_query": "phone text sofa"
+        "t_start": 18.5,
+        "t_end": 26.5,
+        "voiceover": "Myth 1: Your phone plan is cheaper elsewhere. Fix: Call and negotiate – drop £10 from your bill.",
+        "on_screen_text": "1. Phone plan can be cheaper – Save £10",
+        "broll_query": "phone plan negotiation call"
       },
       {
-        "t_start": 15.7,
-        "t_end": 20.1,
-        "voiceover": "Three. Talking when you're tired. Pick Saturday morning, not Tuesday night.",
-        "on_screen_text": "3. Talking when you're tired",
-        "broll_query": "coffee table morning"
-      },
-      {
-        "t_start": 20.1,
-        "t_end": 24.1,
-        "voiceover": "Two. No personal money. Even $10 each, no questions asked.",
-        "on_screen_text": "2. No personal money",
-        "broll_query": "cash wallet table"
-      },
-      {
-        "t_start": 24.1,
-        "t_end": 28.5,
-        "voiceover": "One. Earner versus spender. Call it our income, because it is.",
-        "on_screen_text": "1. Earner versus spender",
-        "broll_query": "family kitchen evening"
-      },
-      {
-        "t_start": 28.5,
-        "t_end": 32.9,
-        "voiceover": "Save this for payday, then come back for the next one.",
-        "on_screen_text": "Save this for payday",
-        "broll_query": "notebook coffee kitchen table"
+        "t_start": 26.5,
+        "t_end": 32.5,
+        "voiceover": "Do these three fixes and add £60 extra cash each month. Save this for payday and watch your savings grow.",
+        "on_screen_text": "Add £60/month. Save this for payday.",
+        "broll_query": "hand putting cash into jar"
       }
+    ]
+  },
+  "caption": {
+    "body": "Rent £750 due on the 1st and an £80 energy bill just landed – you’re staring at zero spare cash. Here’s how to claw back £60 each month:\n\n3️⃣ Switch energy supplier – save £30\n2️⃣ Grab a grocery discount card – save £20\n1️⃣ Call your phone provider and negotiate – save £10\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels impossible to cut on one income right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels impossible to cut on one income right now?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#StartingOverAt40",
+    "#CostOfLiving",
+    "#LowIncomeBudgeting",
+    "#SingleIncomeBudget"
+  ],
+  "seo": {
+    "primary_keyword": "starting over at 40",
+    "secondary_keywords": [
+      "cost of living",
+      "low income budgeting"
     ],
-    "target_duration_s": 32.9,
-    "end_payoff": "Save this for payday, then come back for the next one."
+    "alt_text": "Vertical reel showing three myth‑buster countdown items for UK adults over 40, with on‑screen numbers and practical savings tips."
   },
   "voiceover": {
     "engine": "edge-tts",
-    "voice": "en-US-AndrewMultilingualNeural",
+    "voice": "en-GB-SoniaNeural",
     "speed": 1.0,
-    "script_full": "You're not fighting about the pizza. 5 Rules for Living on One Income Without Fighting. Five. One person knows everything. Swap who pays the bills for one month. Four. Surprise purchases. Agree a number you'll both text about first. Three. Talking when you're tired. Pick Saturday morning, not Tuesday night. Two. No personal money. Even $10 each, no questions asked. One. Earner versus spender. Call it our income, because it is. Save this for payday, then come back for the next one."
+    "script_full": "Rent £750, energy bill +£80, and your paycheck feels flat. Number 1 is the hidden cost that’s draining your paycheck every month. Myth 3: You think energy tariffs are fixed. Fix: Switch to a cheaper supplier – you could save £30 a month. Myth 2: Discounts don’t apply to groceries. Fix: Use a grocery discount card – shave £20 off your weekly shop. Myth 1: Your phone plan is cheaper elsewhere. Fix: Call and negotiate – drop £10 from your bill. Do these three fixes and add £60 extra cash each month. Save this for payday and watch your savings grow."
   },
   "broll": {
     "queries": [
-      "couple laptop kitchen",
-      "family kitchen evening",
-      "phone text sofa",
-      "coffee table morning",
-      "cash wallet table",
-      "notebook coffee kitchen table"
+      "bill shock visual",
+      "energy bill comparison website",
+      "grocery discount card scanning",
+      "phone plan negotiation call",
+      "hand putting cash into jar"
     ],
-    "orientation": "portrait"
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Original Act Like Money post about households running on one income",
-      "custom_math": "Worked numbers written for this post in the local currency",
-      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
-      "distinct_value": "One thing to do this week: Swap who pays the bills for one month."
+      "original_framing": "We framed the reel as a countdown myth‑buster to match the audience’s love of quick fixes.",
+      "custom_math": "Shows £60 extra cash per month from three realistic savings actions.",
+      "dynamic_editing": "Fast cuts, number pops, and on‑screen text sync with voice to keep retention high.",
+      "distinct_value": "Targets 40‑plus starters with UK‑specific cost‑of‑living tweaks not found in generic advice."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -443,21 +418,6 @@
         "hard": false
       },
       {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
         "check": "script_matches_segments",
         "pass": true,
         "hard": true
@@ -474,14 +434,13 @@
       }
     ]
   },
+  "post_id": "20270104-C",
   "_warnings": [],
-  "_source": "library:2027-01.txt:65",
-  "_library_id": "f84eba27",
   "affiliate": {
-    "product_id": "online_money",
-    "url": "https://selar.com/8c0n588438",
+    "product_id": "internet_marketing_bible",
+    "url": "https://selar.com/sj6un2sr54",
     "match_type": "bridge",
-    "score": 0.55,
-    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a 105-page guide to the marketing side of an online side business: finding customers and keeping them. https://selar.com/sj6un2sr54\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }

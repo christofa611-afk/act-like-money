@@ -3,153 +3,161 @@
   "format": "B",
   "publish_date": "2027-01-02",
   "slot": "midday",
-  "post_id": "20270102-B",
   "pain_point": {
-    "category": "paycheck_to_paycheck",
-    "audience_segment": "Workers living from one payday to the next",
-    "statement": "Rule one. Bills get their money on payday, before you do.",
-    "real_world_scenario": "Rule one. Bills get their money on payday, before you do. Payday and bill pressure: Rule two. Groceries and gas get a weekly number, not a monthly one.",
+    "category": "irregular_income",
+    "audience_segment": "Single‑income households juggling unpredictable paychecks and fixed bills",
+    "statement": "My freelance gig paid less and now rent, the power bill and groceries are staring me down with barely $95 left.",
+    "real_world_scenario": "You just checked your bank after a low‑pay gig, rent is due on the 1st and the electricity bill arrived on the 5th.",
     "region_focus": [
-      "US"
+      "AU"
     ]
   },
-  "hook": {
-    "text_overlay": "Broke by Thursday? Three paycheck rules.",
-    "open_loop_first_3s": "Rule one. Bills get their money on payday, before you do.",
-    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
-  },
-  "caption": {
-    "discussion_prompt": "Which rule would be hardest for you?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
-    "body": "Broke by Thursday? Three paycheck rules.\n\nRule one. Bills get their money on payday, before you do. Rule two. Groceries and gas get a weekly number, not a monthly one.\n\nRule three. Ten dollars moves to savings even in a bad week. That's it. No app, no spreadsheet, no color-coded folders. Three rules you'll keep beat twelve you won't.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich rule would be hardest for you?\n\nEducational example only, not financial advice."
-  },
-  "hashtags": [
-    "#PersonalFinance",
-    "#PaydayRoutine",
-    "#BudgetingTips",
-    "#PaycheckToPaycheck"
-  ],
-  "seo": {
-    "primary_keyword": "paycheck to paycheck",
-    "secondary_keywords": [
-      "paycheck to paycheck",
-      "payday routine",
-      "budgeting tips"
-    ],
-    "alt_text": "Vertical Reel: Broke by Thursday? Three paycheck rules.. Rule one. Bills get their money on payday, before you do."
-  },
   "solution": {
-    "summary": "Rule two. Groceries and gas get a weekly number, not a monthly one.",
+    "summary": "Create a $100 rolling buffer by saving $50 from each of your next two paychecks, then use it for rent or bills and refill it every payday.",
     "steps": [
       {
-        "action": "Do this",
-        "detail": "Rule two. Groceries and gas get a weekly number, not a monthly one."
+        "action": "Save",
+        "detail": "Move $50 from each of your next two paychecks into a separate cash envelope or high‑interest savings account."
       },
       {
-        "action": "Do this",
-        "detail": "Rule three. Ten dollars moves to savings even in a bad week."
-      },
-      {
-        "action": "Do this",
-        "detail": "That's it. No app, no spreadsheet, no color-coded folders."
-      },
-      {
-        "action": "Do this",
-        "detail": "Three rules you'll keep beat twelve you won't."
+        "action": "Use",
+        "detail": "When rent or a bill arrives, pay it from the envelope, then after each payday add $50 back to keep the $100 safety net."
       }
     ],
     "realistic_math": {
-      "currency": "USD",
+      "currency": "AUD",
       "line_items": [
         {
-          "label": "Figure 1 in the script",
-          "amount": 1
+          "label": "Take‑home pay (2 paychecks)",
+          "amount": 2400
         },
         {
-          "label": "Figure 2 in the script",
-          "amount": 1
+          "label": "Rent",
+          "amount": -1200
+        },
+        {
+          "label": "Utilities & bills",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -300
+        },
+        {
+          "label": "Transport",
+          "amount": -150
+        },
+        {
+          "label": "Buffer set‑aside",
+          "amount": -100
         }
       ],
-      "result_label": "Figures used in the script",
-      "result_amount": 2,
-      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+      "result_label": "Remaining discretionary cash",
+      "result_amount": 500,
+      "assumptions": "Assumes two fortnightly take‑home paychecks of $1,200 each and typical Aussie living costs for rent, utilities, groceries and transport."
     },
-    "timeframe": "Start this week",
-    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+    "timeframe": "Start this week; the $100 buffer will be in place after two pay periods (about one month).",
+    "educational_disclaimer": "I’m not a licensed financial adviser; this is general education and not personal financial advice."
+  },
+  "hook": {
+    "text_overlay": "Only $95 left after a $300 gig dip",
+    "open_loop_first_3s": "Your freelance gig paid less and now rent and the power bill are staring you down.",
+    "pattern_interrupt_visual": "Quick zoom on the $95 number slams the screen"
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
+    "target_duration_s": 22.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Broke by Thursday? Three paycheck rules.",
-        "on_screen_text": "Broke by Thursday? Three paycheck rules.",
-        "broll_query": "laptop bills kitchen"
+        "voiceover": "Only ninety‑five dollars left after my freelance gig fell short.",
+        "on_screen_text": "Only $95 left after a $300 gig dip",
+        "broll_query": "woman coffee shop laptop"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.9,
-        "voiceover": "Rule one. Bills get their money on payday, before you do.",
-        "on_screen_text": "1. Bills first",
-        "broll_query": "laptop bills kitchen"
+        "t_end": 6.0,
+        "voiceover": "Your next rent is due, the utility bill is coming, and that irregular income just left you staring at an empty bank.",
+        "on_screen_text": "Rent due, bill looming, cash gone",
+        "broll_query": "bill envelope kitchen table"
       },
       {
-        "t_start": 6.9,
-        "t_end": 12.1,
-        "voiceover": "Rule two. Groceries and gas get a weekly number, not a monthly one.",
-        "on_screen_text": "2. Weekly number",
-        "broll_query": "gas station evening"
+        "t_start": 6.0,
+        "t_end": 12.0,
+        "voiceover": "Take the next two paychecks, put fifty dollars from each into a separate envelope – that’s a one hundred dollar safety net.",
+        "on_screen_text": "Put $50 each pay",
+        "broll_query": "hands envelope cash"
       },
       {
-        "t_start": 12.1,
-        "t_end": 16.9,
-        "voiceover": "Rule three. Ten dollars moves to savings even in a bad week.",
-        "on_screen_text": "3. $10, even in a bad week",
-        "broll_query": "phone banking coffee"
+        "t_start": 12.0,
+        "t_end": 18.0,
+        "voiceover": "When rent and the electric bill hit, pull from the envelope, then after payday, top it back up with another fifty. You keep a rolling safety net.",
+        "on_screen_text": "Pay rent, refill",
+        "broll_query": "hand handing cash rent"
       },
       {
-        "t_start": 16.9,
-        "t_end": 20.5,
-        "voiceover": "That's it. No app, no spreadsheet, no color-coded folders.",
-        "on_screen_text": "No spreadsheet needed",
-        "broll_query": "notebook pen table"
-      },
-      {
-        "t_start": 20.5,
-        "t_end": 23.7,
-        "voiceover": "Three rules you'll keep beat twelve you won't.",
-        "on_screen_text": "3 you'll keep",
-        "broll_query": "morning kitchen light"
+        "t_start": 18.0,
+        "t_end": 22.0,
+        "voiceover": "Do it this week and you’ll always have a cushion for the next income dip.",
+        "on_screen_text": "Start your buffer now",
+        "broll_query": "calendar check mark"
       }
     ],
-    "target_duration_s": 23.7,
-    "end_payoff": "Three rules you'll keep beat twelve you won't."
+    "end_payoff": "Do this this week and you’ll never scramble for cash again."
+  },
+  "caption": {
+    "body": "Got a freelance gig that left you with only $95 after the pay cut? Rent, the electricity bill and groceries are still waiting, and the cash just vanished.\n\nTry building a $100 rolling buffer: pull $50 from each of your next two paychecks into a separate envelope, use it for the big bills, then top it back up every payday. It costs nothing extra and gives you a safety net for the next income dip.\nFull step-by-step toolkit linked in the first comment below.\n\nWhich bill feels hardest to cover when your income skips a beat?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which bill feels hardest to cover when your income skips a beat?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#EmergencyFund",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "irregular income",
+      "emergency fund",
+      "cost of living"
+    ],
+    "alt_text": "A vertical reel showing a coffee‑shop laptop, a bill envelope on a kitchen table, hands placing cash in an envelope, a hand handing cash for rent, and a calendar check‑mark, illustrating a $100 rolling buffer for irregular income."
   },
   "voiceover": {
     "engine": "edge-tts",
-    "voice": "en-US-AndrewMultilingualNeural",
+    "voice": "en-AU-NatashaNeural",
     "speed": 1.0,
-    "script_full": "Broke by Thursday? Three paycheck rules. Rule one. Bills get their money on payday, before you do. Rule two. Groceries and gas get a weekly number, not a monthly one. Rule three. Ten dollars moves to savings even in a bad week. That's it. No app, no spreadsheet, no color-coded folders. Three rules you'll keep beat twelve you won't."
+    "script_full": "Only ninety‑five dollars left after my freelance gig fell short. Your next rent is due, the utility bill is coming, and that irregular income just left you staring at an empty bank. Take the next two paychecks, put fifty dollars from each into a separate envelope – that’s a one hundred dollar safety net. When rent and the electric bill hit, pull from the envelope, then after payday, top it back up with another fifty. You keep a rolling safety net. Do it this week and you’ll always have a cushion for the next income dip."
   },
   "broll": {
     "queries": [
-      "laptop bills kitchen",
-      "gas station evening",
-      "phone banking coffee",
-      "notebook pen table",
-      "morning kitchen light"
+      "woman coffee shop laptop",
+      "bill envelope kitchen table",
+      "hands envelope cash",
+      "hand handing cash rent",
+      "calendar check mark"
     ],
-    "orientation": "portrait"
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Original Act Like Money post about workers living from one payday to the next",
-      "custom_math": "Worked numbers written for this post in the local currency",
-      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
-      "distinct_value": "One thing to do this week: Rule two. Groceries and gas get a weekly number, not a monthly one."
+      "original_framing": "We frame the irregular‑income problem as a concrete $95 shortfall and then show a simple envelope‑buffer method that anyone can start this week.",
+      "custom_math": "The math isolates two $1,200 paychecks, typical Aussie expenses and a $100 buffer, proving a $500 discretionary remainder – all calculated with real‑world numbers.",
+      "dynamic_editing": "Each beat uses a quick cut or zoom punch, kinetic white‑on‑dark captions synced to the narration, and a number slam on the $95 hook to grab attention.",
+      "distinct_value": "Combines a hyper‑specific cash‑flow snapshot with an ultra‑actionable two‑paycheck envelope system, delivered in a fast‑paced, visually‑tight 22‑second reel."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -327,7 +335,7 @@
       },
       {
         "check": "hook_concrete",
-        "pass": false,
+        "pass": true,
         "hard": false
       },
       {
@@ -357,7 +365,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -367,12 +375,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -387,16 +390,16 @@
       }
     ]
   },
+  "post_id": "20270102-B",
   "_warnings": [
-    "[hook_concrete] hook should carry a number or speak to 'you'"
+    "[pace_words_per_second] segment 1 pace 6.3 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.5 words/s is outside natural range"
   ],
-  "_source": "library:2027-01.txt:34",
-  "_library_id": "e52014d7",
   "affiliate": {
-    "product_id": "online_money",
-    "url": "https://selar.com/8c0n588438",
-    "match_type": "bridge",
-    "score": 0.55,
-    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+    "product_id": "small_business_systems",
+    "url": "https://selar.com/f99y67v70h",
+    "match_type": "direct",
+    "score": 0.833,
+    "pinned_comment": "As promised, the toolkit: a ready-made kit of templates, pricing worksheets and trackers for anyone running a small side business or freelancing alongside a job. https://selar.com/f99y67v70h\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed."
   }
 }

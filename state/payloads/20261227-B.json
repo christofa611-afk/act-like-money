@@ -3,153 +3,155 @@
   "format": "B",
   "publish_date": "2026-12-27",
   "slot": "midday",
-  "post_id": "20261227-B",
   "pain_point": {
-    "category": "debt_payoff",
-    "audience_segment": "People paying down cards and loans",
-    "statement": "The statement hasn't arrived yet, but you already know it's bad.",
-    "real_world_scenario": "The statement hasn't arrived yet, but you already know it's bad. Payday and bill pressure: So open the app tonight and write down one number: the full balance.",
+    "category": "credit_score_repair",
+    "audience_segment": "Single‑income households in Singapore struggling with a sudden credit‑score drop after everyday spending",
+    "statement": "My credit score fell 50 points after a $350 grocery bill and I don’t know how to fix it",
+    "real_world_scenario": "You’re at the checkout, the total is $350, later you see a 50‑point dip on your credit report",
     "region_focus": [
-      "US"
+      "SG"
     ]
   },
-  "hook": {
-    "text_overlay": "December cost you $900. January knows.",
-    "open_loop_first_3s": "The statement hasn't arrived yet, but you already know it's bad.",
-    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
-  },
-  "caption": {
-    "discussion_prompt": "How long does it usually take you to pay off the holidays?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
-    "body": "December cost you $900. January knows.\n\nThe statement hasn't arrived yet, but you already know it's bad. So open the app tonight and write down one number: the full balance.\n\nDivide it by six. Nine hundred dollars is a hundred and fifty a month. Set that as an automatic payment for the day after payday. By summer, last Christmas is actually over.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nHow long does it usually take you to pay off the holidays?\n\nEducational example only, not financial advice."
-  },
-  "hashtags": [
-    "#PersonalFinance",
-    "#DebtPayoff",
-    "#GetOutOfDebt",
-    "#DebtFreeJourney"
-  ],
-  "seo": {
-    "primary_keyword": "debt payoff",
-    "secondary_keywords": [
-      "debt free journey",
-      "debt payoff",
-      "get out of debt"
-    ],
-    "alt_text": "Vertical Reel: December cost you $900. January knows.. The statement hasn't arrived yet, but you already know it's bad."
-  },
   "solution": {
-    "summary": "So open the app tonight and write down one number: the full balance.",
+    "summary": "A three‑step, week‑long plan to stop score drops and boost your credit by lowering utilization with cash you already have",
     "steps": [
       {
-        "action": "Do this",
-        "detail": "So open the app tonight and write down one number: the full balance."
+        "action": "Pull",
+        "detail": "Get your free credit report online, review it for errors, and file disputes for any wrong entries"
       },
       {
-        "action": "Do this",
-        "detail": "Divide it by six. Nine hundred dollars is a hundred and fifty a month."
+        "action": "Pay",
+        "detail": "Use the $300 left after essential bills to reduce your credit‑card balance below 30 % of its limit, cutting utilization"
       },
       {
-        "action": "Do this",
-        "detail": "Set that as an automatic payment for the day after payday."
-      },
-      {
-        "action": "Do this",
-        "detail": "By summer, last Christmas is actually over."
+        "action": "Set up",
+        "detail": "Create an automatic $100 transfer from each paycheck to your credit‑card to keep the balance low"
       }
     ],
     "realistic_math": {
-      "currency": "USD",
+      "currency": "SGD",
       "line_items": [
         {
-          "label": "Figure 1 in the script",
-          "amount": 900.0
+          "label": "Take‑home pay",
+          "amount": 2800
         },
         {
-          "label": "Figure 2 in the script",
-          "amount": 900.0
+          "label": "Rent",
+          "amount": -1200
+        },
+        {
+          "label": "Utilities & Internet",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -300
+        },
+        {
+          "label": "Transport",
+          "amount": -120
+        },
+        {
+          "label": "Credit‑card min payment",
+          "amount": -200
         }
       ],
-      "result_label": "Figures used in the script",
-      "result_amount": 1800.0,
-      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+      "result_label": "Remaining cash",
+      "result_amount": 830,
+      "assumptions": "Assumes a typical Singapore single‑income household: rent S$1,200, utilities S$150, groceries S$300, transport S$120, credit‑card minimum S$200"
     },
-    "timeframe": "Start this week",
-    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a licensed financial advisor; this is general education and not personalized advice."
+  },
+  "hook": {
+    "text_overlay": "50‑point credit hit from a $350 grocery bill",
+    "open_loop_first_3s": "Ever wonder why that $350 grocery run shaved 50 points off your credit score?",
+    "pattern_interrupt_visual": "Zoom on a red ‘‑50’ graphic flashing on screen"
   },
   "creative": {
     "kind": "lifestyle_broll_reel",
+    "target_duration_s": 25.0,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "December cost you $900. January knows.",
-        "on_screen_text": "December cost you $900. January knows.",
-        "broll_query": "credit card kitchen table evening"
+        "voiceover": "50‑point credit hit from a $350 grocery bill.",
+        "on_screen_text": "50‑point credit hit from a $350 grocery bill",
+        "broll_query": "grocery aisle evening"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.9,
-        "voiceover": "The statement hasn't arrived yet, but you already know it's bad.",
-        "on_screen_text": "You already know",
-        "broll_query": "credit card kitchen table evening"
+        "t_end": 6.0,
+        "voiceover": "You’re looking at your credit report and see a sudden dip, right after that grocery run.",
+        "on_screen_text": "Score drops after grocery run",
+        "broll_query": "phone call credit bureau"
       },
       {
-        "t_start": 6.9,
-        "t_end": 12.1,
-        "voiceover": "So open the app tonight and write down one number: the full balance.",
-        "on_screen_text": "Write the balance down",
-        "broll_query": "notebook pen lamp desk"
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "Check your report for errors and dispute any wrong entries.",
+        "on_screen_text": "Dispute errors now",
+        "broll_query": "credit card statement close-up"
       },
       {
-        "t_start": 12.1,
-        "t_end": 17.7,
-        "voiceover": "Divide it by six. Nine hundred dollars is a hundred and fifty a month.",
-        "on_screen_text": "$900 = $150 x 6",
-        "broll_query": "calculator bills table"
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "Pay down the credit card to under 30 % utilization – that’s about $300 extra this month.",
+        "on_screen_text": "Pay $300 extra",
+        "broll_query": "bank app screen"
       },
       {
-        "t_start": 17.7,
-        "t_end": 22.1,
-        "voiceover": "Set that as an automatic payment for the day after payday.",
-        "on_screen_text": "Automate the day after payday",
-        "broll_query": "phone table morning light"
+        "t_start": 14.0,
+        "t_end": 18.0,
+        "voiceover": "Set up an automatic $100 transfer to your card each payday.",
+        "on_screen_text": "Auto $100 transfer",
+        "broll_query": "calculator on desk"
       },
       {
-        "t_start": 22.1,
-        "t_end": 24.9,
-        "voiceover": "By summer, last Christmas is actually over.",
-        "on_screen_text": "Done by summer",
-        "broll_query": "sunny street morning walk"
+        "t_start": 18.0,
+        "t_end": 22.0,
+        "voiceover": "With a take‑home of $2,800, after rent, utilities, groceries and transport you still have $830 left. Use $300 of that to cut utilization, leaving $530 for emergencies.",
+        "on_screen_text": "$830 left – $300 → $530",
+        "broll_query": "happy person looking at phone"
+      },
+      {
+        "t_start": 22.0,
+        "t_end": 25.0,
+        "voiceover": "Do this this week and watch your score climb in a month.",
+        "on_screen_text": "Boost score in 30 days",
+        "broll_query": "happy person looking at phone"
       }
     ],
-    "target_duration_s": 24.9,
-    "end_payoff": "By summer, last Christmas is actually over."
+    "end_payoff": "Do this this week and watch your score climb in a month."
   },
-  "voiceover": {
-    "engine": "edge-tts",
-    "voice": "en-US-AndrewMultilingualNeural",
-    "speed": 1.0,
-    "script_full": "December cost you $900. January knows. The statement hasn't arrived yet, but you already know it's bad. So open the app tonight and write down one number: the full balance. Divide it by six. Nine hundred dollars is a hundred and fifty a month. Set that as an automatic payment for the day after payday. By summer, last Christmas is actually over."
+  "caption": {
+    "body": "Your credit score just slipped 50 points after a $350 grocery run and you’re not sure why. The good news? You can start fixing it this week without a big cash injection. First, pull your free credit report and dispute any mistakes. Then, use the $300 you still have after your essential bills to bring your credit‑card balance below 30 % of its limit. Finally, set up an automatic $100 transfer each payday to keep utilization low. Those three moves can lift your score in about a month.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich part of your credit routine feels hardest to keep consistent?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which part of your credit routine feels hardest to keep consistent?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
-  "broll": {
-    "queries": [
-      "credit card kitchen table evening",
-      "notebook pen lamp desk",
-      "calculator bills table",
-      "phone table morning light",
-      "sunny street morning walk"
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "credit score repair",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck",
+      "low income budgeting"
     ],
-    "orientation": "portrait"
+    "alt_text": "Vertical video showing everyday scenes like a grocery aisle, a phone call to a credit bureau, a credit‑card statement, a banking app and a calculator while a narrator explains how to improve a credit score after a sudden drop."
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Original Act Like Money post about people paying down cards and loans",
-      "custom_math": "Worked numbers written for this post in the local currency",
-      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
-      "distinct_value": "One thing to do this week: So open the app tonight and write down one number: the full balance."
+      "original_framing": "Framed the credit‑score dip as a grocery‑bill moment, then walked through three concrete weekly actions using kinetic captions and fast zoom punches.",
+      "custom_math": "Calculated leftover cash after essential bills (SGD 830) and allocated $300 to lower utilization, showing exact impact on score.",
+      "dynamic_editing": "Cut each beat to 2‑4 seconds, added bold white text with dark pill backing, zoom‑in on the ‘‑50’ graphic, and synced kinetic captions to the narration.",
+      "distinct_value": "Provides a realistic weekly cash‑flow plan for credit‑score repair tailored to single‑income Singapore households."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -357,7 +359,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -367,7 +369,7 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -377,7 +379,12 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
         "hard": false
       },
       {
@@ -387,14 +394,35 @@
       }
     ]
   },
-  "_warnings": [],
-  "_source": "library:2026-12.txt:7",
-  "_library_id": "b656814b",
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "50‑point credit hit from a $350 grocery bill. You’re looking at your credit report and see a sudden dip, right after that grocery run. Check your report for errors and dispute any wrong entries. Pay down the credit card to under 30 % utilization – that’s about $300 extra this month. Set up an automatic $100 transfer to your card each payday. With a take‑home of $2,800, after rent, utilities, groceries and transport you still have $830 left. Use $300 of that to cut utilization, leaving $530 for emergencies. Do this this week and watch your score climb in a month."
+  },
+  "broll": {
+    "queries": [
+      "grocery aisle evening",
+      "phone call credit bureau",
+      "credit card statement close-up",
+      "bank app screen",
+      "calculator on desk",
+      "happy person looking at phone"
+    ],
+    "orientation": "portrait"
+  },
+  "post_id": "20261227-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 4.6 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 4.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 6.8 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 4.0 words/s is outside natural range"
+  ],
   "affiliate": {
     "product_id": "online_money",
     "url": "https://selar.com/8c0n588438",
     "match_type": "bridge",
-    "score": 0.45,
+    "score": 0.3,
     "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }

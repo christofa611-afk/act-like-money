@@ -3,200 +3,221 @@
   "format": "C",
   "publish_date": "2027-01-03",
   "slot": "evening",
-  "post_id": "20270103-C",
   "pain_point": {
-    "category": "retirement_catchup_40plus",
-    "audience_segment": "Adults over 40 catching up on retirement savings",
-    "statement": "You're 45 with nothing saved. Start here.",
-    "real_world_scenario": "You're 45 with nothing saved. Start here. Payday and bill pressure: List every employer you've had and call them.",
+    "category": "low_income_budgeting",
+    "audience_segment": "Single‑income households juggling rent, utilities and groceries each month",
+    "statement": "My €1,200 rent and €250 energy bill left me with €0 for food on payday.",
+    "real_world_scenario": "Standing at the supermarket checkout on payday, the total comes to €180 for groceries and you realize you’ve got €0 left after rent and utilities.",
     "region_focus": [
-      "US"
+      "EU"
     ]
   },
-  "hook": {
-    "text_overlay": "You're 45 with nothing saved. Start here.",
-    "open_loop_first_3s": "5 Retirement Moves for People Who Started Late",
-    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
-  },
-  "caption": {
-    "discussion_prompt": "What age did you start thinking about it?",
-    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
-    "body": "You're 45 with nothing saved. Start here.\n\n5 Retirement Moves for People Who Started Late\n\n5. Find old accounts. List every employer you've had and call them.\n4. Learn your match. Not taking it is turning down part of your pay.\n3. Raise it 1% a year. Do it the month you get a raise.\n2. Check your fees. Two funds can hold similar things at very different prices.\n1. See your official estimate. Create your online account and look at the real number.\n\nSave this for payday. Start with whichever one is easiest.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat age did you start thinking about it?\n\nEducational example only, not financial advice."
-  },
-  "hashtags": [
-    "#PersonalFinance",
-    "#RetirementPlanning",
-    "#Over40Finance",
-    "#RetirementSavings"
-  ],
-  "seo": {
-    "primary_keyword": "retirement catchup 40plus",
-    "secondary_keywords": [
-      "retirement planning",
-      "over 40finance",
-      "retirement savings"
-    ],
-    "alt_text": "Vertical Reel: 5 Retirement Moves for People Who Started Late. You're 45 with nothing saved. Start here."
-  },
   "solution": {
-    "summary": "List every employer you've had and call them.",
+    "summary": "Bust five everyday money myths and replace them with tiny actions you can start this week to free up at least €95 each month.",
     "steps": [
       {
-        "action": "Do this",
-        "detail": "List every employer you've had and call them."
+        "action": "Swap",
+        "detail": "Buy the store‑brand version of the top 5 grocery items; you’ll save about €15 this week."
       },
       {
-        "action": "Do this",
-        "detail": "Not taking it is turning down part of your pay."
+        "action": "Set",
+        "detail": "Create a 48‑hour grocery list and stick to it; avoid impulse buys and keep extra spending under €10."
       },
       {
-        "action": "Do this",
-        "detail": "Do it the month you get a raise."
+        "action": "Turn",
+        "detail": "Turn your heating thermostat down 1 °C and use a timer; you’ll cut the energy bill by roughly €20 per month."
       },
       {
-        "action": "Do this",
-        "detail": "Two funds can hold similar things at very different prices."
+        "action": "Ask",
+        "detail": "Call your provider to negotiate a lower rate or switch to a cheaper plan; you can shave €30 off the monthly bill."
       },
       {
-        "action": "Do this",
-        "detail": "Create your online account and look at the real number."
+        "action": "Bundle",
+        "detail": "Combine internet and phone into a discount bundle; saves about €20 each month."
       }
     ],
     "realistic_math": {
-      "currency": "USD",
+      "currency": "EUR",
       "line_items": [
         {
-          "label": "Figure 1 in the script",
-          "amount": 1
+          "label": "Store‑brand grocery savings",
+          "amount": 15,
+          "highlight": true,
+          "note": "per week"
         },
         {
-          "label": "Figure 2 in the script",
-          "amount": 1
+          "label": "Reduced impulse spend",
+          "amount": 10,
+          "highlight": true,
+          "note": "per month"
+        },
+        {
+          "label": "Energy bill cut",
+          "amount": 20,
+          "highlight": true,
+          "note": "per month"
+        },
+        {
+          "label": "Provider negotiation",
+          "amount": 30,
+          "highlight": true,
+          "note": "per month"
+        },
+        {
+          "label": "Phone‑internet bundle",
+          "amount": 20,
+          "highlight": true,
+          "note": "per month"
         }
       ],
-      "result_label": "Figures used in the script",
-      "result_amount": 2,
-      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+      "result_label": "Total monthly savings",
+      "result_amount": 95,
+      "assumptions": "Based on typical EU household costs; savings are average estimates per month."
     },
-    "timeframe": "Start this week",
-    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+    "timeframe": "Start these fixes this week and see the €95 extra each month.",
+    "educational_disclaimer": "I’m not a licensed financial adviser; this is general education and not personalized advice."
+  },
+  "hook": {
+    "text_overlay": "€95 left on the table? 5 myths busted in 30 seconds.",
+    "open_loop_first_3s": "Number 5 is the cheap switch that could shave €15 off your grocery bill right now.",
+    "pattern_interrupt_visual": "Quick cut to a flashing €95 graphic with a slam sound."
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Retirement Moves for People Who Started Late",
+    "header_pill": "5 Money Myths That Keep EU Low‑Income Budgets Tight in 2027",
     "countdown": [
       {
         "n": 5,
-        "trap_or_myth": "Find old accounts",
-        "realistic_fix": "List every employer you've had and call them."
+        "trap_or_myth": "Store brands cost more",
+        "realistic_fix": "Buy the store‑brand versions of the top five items – saves about €15 this week."
       },
       {
         "n": 4,
-        "trap_or_myth": "Learn your match",
-        "realistic_fix": "Not taking it is turning down part of your pay."
+        "trap_or_myth": "No grocery list",
+        "realistic_fix": "Write a 48‑hour list and stick to it – limit extra spend to €10."
       },
       {
         "n": 3,
-        "trap_or_myth": "Raise it 1% a year",
-        "realistic_fix": "Do it the month you get a raise."
+        "trap_or_myth": "Heating set too high",
+        "realistic_fix": "Turn thermostat down 1 °C and use a timer – cuts energy bill ~€20/month."
       },
       {
         "n": 2,
-        "trap_or_myth": "Check your fees",
-        "realistic_fix": "Two funds can hold similar things at very different prices."
+        "trap_or_myth": "Stuck with old provider",
+        "realistic_fix": "Call to negotiate or switch to a cheaper plan – shave €30/month."
       },
       {
         "n": 1,
-        "trap_or_myth": "See your official estimate",
-        "realistic_fix": "Create your online account and look at the real number."
+        "trap_or_myth": "Separate phone & internet bills",
+        "realistic_fix": "Bundle them – saves about €20/month."
       }
     ],
+    "end_payoff": "Save this for payday, pick one fix each week and watch €95 stack up in your emergency fund.",
+    "target_duration_s": 28.5,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "You're 45 with nothing saved. Start here.",
-        "on_screen_text": "You're 45 with nothing saved. Start here.",
-        "broll_query": "folders desk phone"
+        "voiceover": "Number 5 is the cheap switch that could shave fifteen euros off your grocery bill right now.",
+        "on_screen_text": "5️⃣ Cheap switch = €15 saved",
+        "broll_query": "grocery checkout total"
       },
       {
         "t_start": 2.5,
         "t_end": 6.5,
-        "voiceover": "5 Retirement Moves for People Who Started Late. Counting down.",
-        "on_screen_text": "Counting down to #1",
-        "broll_query": "laptop kitchen morning"
+        "voiceover": "Myth five: store brands cost more. Fix: buy the store‑brand versions of the top five items – saves about €15 this week.",
+        "on_screen_text": "5. Store brands cost more → Buy store‑brand, save €15",
+        "broll_query": "discount grocery aisle"
       },
       {
         "t_start": 6.5,
-        "t_end": 11.3,
-        "voiceover": "Five. Find old accounts. List every employer you've had and call them.",
-        "on_screen_text": "5. Find old accounts",
-        "broll_query": "folders desk phone"
+        "t_end": 10.5,
+        "voiceover": "Myth four: no grocery list. Fix: write a 48‑hour list and stick to it – limit extra spend to €10.",
+        "on_screen_text": "4. No list → 48‑hour list, cap extra €10",
+        "broll_query": "person writing grocery list"
       },
       {
-        "t_start": 11.3,
-        "t_end": 16.9,
-        "voiceover": "Four. Learn your match. Not taking it is turning down part of your pay.",
-        "on_screen_text": "4. Learn your match",
-        "broll_query": "office paperwork"
+        "t_start": 10.5,
+        "t_end": 14.5,
+        "voiceover": "Myth three: heating set too high. Fix: turn thermostat down one degree and use a timer – cut energy bill about €20 a month.",
+        "on_screen_text": "3. Heating high → Down 1°C + timer, save €20",
+        "broll_query": "thermostat being turned down"
       },
       {
-        "t_start": 16.9,
+        "t_start": 14.5,
+        "t_end": 18.5,
+        "voiceover": "Myth two: stuck with old provider. Fix: call to negotiate or switch to a cheaper plan – shave €30 each month.",
+        "on_screen_text": "2. Stuck provider → Negotiate/switch, save €30",
+        "broll_query": "hand dialing phone provider"
+      },
+      {
+        "t_start": 18.5,
         "t_end": 22.5,
-        "voiceover": "Three. Raise it 1% a year. Do it the month you get a raise.",
-        "on_screen_text": "3. Raise it 1% a year",
-        "broll_query": "calendar payslip desk"
+        "voiceover": "Myth one: separate phone and internet bills. Fix: bundle them – saves about €20 each month.",
+        "on_screen_text": "1. Separate bills → Bundle, save €20",
+        "broll_query": "router and phone icons merging"
       },
       {
         "t_start": 22.5,
-        "t_end": 28.1,
-        "voiceover": "Two. Check your fees. Two funds can hold similar things at very different prices.",
-        "on_screen_text": "2. Check your fees",
-        "broll_query": "laptop charts desk"
-      },
-      {
-        "t_start": 28.1,
-        "t_end": 34.1,
-        "voiceover": "One. See your official estimate. Create your online account and look at the real number.",
-        "on_screen_text": "1. See your official estimate",
-        "broll_query": "laptop kitchen morning"
-      },
-      {
-        "t_start": 34.1,
-        "t_end": 38.1,
-        "voiceover": "Save this for payday. Start with whichever one is easiest.",
-        "on_screen_text": "Save this for payday",
-        "broll_query": "notebook coffee kitchen table"
+        "t_end": 28.5,
+        "voiceover": "Save this for payday, pick one fix each week and watch €95 stack up in your emergency fund.",
+        "on_screen_text": "Save this for payday – €95 extra each month!",
+        "broll_query": "happy person with savings jar"
       }
+    ]
+  },
+  "caption": {
+    "body": "Your €1,200 rent and €250 energy bill left you with €0 for groceries on payday. Here’s how to bust five money myths and free up at least €95 each month:\n\n5️⃣ Buy store‑brand versions of top items – save €15.\n4️⃣ Write a 48‑hour grocery list – cap extra spend €10.\n3️⃣ Lower thermostat 1 °C + timer – cut €20 energy.\n2️⃣ Call your provider to negotiate or switch – shave €30.\n1️⃣ Bundle phone & internet – save €20.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these fixes seems easiest for you to try this week?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which of these fixes seems easiest for you to try this week?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#LowIncomeBudgeting",
+    "#CostOfLiving",
+    "#SaveMoneyOnGroceries"
+  ],
+  "seo": {
+    "primary_keyword": "low income budgeting",
+    "secondary_keywords": [
+      "single income budget",
+      "cost of living",
+      "save money on groceries"
     ],
-    "target_duration_s": 38.1,
-    "end_payoff": "Save this for payday. Start with whichever one is easiest."
+    "alt_text": "A vertical reel showing five money myths being busted with simple fixes to save €95 a month for low‑income European households."
   },
   "voiceover": {
     "engine": "edge-tts",
-    "voice": "en-US-AndrewMultilingualNeural",
+    "voice": "en-GB-SoniaNeural",
     "speed": 1.0,
-    "script_full": "You're 45 with nothing saved. Start here. 5 Retirement Moves for People Who Started Late. Counting down. Five. Find old accounts. List every employer you've had and call them. Four. Learn your match. Not taking it is turning down part of your pay. Three. Raise it 1% a year. Do it the month you get a raise. Two. Check your fees. Two funds can hold similar things at very different prices. One. See your official estimate. Create your online account and look at the real number. Save this for payday. Start with whichever one is easiest."
+    "script_full": "Number 5 is the cheap switch that could shave fifteen euros off your grocery bill right now. Myth five: store brands cost more. Fix: buy the store‑brand versions of the top five items – saves about €15 this week. Myth four: no grocery list. Fix: write a 48‑hour list and stick to it – limit extra spend to €10. Myth three: heating set too high. Fix: turn thermostat down one degree and use a timer – cut energy bill about €20 a month. Myth two: stuck with old provider. Fix: call to negotiate or switch to a cheaper plan – shave €30 each month. Myth one: separate phone and internet bills. Fix: bundle them – saves about €20 each month. Save this for payday, pick one fix each week and watch €95 stack up in your emergency fund."
   },
   "broll": {
     "queries": [
-      "folders desk phone",
-      "laptop kitchen morning",
-      "office paperwork",
-      "calendar payslip desk",
-      "laptop charts desk",
-      "notebook coffee kitchen table"
+      "grocery checkout total",
+      "discount grocery aisle",
+      "person writing grocery list",
+      "thermostat being turned down",
+      "hand dialing phone provider",
+      "router and phone icons merging",
+      "happy person with savings jar"
     ],
-    "orientation": "portrait"
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Original Act Like Money post about adults over 40 catching up on retirement savings",
-      "custom_math": "Worked numbers written for this post in the local currency",
-      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
-      "distinct_value": "One thing to do this week: List every employer you've had and call them."
+      "original_framing": "Uses a countdown format with bold numbers to highlight each myth, making the content instantly scannable.",
+      "custom_math": "Shows €95 total monthly savings broken down into €15, €10, €20, €30, and €20 from each fix.",
+      "dynamic_editing": "Fast cuts every 4 seconds, kinetic on‑screen captions synced to voice, and a flashing €95 graphic at the start to keep attention.",
+      "distinct_value": "Provides concrete weekly actions that anyone on a single income can start without extra money."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -424,32 +445,27 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
+        "pass": false,
         "hard": false
       },
       {
@@ -474,14 +490,19 @@
       }
     ]
   },
-  "_warnings": [],
-  "_source": "library:2027-01.txt:72",
-  "_library_id": "289f0a01",
+  "post_id": "20270103-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.5 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 5.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 3 pace 6.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 5.2 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 4.0 words/s is outside natural range"
+  ],
   "affiliate": {
     "product_id": "online_money",
     "url": "https://selar.com/8c0n588438",
     "match_type": "bridge",
-    "score": 0.4,
+    "score": 0.5,
     "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
   }
 }
