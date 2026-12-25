@@ -92,6 +92,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 Style: Kinetic,{font},84,&H00FFFFFF,&H0041B0F5,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,5,80,80,0,1
 Style: Overlay,{font},64,&H00FFFFFF,&H00FFFFFF,&HB4101418,&H00000000,-1,0,0,0,100,100,0,0,3,18,0,8,90,90,430,1
 Style: Pill,{font},50,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,3,22,0,8,70,70,150,1
+Style: Hook,{font},92,&H00101418,&H00101418,&H0041B0F5,&H00000000,-1,0,0,0,100,100,0,0,3,26,0,5,70,70,0,1
 Style: Num,{font},260,&H0041B0F5,&H0041B0F5,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,6,5,0,0,0,1
 
 [Events]
@@ -101,9 +102,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if fmt == "C":
         ev.append(f"Dialogue: 2,{_ass_time(0)},{_ass_time(total)},Pill,,0,0,0,,{_esc(payload['creative']['header_pill'])}")
     nums = {i["n"] for i in payload["creative"].get("countdown", [])}
-    for seg in timeline:
+    # First 3 seconds: the hook slams in big, dark-on-gold, centre screen, from frame 0
+    hook_txt = (payload.get("hook") or {}).get("text_overlay") or timeline[0]["on_screen_text"]
+    hook_end = min(3.0, total)
+    ev.append(f"Dialogue: 4,{_ass_time(0)},{_ass_time(hook_end)},Hook,,0,0,0,,"
+              f"{{\\pos(540,820)\\fscx118\\fscy118\\t(0,160,\\fscx100\\fscy100)\\fad(0,120)}}{_esc(hook_txt)}")
+    for k, seg in enumerate(timeline):
         s, e = seg["start"], seg["end"]
-        ev.append(f"Dialogue: 1,{_ass_time(s)},{_ass_time(e)},Overlay,,0,0,0,,{{\\fad(80,0)}}{_esc(seg['on_screen_text'])}")
+        if k == 0:
+            s = max(s, hook_end)  # the regular overlay waits until the hook card leaves
+            if s >= e:
+                s = e
+        if s < e:
+            ev.append(f"Dialogue: 1,{_ass_time(s)},{_ass_time(e)},Overlay,,0,0,0,,{{\\fad(80,0)}}{_esc(seg['on_screen_text'])}")
+        s = seg["start"]
         first = seg["on_screen_text"].split(".")[0].strip()
         if fmt == "C" and first.isdigit() and int(first) in nums:  # big countdown number slam
             ev.append(f"Dialogue: 3,{_ass_time(s)},{_ass_time(min(e, s + 1.2))},Num,,0,0,0,,"

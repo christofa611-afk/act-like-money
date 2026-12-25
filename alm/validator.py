@@ -191,6 +191,14 @@ def validate(payload: dict, recent_hooks: list[str] | None = None, cfg: dict | N
     generic = [k for k, v in me.items() if v.strip().lower() in {"yes", "true", "n/a", "original", "custom"}]
     r.check("meaningful_enhancement", not generic, f"meaningful_enhancement fields too generic: {generic}")
     hook = payload["hook"]["text_overlay"]
+    # ---- First-3-seconds hook quality (owner priority, 25 Dec 2026)
+    slow = re.compile(r"^\s*(hey|hi|hello|welcome|so[, ]|today (i|we)|in this (video|post)|let me|i want to|"
+                      r"have you ever wondered|here'?s a (quick )?tip)\b", re.I)
+    r.check("hook_fast_open", not slow.search(hook), f"hook opens slowly ('{hook[:40]}'): lead with the money moment")
+    r.check("hook_short", len(hook.split()) <= 12, f"hook is {len(hook.split())} words; keep it to 12 or fewer",
+            hard=False)
+    r.check("hook_concrete", bool(re.search(r"\d|\byou(r)?\b", hook, re.I)),
+            "hook should carry a number or speak to 'you'", hard=False)
     recent_hooks = recent_hooks or []
     if recent_hooks:
         sim = max(difflib.SequenceMatcher(None, hook.lower(), h.lower()).ratio() for h in recent_hooks)
