@@ -22,7 +22,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import PROMPTS, ROOT, SCHEMA_PATH, STATE, load_json, settings
+from . import PROMPTS, ROOT, SCHEMA_PATH, STATE, library, load_json, settings
 from .affiliate_matcher import apply as apply_affiliate
 from .llm import LLMError, chat_json
 from .validator import validate, validate_affiliate
@@ -252,7 +252,13 @@ def generate(fmt: str, day: date, research_brief: str = "", offline: Path | None
     log: list[str] = []
     payload = None
 
-    attempts = 1 if offline else cfg["llm"]["max_attempts_per_post"]
+    # Pre-written library first: no LLM call. The LLM only writes once the library has run out.
+    if not offline:
+        payload = library.pick(fmt, day, hooks, library.learned_weights())
+        if payload:
+            log.append(f"{payload['_source']}: PASS")
+
+    attempts = 0 if payload else 1 if offline else cfg["llm"]["max_attempts_per_post"]
     feedback = ""
     for i in range(attempts):
         try:
@@ -273,6 +279,11 @@ def generate(fmt: str, day: date, research_brief: str = "", offline: Path | None
         feedback = ("\n\nYOUR PREVIOUS JSON FAILED THESE CHECKS. Return a corrected full JSON object:\n- "
                     + "\n- ".join(rep.errors[:12]))
 
+    if payload is None and not offline:  # LLM unavailable: repeat an evergreen library post last used long ago
+        payload = library.pick_rerun(fmt, day, hooks)
+        if payload:
+            log.append(f"re-run of {payload['_source']}")
+
     if payload is None:
         payload = _fallback(fmt, meta, hooks, cfg)
         log.append("used fallback pool" if payload else "fallback pool exhausted")
@@ -286,6 +297,8 @@ def generate(fmt: str, day: date, research_brief: str = "", offline: Path | None
         payload["affiliate"] = None
     if commit:
         remember_hook(payload)
+        if payload.get("_library_id"):
+            library.mark_used(payload)
     return payload, log
 
 

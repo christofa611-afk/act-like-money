@@ -27,6 +27,7 @@ from . import ROOT, STATE, settings
 
 LIB = ROOT / "library"
 USED = STATE / "library_used.json"
+RERUN_AFTER = 180  # days before an evergreen post may repeat, once everything else is used
 LOOKAHEAD = 14
 CATS = {"pp": "paycheck_to_paycheck", "si": "single_income_budget", "li": "low_income_budgeting", "dp": "debt_payoff",
         "es": "emergency_savings", "so": "starting_over_40plus", "rc": "retirement_catchup_40plus",
@@ -277,15 +278,35 @@ def candidates(fmt: str, day: date, weights: dict | None = None) -> list[dict]:
     return fixed + ranked
 
 
-def pick(fmt: str, day: date, hooks: list[str], weights: dict | None = None) -> dict | None:
-    """Expand and validate the best library post for this day, or None when the library has nothing left."""
+def _first_valid(entries_: list[dict], day: date, hooks: list[str]) -> dict | None:
     from .validator import validate
-    for e in candidates(fmt, day, weights):
+    for e in entries_:
         payload, rep = validate(expand(e, day), hooks)
         if rep.ok:
             payload["_warnings"], payload["_source"], payload["_library_id"] = rep.warnings, f"library:{e['where']}", e["id"]
             return payload
     return None
+
+
+def pick(fmt: str, day: date, hooks: list[str], weights: dict | None = None) -> dict | None:
+    """Expand and validate the best library post for this day, or None when the library has nothing left."""
+    return _first_valid(candidates(fmt, day, weights), day, hooks)
+
+
+def pick_rerun(fmt: str, day: date, hooks: list[str]) -> dict | None:
+    """Oldest evergreen post not seen for RERUN_AFTER days, so the Page keeps posting after the library ends."""
+    used, cutoff = _used(), f"{day - timedelta(days=RERUN_AFTER):%Y%m%d}"
+    old = [e for e in entries() if e["format"] == fmt and not e["seasonal"] and used.get(e["id"], "9")[:8] <= cutoff]
+    return _first_valid(sorted(old, key=lambda e: used[e["id"]]), day, hooks)
+
+
+def learned_weights() -> dict:
+    """Category weights the analytics step learned from the Page's own results."""
+    f = STATE / "optimization.json"
+    try:
+        return json.loads(f.read_text()).get("category_weights", {}) if f.exists() else {}
+    except (ValueError, AttributeError):
+        return {}
 
 
 def check() -> list[str]:
