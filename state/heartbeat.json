@@ -1,7 +1,5 @@
 {
   "stage": "done",
-  "ts": "2026-12-24T16:27:27.286469+00:00",
-  "failures": [
-    "20261225-C: render failed: no clean 1080p+ footage for segment 3 ('streaming app icons')"
-  ]
+  "ts": "2026-12-25T10:05:39.707419+00:00",
+  "failures": []
 }

@@ -219,5 +219,15 @@
     "dueAt": "2026-12-25T17:15:00.000Z",
     "fb_object_id": "122104579875590631",
     "recovered_from_buffer": "6b2d0494a67e7d5caa8c5038"
+  },
+  {
+    "post_id": "20261225-C",
+    "fb_object_id": "122104587105590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "7 Money Traps for One Income Families",
+    "dueAt": "2026-12-26T00:30:00+00:00"
   }
 ]

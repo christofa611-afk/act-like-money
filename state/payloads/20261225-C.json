@@ -4,186 +4,216 @@
   "publish_date": "2026-12-25",
   "slot": "evening",
   "pain_point": {
-    "category": "rising_living_costs",
-    "audience_segment": "single‑income households in the UK struggling with every bill",
-    "statement": "My grocery bill just ate the whole paycheck and I still have the gas bill looming.",
-    "real_world_scenario": "You’re at the checkout on a Friday evening, the total rings at £78 after you’ve already paid £1,200 rent and £150 energy bill.",
+    "category": "low_income_budgeting",
+    "audience_segment": "Single‑income households struggling to make ends meet",
+    "statement": "£50 grocery bill just ate half your take‑home, leaving nothing for the next week.",
+    "real_world_scenario": "You open the fridge, see only a loaf of bread and a can of beans, and your phone buzzes with a £50 energy bill.",
     "region_focus": [
       "UK"
     ]
   },
   "solution": {
-    "summary": "Swap a few everyday habits to shave £30‑£50 off your monthly spend without feeling deprived.",
+    "summary": "Here’s how you can save £90 a month without cutting your lifestyle.",
     "steps": [
       {
-        "action": "Switch",
-        "detail": "Buy the supermarket’s own label instead of name‑brand products; you’ll save about £15 each month."
+        "action": "Plan meals with a list",
+        "detail": "Use a grocery list app and stick to it; this cuts impulsive buys."
       },
       {
-        "action": "Install",
-        "detail": "Add a programmable or smart thermostat and set heating lower when you’re out; saves roughly £10/month."
+        "action": "Switch to cheaper energy tariff",
+        "detail": "Check the energy comparison website and choose a lower rate."
       },
       {
-        "action": "Cancel",
-        "detail": "Review your streaming subscriptions; drop any you don’t use to keep £8 each month."
+        "action": "Make coffee at home",
+        "detail": "Buy a good kettle and ground beans; brew at home."
       },
       {
-        "action": "Download",
-        "detail": "Sign up for a cashback app like Quidco and claim offers on grocery purchases for about £7 extra back."
+        "action": "Use free bus days",
+        "detail": "Check your local transport authority for free bus days and plan routes."
       },
       {
-        "action": "Pack",
-        "detail": "Prepare your lunch at home instead of buying take‑away; you can save around £12 per month."
+        "action": "Buy generic brands",
+        "detail": "When shopping, opt for store brands; they’re often cheaper and same quality."
       }
     ],
     "realistic_math": {
       "currency": "GBP",
       "line_items": [
         {
-          "label": "Switch to store brands",
-          "amount": 15
+          "label": "Generic brands savings",
+          "amount": 30,
+          "highlight": false
         },
         {
-          "label": "Smart thermostat",
-          "amount": 10
+          "label": "Energy tariff savings",
+          "amount": 20,
+          "highlight": false
         },
         {
-          "label": "Cancel streaming",
-          "amount": 8
+          "label": "Home coffee savings",
+          "amount": 12,
+          "highlight": false
         },
         {
-          "label": "Cashback app",
-          "amount": 7
+          "label": "Free bus day savings",
+          "amount": 10,
+          "highlight": false
         },
         {
-          "label": "Pack lunch",
-          "amount": 12
+          "label": "Meal‑plan list savings",
+          "amount": 18,
+          "highlight": false
         }
       ],
-      "result_label": "Monthly Savings",
-      "result_amount": 52,
-      "assumptions": "Based on a net take‑home pay of £1,800 per month for a single earner in the UK; savings are average estimates."
+      "result_label": "Monthly savings",
+      "result_amount": 90,
+      "assumptions": "Monthly take‑home £1,200; current spend: groceries £300, energy £120, coffee £30, transport £80. Savings from each fix as listed."
     },
-    "timeframe": "Start these changes this week and see the £52 saved next payday.",
-    "educational_disclaimer": "I’m not a financial adviser; this is general education and you should consider your own situation before acting."
+    "timeframe": "This week",
+    "educational_disclaimer": "This is general financial education, not personalised advice."
   },
   "hook": {
-    "text_overlay": "5 Money Myths That Bleed Your Paycheck",
-    "open_loop_first_3s": "Number 1 is the hidden cost nobody on one income mentions.",
-    "pattern_interrupt_visual": "Quick zoom on a shocked face with a £ sign popping."
+    "text_overlay": "7 Money Traps for One Income Families",
+    "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
+    "pattern_interrupt_visual": "Number 1 pops up with a big red exclamation."
   },
   "creative": {
     "kind": "countdown_reel",
-    "header_pill": "5 Money Myths Keeping Single‑Income Families Broke in 2026",
+    "header_pill": "5 Money Traps Keeping Single‑Income Families Broke in 2026",
     "countdown": [
       {
         "n": 5,
-        "trap_or_myth": "Premium grocery brands",
-        "realistic_fix": "Switch to store brands – save £15"
+        "trap_or_myth": "Your supermarket basket is full of pricey brands",
+        "realistic_fix": "Switch to generic brands and save £30 a month"
       },
       {
         "n": 4,
-        "trap_or_myth": "Heating left on all day",
-        "realistic_fix": "Install a smart thermostat – save £10"
+        "trap_or_myth": "Your energy bill is higher than it should be",
+        "realistic_fix": "Switch to a cheaper tariff and save £20 a month"
       },
       {
         "n": 3,
-        "trap_or_myth": "Paying for unused streaming services",
-        "realistic_fix": "Cancel unused streaming – save £8"
+        "trap_or_myth": "You buy coffee at the shop every day",
+        "realistic_fix": "Make it at home and save £12 a month"
       },
       {
         "n": 2,
-        "trap_or_myth": "Missing out on cashback offers",
-        "realistic_fix": "Use a cashback app – save £7"
+        "trap_or_myth": "You use paid bus passes every month",
+        "realistic_fix": "Take advantage of free bus days and save £10 a month"
       },
       {
         "n": 1,
-        "trap_or_myth": "Buying take‑away every day",
-        "realistic_fix": "Pack lunch – save £12"
+        "trap_or_myth": "You shop without a list and overbuy",
+        "realistic_fix": "Plan meals with a list and save £18 a month"
       }
     ],
-    "end_payoff": "Pick one fix, try it this week, and save this for payday to watch your budget breathe easier.",
-    "target_duration_s": 26.5,
+    "end_payoff": "Save this for payday and tick off one fix per paycheck. Watch your budget breathe easier.",
+    "target_duration_s": 32.5,
     "segments": [
       {
         "t_start": 0.0,
         "t_end": 2.5,
-        "voiceover": "Number 5 is the hidden cost nobody on one income mentions.",
-        "on_screen_text": "5. Premium grocery brands",
-        "broll_query": "UK supermarket aisles"
+        "voiceover": "Number 1 is the one nobody on one income talks about.",
+        "on_screen_text": "Number 1",
+        "broll_query": "person looking at bills"
       },
       {
         "t_start": 2.5,
-        "t_end": 6.5,
-        "voiceover": "Buying name‑brand food can add £15 a month—switch to the store’s own label.",
-        "on_screen_text": "Switch to discount brands – save £15",
-        "broll_query": "discount grocery shelves"
+        "t_end": 7.5,
+        "voiceover": "5. Your supermarket basket is full of pricey brands. Switch to generic brands and save £30 a month.",
+        "on_screen_text": "5. Generic brands save £30",
+        "broll_query": "shopping at supermarket, generic products"
       },
       {
-        "t_start": 6.5,
-        "t_end": 10.5,
-        "voiceover": "Leaving heating on full blast? A programmable thermostat can cut £10 each month.",
-        "on_screen_text": "Install smart thermostat – save £10",
-        "broll_query": "thermostat setting"
+        "t_start": 7.5,
+        "t_end": 12.5,
+        "voiceover": "4. Your energy bill is higher than it should be. Switch to a cheaper tariff and save £20 a month.",
+        "on_screen_text": "4. Switch tariff save £20",
+        "broll_query": "energy bill, switching tariff online"
       },
       {
-        "t_start": 10.5,
-        "t_end": 14.5,
-        "voiceover": "Paying for streaming services you never watch? Drop them and keep £8.",
-        "on_screen_text": "Cancel unused streaming – save £8",
-        "broll_query": "streaming app icons"
+        "t_start": 12.5,
+        "t_end": 17.5,
+        "voiceover": "3. You buy coffee at the shop every day. Make it at home and save £12 a month.",
+        "on_screen_text": "3. Home coffee saves £12",
+        "broll_query": "making coffee at home"
       },
       {
-        "t_start": 14.5,
-        "t_end": 18.5,
-        "voiceover": "Use a cashback app on grocery trips and earn about £7 back.",
-        "on_screen_text": "Use cashback app – save £7",
-        "broll_query": "mobile phone cashback app"
-      },
-      {
-        "t_start": 18.5,
+        "t_start": 17.5,
         "t_end": 22.5,
-        "voiceover": "Skipping take‑away and packing lunch can put £12 back in your pocket.",
-        "on_screen_text": "Pack lunch – save £12",
-        "broll_query": "home packed lunch"
+        "voiceover": "2. You use paid bus passes every month. Take advantage of free bus days and save £10 a month.",
+        "on_screen_text": "2. Free bus days save £10",
+        "broll_query": "free bus day sign"
       },
       {
         "t_start": 22.5,
-        "t_end": 26.5,
-        "voiceover": "Pick one fix, try it this week, and save this for payday to watch your budget breathe easier.",
+        "t_end": 27.5,
+        "voiceover": "1. You shop without a list and overbuy. Plan meals with a list and save £18 a month.",
+        "on_screen_text": "1. Meal plan saves £18",
+        "broll_query": "grocery list on phone"
+      },
+      {
+        "t_start": 27.5,
+        "t_end": 32.5,
+        "voiceover": "Save this for payday and tick off one fix per paycheck. Watch your budget breathe easier.",
         "on_screen_text": "Save this for payday",
-        "broll_query": "happy person reviewing budget"
+        "broll_query": "person putting money into jar"
       }
     ]
   },
   "caption": {
-    "body": "Your £78 grocery bill just ate the whole paycheck after paying £1,200 rent and a £150 energy bill. Here are 5 myths that are secretly stealing your cash and simple swaps that can shave £52 off your monthly spend. 5️⃣ Switch to store brands – save £15. 4️⃣ Install a smart thermostat – save £10. 3️⃣ Cancel unused streaming – save £8. 2️⃣ Use a cashback app – save £7. 1️⃣ Pack your lunch – save £12. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these everyday costs feels hardest to cut for you?\n\nEducational example only, not financial advice.",
-    "discussion_prompt": "Which of these everyday costs feels hardest to cut for you?",
+    "body": "£50 grocery bill just ate half your take‑home, leaving nothing for the next week. Here’s how you can save £90 a month without cutting your lifestyle:\n- Switch to generic brands – save £30.\n- Change to a cheaper energy tariff – save £20.\n- Brew coffee at home – save £12.\n- Use free bus days – save £10.\n- Shop with a meal‑plan list – save £18.\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these fixes would you try first?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which of these fixes would you try first?",
     "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
   },
   "hashtags": [
-    "#CostOfLiving",
     "#SingleIncomeBudget",
-    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#CostOfLiving",
+    "#EmergencyFund",
     "#SaveMoneyOnGroceries"
   ],
   "seo": {
-    "primary_keyword": "rising living costs",
+    "primary_keyword": "low income budgeting",
     "secondary_keywords": [
-      "single income budget",
       "cost of living",
       "save money on groceries"
     ],
-    "alt_text": "Vertical reel showing five countdown items debunking money myths for UK single‑income households, with footage of grocery aisles, thermostat, streaming apps, cashback phone, packed lunch, ending with a payday reminder."
+    "alt_text": "A person holding a grocery bill and a calculator, thinking about saving money"
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 0.99,
+    "script_full": "Number 1 is the one nobody on one income talks about. 5. Your supermarket basket is full of pricey brands. Switch to generic brands and save £30 a month. 4. Your energy bill is higher than it should be. Switch to a cheaper tariff and save £20 a month. 3. You buy coffee at the shop every day. Make it at home and save £12 a month. 2. You use paid bus passes every month. Take advantage of free bus days and save £10 a month. 1. You shop without a list and overbuy. Plan meals with a list and save £18 a month. Save this for payday and tick off one fix per paycheck. Watch your budget breathe easier."
+  },
+  "broll": {
+    "queries": [
+      "person looking at bills",
+      "shopping at supermarket, generic products",
+      "energy bill, switching tariff online",
+      "making coffee at home",
+      "free bus day sign",
+      "grocery list on phone",
+      "person putting money into jar"
+    ],
+    "orientation": "portrait",
+    "avoid": [
+      "faces close-up",
+      "hands close-up",
+      "text",
+      "logos",
+      "watermark"
+    ]
   },
   "compliance": {
     "visual_type": "real_stock_broll",
     "voice_type": "synthetic_neutral_narration",
     "meaningful_enhancement": {
-      "original_framing": "Vertical portrait footage of everyday UK scenes",
-      "custom_math": "Shows £52 total monthly savings from five realistic fixes",
-      "dynamic_editing": "Fast cuts, on‑screen numbers counting down, kinetic captions",
-      "distinct_value": "Combines myth‑busting with immediate actionable savings"
+      "original_framing": "We broke down the most common budgeting mistakes and gave you a quick fix for each.",
+      "custom_math": "Savings = 30+20+12+10+18 = 90.",
+      "dynamic_editing": "Each fix is a quick action you can start this week.",
+      "distinct_value": "You’ll see a £90 monthly boost by making small changes."
     },
     "ai_label_required": true,
     "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
@@ -401,27 +431,27 @@
       },
       {
         "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
-        "pass": true,
-        "hard": false
-      },
-      {
-        "check": "pace_words_per_second",
         "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
         "hard": false
       },
       {
@@ -441,40 +471,15 @@
       }
     ]
   },
-  "voiceover": {
-    "engine": "edge-tts",
-    "voice": "en-GB-SoniaNeural",
-    "speed": 1.0,
-    "script_full": "Number 5 is the hidden cost nobody on one income mentions. Buying name‑brand food can add £15 a month—switch to the store’s own label. Leaving heating on full blast? A programmable thermostat can cut £10 each month. Paying for streaming services you never watch? Drop them and keep £8. Use a cashback app on grocery trips and earn about £7 back. Skipping take‑away and packing lunch can put £12 back in your pocket. Pick one fix, try it this week, and save this for payday to watch your budget breathe easier."
-  },
-  "broll": {
-    "queries": [
-      "UK supermarket aisles",
-      "discount grocery shelves",
-      "thermostat setting",
-      "streaming app icons",
-      "mobile phone cashback app",
-      "home packed lunch",
-      "happy person reviewing budget"
-    ],
-    "orientation": "portrait",
-    "avoid": [
-      "faces close-up",
-      "hands close-up",
-      "text",
-      "logos",
-      "watermark"
-    ]
-  },
   "post_id": "20261225-C",
   "_warnings": [
-    "[pace_words_per_second] segment 6 pace 4.5 words/s is outside natural range"
+    "[pace_words_per_second] segment 2 pace 4.0 words/s is outside natural range"
   ],
   "affiliate": {
     "product_id": "online_money",
     "url": "https://selar.com/8c0n588438",
     "match_type": "bridge",
-    "score": 0.45,
+    "score": 0.5,
     "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
   }
 }

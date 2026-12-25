@@ -1,22 +1,22 @@
 {
   "category_weights": {
-    "low_income_budgeting": 0.86,
-    "paycheck_to_paycheck": 1.096,
-    "retirement_catchup_40plus": 1.288,
-    "debt_payoff": 0.897,
-    "rising_living_costs": 1.575,
-    "emergency_savings": 0.54
+    "low_income_budgeting": 0.743,
+    "paycheck_to_paycheck": 1.001,
+    "retirement_catchup_40plus": 1.27,
+    "debt_payoff": 0.923,
+    "rising_living_costs": 1.667,
+    "emergency_savings": 0.734
   },
   "best_slots": {
-    "A:morning": 17
+    "A:morning": 24
   },
   "notes": [
-    "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Only $900 left for retirement after bills? Here\u2019s how to lock it down.', 'Can you squeeze $50 out of a $2,200 paycheck?'",
-    "Weakest hooks lately (avoid this style): 'Got hit with a $1,200 rental repair bill?', 'Can you still save $290 when your bill hits $180?', '\u00a3150 credit\u2011card bill just ate your paycheck \u2013 how to free \u00a3110?'",
-    "Format A: avg 17 views, engagement rate 5.0% over 7 posts",
+    "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Only $900 left for retirement after bills? Here\u2019s how to lock it down.', 'Can you still save $290 when your bill hits $180?'",
+    "Weakest hooks lately (avoid this style): 'Got hit with a $1,200 rental repair bill?', 'Rent due, bill arrives\u2014how to still save?', 'Can you squeeze $50 out of a $2,200 paycheck?'",
+    "Format A: avg 24 views, engagement rate 14.2% over 7 posts",
     "DOUBLE DOWN: 'rising living costs' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
   ],
-  "daily_view_avg": 17,
+  "daily_view_avg": 24,
   "page_seo_suggestion": {
     "bio": "Real money fixes for one-income households, paycheck-to-paycheck budgets and starting over after 40. Education, not financial advice.",
     "keywords": [

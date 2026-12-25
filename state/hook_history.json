@@ -154,5 +154,11 @@
     "format": "C",
     "hook": "5 Money Myths That Bleed Your Paycheck",
     "category": "rising_living_costs"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "C",
+    "hook": "7 Money Traps for One Income Families",
+    "category": "low_income_budgeting"
   }
 ]
