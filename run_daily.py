@@ -71,6 +71,7 @@ def render_and_queue(payload: dict, tmp: Path, dry: bool, stub: bool) -> dict:
                 _write(PUBLISHED, pub[-1000:])
             except Exception as exc:  # noqa: BLE001 - fall back to a Buffer draft
                 item["graph_error"] = str(exc)[:300]
+                print(f"[{payload['post_id']}] Facebook refused the Reel, parked as Buffer draft: {item['graph_error']}", flush=True)
                 from alm.buffer_client import queue_post
                 item["queue"] = queue_post(payload, media)
         else:
