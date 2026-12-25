@@ -36,3 +36,12 @@ With `META_PAGE_TOKEN` set (see docs/META_SETUP.md):
 - **Pinning** that comment is the one step left for you. Meta has no public API to pin comments.
 
 Without the token, the Reels land in Buffer as drafts and the Quality Gate lists the manual steps.
+
+## Content library (posts without an LLM)
+
+`library/YYYY-MM.txt` holds pre-written posts, one per line: 1 card + 2 Reels a day from 27 Dec 2026 to 31 Dec 2027.
+The daily run uses them first. Order of fallback: library, then the LLM, then the oldest library posts again, then `examples/`.
+
+- Posts that name a holiday, month or season (or start with `!`) stay on their planned day. The rest can move up to 14 days earlier, or 5 later, so categories that earn more views run sooner.
+- `state/library_used.json` records what has been posted, so nothing repeats.
+- To edit or add posts, change the text file and run `python -m alm.library`. It checks every line against the same rules as a live post.

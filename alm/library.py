@@ -29,6 +29,11 @@ LIB = ROOT / "library"
 USED = STATE / "library_used.json"
 RERUN_AFTER = 180  # days before an evergreen post may repeat, once everything else is used
 LOOKAHEAD = 14
+OVERDUE = 5  # an evergreen post never slips more than this many days, whatever its category weight
+# Posts that name a date or holiday keep their planned day instead of being moved by the weights.
+SEASONAL = re.compile(r"\b(january|february|april|june|july|august|september|october|november|december|christmas|xmas|santa|"
+                      r"halloween|costumes?|pumpkins?|thanksgiving|turkey|easter|black friday|cyber monday|new year|holidays?|"
+                      r"valentine\w*|mother's day|father's day|back[- ]to[- ]school|summer|winter|autumn|snow)\b", re.I)
 CATS = {"pp": "paycheck_to_paycheck", "si": "single_income_budget", "li": "low_income_budgeting", "dp": "debt_payoff",
         "es": "emergency_savings", "so": "starting_over_40plus", "rc": "retirement_catchup_40plus",
         "lc": "rising_living_costs", "hc": "housing_costs", "sp": "single_parent_costs", "cs": "credit_score_repair",
@@ -68,7 +73,7 @@ def _parse_line(line: str, where: str) -> dict:
     fields = [f.strip() for f in m[6].split("|")]
     if len(fields[-1].split()) == 4 and fields[-1].endswith("?"):
         fields[-1] = fields[-1][:-1] + ", honestly?"  # the gate wants at least five words
-    return {"id": f"{zlib.crc32((m[3] + fields[0]).encode()):08x}", "seasonal": bool(m[1]), "pin": m[2], "format": m[3],
+    return {"id": f"{zlib.crc32((m[3] + fields[0]).encode()):08x}", "seasonal": bool(m[1]) or bool(SEASONAL.search(line)), "pin": m[2], "format": m[3],
             "cat": m[4], "region": m[5], "fields": fields, "where": where}
 
 
@@ -279,7 +284,9 @@ def candidates(fmt: str, day: date, weights: dict | None = None) -> list[dict]:
         i, e = x
         return w.get(CATS[e["cat"]], 1.0) - 0.03 * i - (0.5 if e["cat"] in last2 else 0)
     ranked = [e for _, e in sorted(enumerate(sorted(pool, key=lambda e: e["date"])), key=score, reverse=True)]
-    return fixed + ranked
+    late = (day - timedelta(days=OVERDUE)).isoformat()
+    overdue = [e for e in ranked if e["date"] <= late]
+    return fixed + sorted(overdue, key=lambda e: e["date"]) + [e for e in ranked if e["date"] > late]
 
 
 def _first_valid(entries_: list[dict], day: date, hooks: list[str]) -> dict | None:
