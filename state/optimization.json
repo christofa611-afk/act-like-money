@@ -1,17 +1,16 @@
 {
   "category_weights": {
-    "low_income_budgeting": 0.598,
-    "paycheck_to_paycheck": 0.911,
-    "retirement_catchup_40plus": 1.332,
-    "debt_payoff": 0.747,
-    "rising_living_costs": 1.946,
-    "emergency_savings": 1.118
+    "low_income_budgeting": 0.58,
+    "paycheck_to_paycheck": 0.904,
+    "retirement_catchup_40plus": 1.353,
+    "debt_payoff": 0.691,
+    "rising_living_costs": 2.008,
+    "emergency_savings": 1.19
   },
   "best_slots": {
     "A:morning": 21
   },
   "notes": [
-    "REACH BELOW TARGET (19 of 25,000 views in 28 days): open with the most scroll-stopping, specific money moment in the first 1.5 s, use a number in the hook, keep reels under 35 s, and favour the best-performing topic above.",
     "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Only $900 left for retirement after bills? Here\u2019s how to lock it down.', 'Can you still save $290 when your bill hits $180?'",
     "Weakest hooks lately (avoid this style): 'How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock', 'Got hit with a $1,200 rental repair bill?', 'Rent due, bill arrives\u2014how to still save?'",
     "Format A: avg 21 views, engagement rate 12.4% over 8 posts",
