@@ -55,8 +55,7 @@ SYM = {"USD": "$", "CAD": "$", "AUD": "$", "NZD": "$", "SGD": "$", "GBP": "\u00a
 VOICES = {"US": ["en-US-AvaMultilingualNeural", "en-US-AndrewMultilingualNeural"], "UK": ["en-GB-SoniaNeural"],
           "IE": ["en-GB-SoniaNeural"], "AU": ["en-AU-NatashaNeural"], "NZ": ["en-AU-NatashaNeural"]}
 NUM = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven"]
-OPENERS = ["{n} of these. Number one matters most.", "{n} things, counting down.", "Quick list. {n} of them.", "{n} to check this week.",
-           "Grab a pen. {n} quick ones.", "{n} of these. You'll know one.", "Got a minute? {n} things."]
+TEASERS = ["Stay for number one.", "Counting down.", "Number one's the big one.", ""]
 DISCLAIMER = "Educational example only, not financial advice."
 CALLOUT = "Full step-by-step toolkit linked in the first comment below."  # affiliate matcher swaps this for the honest version
 
@@ -207,11 +206,14 @@ def _reel(e: dict, day: date) -> dict:
         n, pain = len(items), f[1]
         payoff = ["Save this for payday and do one a week.", "Save this for payday. Start with whichever one is easiest.",
                   "Save this for payday and tick off just one.", "Save this for payday, then come back for the next one."][int(e["id"], 16) % 4]
-        segs = [(OPENERS[int(e["id"], 16) % len(OPENERS)].format(n=NUM[n]), hook, items[0][2]), (pain, "#1 matters most", items[-1][2])]
+        # First 3 seconds: a specific line that names the viewer's problem, then the title.
+        tease = TEASERS[int(e["id"], 16) % len(TEASERS)]
+        title = hook if hook[-1] in ".?!" else hook + "."
+        segs = [(pain, pain, items[0][2]), (f"{title} {tease}".strip(), "Counting down to #1", items[-1][2])]
         segs += [(f"{NUM[n - i]}. {t}. {fix}", f"{n - i}. {t}", br) for i, (t, fix, br) in enumerate(items)]
         segs.append((payoff, "Save this for payday", "notebook coffee kitchen table"))
         fixes = [fix for _, fix, _ in items]
-        body = f"{hook}\n\n{pain}\n\n" + "\n".join(f"{n - i}. {t}. {fix}" for i, (t, fix, _) in enumerate(items)) + f"\n\n{payoff}"
+        body = f"{pain}\n\n{hook}\n\n" + "\n".join(f"{n - i}. {t}. {fix}" for i, (t, fix, _) in enumerate(items)) + f"\n\n{payoff}"
         creative = {"kind": "countdown_reel", "header_pill": hook,
                     "countdown": [{"n": n - i, "trap_or_myth": t, "realistic_fix": _cut(fix, 140)} for i, (t, fix, _) in enumerate(items)]}
     t, out = 0.0, []
