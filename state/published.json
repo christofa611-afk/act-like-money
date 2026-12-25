@@ -211,12 +211,13 @@
   },
   {
     "post_id": "20261225-B",
-    "buffer_id": "6b2d0494a67e7d5caa8c5038",
-    "status": "draft",
+    "status": "scheduled",
     "format": "B",
     "category": "single_income_budget",
     "slot": "midday",
     "hook": "\u20ac150 grocery bill ate my paycheck \u2013 where\u2019s the spare \u20ac50?",
-    "dueAt": "2026-12-25T17:15:00.000Z"
+    "dueAt": "2026-12-25T17:15:00.000Z",
+    "fb_object_id": "122104579875590631",
+    "recovered_from_buffer": "6b2d0494a67e7d5caa8c5038"
   }
 ]
