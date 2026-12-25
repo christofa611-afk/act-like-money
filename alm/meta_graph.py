@@ -66,6 +66,13 @@ def _tok() -> str:
     try:
         r = requests.get(f"{GRAPH}/{VERSION}/{page_id()}", params={"fields": "access_token", "access_token": t}, timeout=30)
         pt = r.json().get("access_token") if r.ok else None
+        if not pt:  # second route: the Pages this user manages
+            acc = requests.get(f"{GRAPH}/{VERSION}/me/accounts", params={"fields": "id,name,access_token,tasks",
+                                                                          "limit": 100, "access_token": t}, timeout=30).json()
+            pages = acc.get("data", [])
+            print("meta_graph: /me/accounts lists", [(p_.get("id"), p_.get("name"), p_.get("tasks")) for p_ in pages]
+                  or acc.get("error", {}).get("message", "no pages"))
+            pt = next((p_.get("access_token") for p_ in pages if p_.get("id") == page_id()), None)
         if pt:
             if os.environ.get("GITHUB_ACTIONS"):
                 print(f"::add-mask::{pt}", flush=True)  # keep the derived Page token out of public logs
@@ -85,6 +92,12 @@ def _tok() -> str:
 
 def page_id() -> str:
     return os.environ.get("META_PAGE_ID") or DEFAULT_PAGE_ID
+
+
+def full_id(object_id: str) -> str:
+    """Graph needs '{page-id}_{post-id}' for Page posts; a bare id hits the retired 'statuses' API (#12)."""
+    oid = str(object_id)
+    return oid if "_" in oid else f"{page_id()}_{oid}"
 
 
 def _post(path: str, data: dict, timeout: int = 60) -> dict:

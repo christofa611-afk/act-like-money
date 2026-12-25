@@ -79,7 +79,7 @@ def run() -> dict:
                     it["attempts"] -= 1
                     continue
                 it["fb_object_id"] = link.rstrip("/").split("/")[-1]
-            oid = it["fb_object_id"]
+            oid = meta_graph.full_id(it["fb_object_id"])
             errs = []
             if not it["labelled"]:
                 try:
