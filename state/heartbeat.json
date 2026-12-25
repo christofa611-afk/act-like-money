@@ -1,5 +1,12 @@
 {
   "stage": "done",
-  "ts": "2026-12-25T11:53:10.476493+00:00",
-  "failures": []
+  "ts": "2026-12-25T13:37:54.157951+00:00",
+  "failures": [
+    "20261227-B: render failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md",
+    "20261229-B: render failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md",
+    "20270101-C: render failed: no clean 1080p+ footage for segment 0 ('notebook pen lamp')",
+    "20270102-B: render failed: no clean 1080p+ footage for segment 0 ('laptop bills kitchen')",
+    "20270103-C: render failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md",
+    "20270104-C: render failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md"
+  ]
 }

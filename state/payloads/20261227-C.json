@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-27",
+  "slot": "evening",
+  "post_id": "20261227-C",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "People paying down cards and loans",
+    "statement": "You've got four days. Do these first.",
+    "real_world_scenario": "You've got four days. Do these first. Payday and bill pressure: Check the return dates tonight. Many windows close in early January.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You've got four days. Do these first.",
+    "open_loop_first_3s": "5 Money Jobs to Finish Before January 1",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which one have you been putting off?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You've got four days. Do these first.\n\n5 Money Jobs to Finish Before January 1\n\n5. Unused gift returns. Check the return dates tonight. Many windows close in early January.\n4. Holiday sign-ups. Cancel any free trial you started for shipping or a show.\n3. Old gift cards. Gather them up and use them on groceries or gas.\n2. January due dates. Write every bill and its date on one page.\n1. The holiday balance. Pick a payoff month and set the automatic payment now.\n\nSave this for payday and do one a week.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich one have you been putting off?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#GetOutOfDebt",
+    "#DebtFreeJourney",
+    "#DebtPayoff"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff",
+    "secondary_keywords": [
+      "debt free journey",
+      "debt payoff",
+      "get out of debt"
+    ],
+    "alt_text": "Vertical Reel: 5 Money Jobs to Finish Before January 1. You've got four days. Do these first."
+  },
+  "solution": {
+    "summary": "Check the return dates tonight. Many windows close in early January.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Check the return dates tonight. Many windows close in early January."
+      },
+      {
+        "action": "Do this",
+        "detail": "Cancel any free trial you started for shipping or a show."
+      },
+      {
+        "action": "Do this",
+        "detail": "Gather them up and use them on groceries or gas."
+      },
+      {
+        "action": "Do this",
+        "detail": "Write every bill and its date on one page."
+      },
+      {
+        "action": "Do this",
+        "detail": "Pick a payoff month and set the automatic payment now."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Money Jobs to Finish Before January 1",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Unused gift returns",
+        "realistic_fix": "Check the return dates tonight. Many windows close in early January."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Holiday sign-ups",
+        "realistic_fix": "Cancel any free trial you started for shipping or a show."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Old gift cards",
+        "realistic_fix": "Gather them up and use them on groceries or gas."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "January due dates",
+        "realistic_fix": "Write every bill and its date on one page."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "The holiday balance",
+        "realistic_fix": "Pick a payoff month and set the automatic payment now."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You've got four days. Do these first.",
+        "on_screen_text": "You've got four days. Do these first.",
+        "broll_query": "gift boxes table"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.3,
+        "voiceover": "5 Money Jobs to Finish Before January 1. Stay for number one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "phone banking lamp"
+      },
+      {
+        "t_start": 7.3,
+        "t_end": 13.3,
+        "voiceover": "Five. Unused gift returns. Check the return dates tonight. Many windows close in early January.",
+        "on_screen_text": "5. Unused gift returns",
+        "broll_query": "gift boxes table"
+      },
+      {
+        "t_start": 13.3,
+        "t_end": 18.9,
+        "voiceover": "Four. Holiday sign-ups. Cancel any free trial you started for shipping or a show.",
+        "on_screen_text": "4. Holiday sign-ups",
+        "broll_query": "laptop sofa evening"
+      },
+      {
+        "t_start": 18.9,
+        "t_end": 24.5,
+        "voiceover": "Three. Old gift cards. Gather them up and use them on groceries or gas.",
+        "on_screen_text": "3. Old gift cards",
+        "broll_query": "wallet cards kitchen"
+      },
+      {
+        "t_start": 24.5,
+        "t_end": 29.7,
+        "voiceover": "Two. January due dates. Write every bill and its date on one page.",
+        "on_screen_text": "2. January due dates",
+        "broll_query": "calendar pen kitchen"
+      },
+      {
+        "t_start": 29.7,
+        "t_end": 35.3,
+        "voiceover": "One. The holiday balance. Pick a payoff month and set the automatic payment now.",
+        "on_screen_text": "1. The holiday balance",
+        "broll_query": "phone banking lamp"
+      },
+      {
+        "t_start": 35.3,
+        "t_end": 38.9,
+        "voiceover": "Save this for payday and do one a week.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 38.9,
+    "end_payoff": "Save this for payday and do one a week."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "You've got four days. Do these first. 5 Money Jobs to Finish Before January 1. Stay for number one. Five. Unused gift returns. Check the return dates tonight. Many windows close in early January. Four. Holiday sign-ups. Cancel any free trial you started for shipping or a show. Three. Old gift cards. Gather them up and use them on groceries or gas. Two. January due dates. Write every bill and its date on one page. One. The holiday balance. Pick a payoff month and set the automatic payment now. Save this for payday and do one a week."
+  },
+  "broll": {
+    "queries": [
+      "gift boxes table",
+      "phone banking lamp",
+      "laptop sofa evening",
+      "wallet cards kitchen",
+      "calendar pen kitchen",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people paying down cards and loans",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Check the return dates tonight. Many windows close in early January."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:12",
+  "_library_id": "a1ba915c",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

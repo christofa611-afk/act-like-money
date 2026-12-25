@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-04",
+  "slot": "evening",
+  "post_id": "20270104-C",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Households running on one income",
+    "statement": "You're not fighting about the pizza.",
+    "real_world_scenario": "You're not fighting about the pizza. Payday and bill pressure: Swap who pays the bills for one month.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You're not fighting about the pizza.",
+    "open_loop_first_3s": "5 Rules for Living on One Income Without Fighting",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's your rule for big purchases?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You're not fighting about the pizza.\n\n5 Rules for Living on One Income Without Fighting\n\n5. One person knows everything. Swap who pays the bills for one month.\n4. Surprise purchases. Agree a number you'll both text about first.\n3. Talking when you're tired. Pick Saturday morning, not Tuesday night.\n2. No personal money. Even $10 each, no questions asked.\n1. Earner versus spender. Call it our income, because it is.\n\nSave this for payday, then come back for the next one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's your rule for big purchases?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#FamilyBudget",
+    "#SingleIncome",
+    "#OneIncomeFamily"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "single income",
+      "one income family",
+      "family budget"
+    ],
+    "alt_text": "Vertical Reel: 5 Rules for Living on One Income Without Fighting. You're not fighting about the pizza."
+  },
+  "solution": {
+    "summary": "Swap who pays the bills for one month.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Swap who pays the bills for one month."
+      },
+      {
+        "action": "Do this",
+        "detail": "Agree a number you'll both text about first."
+      },
+      {
+        "action": "Do this",
+        "detail": "Pick Saturday morning, not Tuesday night."
+      },
+      {
+        "action": "Do this",
+        "detail": "Even $10 each, no questions asked."
+      },
+      {
+        "action": "Do this",
+        "detail": "Call it our income, because it is."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 10.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 10.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 20.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Rules for Living on One Income Without Fighting",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "One person knows everything",
+        "realistic_fix": "Swap who pays the bills for one month."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Surprise purchases",
+        "realistic_fix": "Agree a number you'll both text about first."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Talking when you're tired",
+        "realistic_fix": "Pick Saturday morning, not Tuesday night."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "No personal money",
+        "realistic_fix": "Even $10 each, no questions asked."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Earner versus spender",
+        "realistic_fix": "Call it our income, because it is."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You're not fighting about the pizza.",
+        "on_screen_text": "You're not fighting about the pizza.",
+        "broll_query": "couple laptop kitchen"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.1,
+        "voiceover": "5 Rules for Living on One Income Without Fighting.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "family kitchen evening"
+      },
+      {
+        "t_start": 6.1,
+        "t_end": 11.3,
+        "voiceover": "Five. One person knows everything. Swap who pays the bills for one month.",
+        "on_screen_text": "5. One person knows everything",
+        "broll_query": "couple laptop kitchen"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 15.7,
+        "voiceover": "Four. Surprise purchases. Agree a number you'll both text about first.",
+        "on_screen_text": "4. Surprise purchases",
+        "broll_query": "phone text sofa"
+      },
+      {
+        "t_start": 15.7,
+        "t_end": 20.1,
+        "voiceover": "Three. Talking when you're tired. Pick Saturday morning, not Tuesday night.",
+        "on_screen_text": "3. Talking when you're tired",
+        "broll_query": "coffee table morning"
+      },
+      {
+        "t_start": 20.1,
+        "t_end": 24.1,
+        "voiceover": "Two. No personal money. Even $10 each, no questions asked.",
+        "on_screen_text": "2. No personal money",
+        "broll_query": "cash wallet table"
+      },
+      {
+        "t_start": 24.1,
+        "t_end": 28.5,
+        "voiceover": "One. Earner versus spender. Call it our income, because it is.",
+        "on_screen_text": "1. Earner versus spender",
+        "broll_query": "family kitchen evening"
+      },
+      {
+        "t_start": 28.5,
+        "t_end": 32.9,
+        "voiceover": "Save this for payday, then come back for the next one.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 32.9,
+    "end_payoff": "Save this for payday, then come back for the next one."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "You're not fighting about the pizza. 5 Rules for Living on One Income Without Fighting. Five. One person knows everything. Swap who pays the bills for one month. Four. Surprise purchases. Agree a number you'll both text about first. Three. Talking when you're tired. Pick Saturday morning, not Tuesday night. Two. No personal money. Even $10 each, no questions asked. One. Earner versus spender. Call it our income, because it is. Save this for payday, then come back for the next one."
+  },
+  "broll": {
+    "queries": [
+      "couple laptop kitchen",
+      "family kitchen evening",
+      "phone text sofa",
+      "coffee table morning",
+      "cash wallet table",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households running on one income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Swap who pays the bills for one month."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:65",
+  "_library_id": "f84eba27",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

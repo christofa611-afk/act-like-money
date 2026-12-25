@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-27",
+  "slot": "midday",
+  "post_id": "20261227-B",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "People paying down cards and loans",
+    "statement": "The statement hasn't arrived yet, but you already know it's bad.",
+    "real_world_scenario": "The statement hasn't arrived yet, but you already know it's bad. Payday and bill pressure: So open the app tonight and write down one number: the full balance.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "December cost you $900. January knows.",
+    "open_loop_first_3s": "The statement hasn't arrived yet, but you already know it's bad.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "How long does it usually take you to pay off the holidays?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "December cost you $900. January knows.\n\nThe statement hasn't arrived yet, but you already know it's bad. So open the app tonight and write down one number: the full balance.\n\nDivide it by six. Nine hundred dollars is a hundred and fifty a month. Set that as an automatic payment for the day after payday. By summer, last Christmas is actually over.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nHow long does it usually take you to pay off the holidays?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#DebtPayoff",
+    "#GetOutOfDebt",
+    "#DebtFreeJourney"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff",
+    "secondary_keywords": [
+      "debt free journey",
+      "debt payoff",
+      "get out of debt"
+    ],
+    "alt_text": "Vertical Reel: December cost you $900. January knows.. The statement hasn't arrived yet, but you already know it's bad."
+  },
+  "solution": {
+    "summary": "So open the app tonight and write down one number: the full balance.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "So open the app tonight and write down one number: the full balance."
+      },
+      {
+        "action": "Do this",
+        "detail": "Divide it by six. Nine hundred dollars is a hundred and fifty a month."
+      },
+      {
+        "action": "Do this",
+        "detail": "Set that as an automatic payment for the day after payday."
+      },
+      {
+        "action": "Do this",
+        "detail": "By summer, last Christmas is actually over."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 900.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 900.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 1800.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "December cost you $900. January knows.",
+        "on_screen_text": "December cost you $900. January knows.",
+        "broll_query": "credit card kitchen table evening"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.9,
+        "voiceover": "The statement hasn't arrived yet, but you already know it's bad.",
+        "on_screen_text": "You already know",
+        "broll_query": "credit card kitchen table evening"
+      },
+      {
+        "t_start": 6.9,
+        "t_end": 12.1,
+        "voiceover": "So open the app tonight and write down one number: the full balance.",
+        "on_screen_text": "Write the balance down",
+        "broll_query": "notebook pen lamp desk"
+      },
+      {
+        "t_start": 12.1,
+        "t_end": 17.7,
+        "voiceover": "Divide it by six. Nine hundred dollars is a hundred and fifty a month.",
+        "on_screen_text": "$900 = $150 x 6",
+        "broll_query": "calculator bills table"
+      },
+      {
+        "t_start": 17.7,
+        "t_end": 22.1,
+        "voiceover": "Set that as an automatic payment for the day after payday.",
+        "on_screen_text": "Automate the day after payday",
+        "broll_query": "phone table morning light"
+      },
+      {
+        "t_start": 22.1,
+        "t_end": 24.9,
+        "voiceover": "By summer, last Christmas is actually over.",
+        "on_screen_text": "Done by summer",
+        "broll_query": "sunny street morning walk"
+      }
+    ],
+    "target_duration_s": 24.9,
+    "end_payoff": "By summer, last Christmas is actually over."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "December cost you $900. January knows. The statement hasn't arrived yet, but you already know it's bad. So open the app tonight and write down one number: the full balance. Divide it by six. Nine hundred dollars is a hundred and fifty a month. Set that as an automatic payment for the day after payday. By summer, last Christmas is actually over."
+  },
+  "broll": {
+    "queries": [
+      "credit card kitchen table evening",
+      "notebook pen lamp desk",
+      "calculator bills table",
+      "phone table morning light",
+      "sunny street morning walk"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people paying down cards and loans",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: So open the app tonight and write down one number: the full balance."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:7",
+  "_library_id": "b656814b",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

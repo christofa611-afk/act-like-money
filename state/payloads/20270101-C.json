@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-01",
+  "slot": "evening",
+  "post_id": "20270101-C",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "People paying down cards and loans",
+    "statement": "Your card just had its best Christmas ever.",
+    "real_world_scenario": "Your card just had its best Christmas ever. Payday and bill pressure: Write every balance and rate on one page.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Your card just had its best Christmas ever.",
+    "open_loop_first_3s": "5 Things to Do If You Want 2027 to Be Your Payoff Year",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's the first number you'd write down?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Your card just had its best Christmas ever.\n\n5 Things to Do If You Want 2027 to Be Your Payoff Year\n\n5. Guessing the total. Write every balance and rate on one page.\n4. Paying random amounts. Pick one fixed number for the smallest or priciest debt.\n3. New charges. Take the card out of your phone wallet and shopping apps.\n2. Going it alone. Tell one person the total. Secrets are heavy.\n1. No finish date. Divide the balance by your payment and circle the month.\n\nSave this for payday, then come back for the next one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's the first number you'd write down?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#DebtFreeJourney",
+    "#DebtPayoff",
+    "#GetOutOfDebt"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff",
+    "secondary_keywords": [
+      "debt free journey",
+      "debt payoff",
+      "get out of debt"
+    ],
+    "alt_text": "Vertical Reel: 5 Things to Do If You Want 2027 to Be Your Payoff Year. Your card just had its best Christmas ever."
+  },
+  "solution": {
+    "summary": "Write every balance and rate on one page.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Write every balance and rate on one page."
+      },
+      {
+        "action": "Do this",
+        "detail": "Pick one fixed number for the smallest or priciest debt."
+      },
+      {
+        "action": "Do this",
+        "detail": "Take the card out of your phone wallet and shopping apps."
+      },
+      {
+        "action": "Do this",
+        "detail": "Tell one person the total. Secrets are heavy."
+      },
+      {
+        "action": "Do this",
+        "detail": "Divide the balance by your payment and circle the month."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Things to Do If You Want 2027 to Be Your Payoff Year",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Guessing the total",
+        "realistic_fix": "Write every balance and rate on one page."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Paying random amounts",
+        "realistic_fix": "Pick one fixed number for the smallest or priciest debt."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "New charges",
+        "realistic_fix": "Take the card out of your phone wallet and shopping apps."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Going it alone",
+        "realistic_fix": "Tell one person the total. Secrets are heavy."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "No finish date",
+        "realistic_fix": "Divide the balance by your payment and circle the month."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Your card just had its best Christmas ever.",
+        "on_screen_text": "Your card just had its best Christmas ever.",
+        "broll_query": "notebook pen lamp"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.7,
+        "voiceover": "5 Things to Do If You Want 2027 to Be Your Payoff Year.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "calendar pen circle"
+      },
+      {
+        "t_start": 7.7,
+        "t_end": 12.5,
+        "voiceover": "Five. Guessing the total. Write every balance and rate on one page.",
+        "on_screen_text": "5. Guessing the total",
+        "broll_query": "notebook pen lamp"
+      },
+      {
+        "t_start": 12.5,
+        "t_end": 18.1,
+        "voiceover": "Four. Paying random amounts. Pick one fixed number for the smallest or priciest debt.",
+        "on_screen_text": "4. Paying random amounts",
+        "broll_query": "calculator bills desk"
+      },
+      {
+        "t_start": 18.1,
+        "t_end": 23.7,
+        "voiceover": "Three. New charges. Take the card out of your phone wallet and shopping apps.",
+        "on_screen_text": "3. New charges",
+        "broll_query": "phone wallet table"
+      },
+      {
+        "t_start": 23.7,
+        "t_end": 28.5,
+        "voiceover": "Two. Going it alone. Tell one person the total. Secrets are heavy.",
+        "on_screen_text": "2. Going it alone",
+        "broll_query": "two people coffee kitchen"
+      },
+      {
+        "t_start": 28.5,
+        "t_end": 34.1,
+        "voiceover": "One. No finish date. Divide the balance by your payment and circle the month.",
+        "on_screen_text": "1. No finish date",
+        "broll_query": "calendar pen circle"
+      },
+      {
+        "t_start": 34.1,
+        "t_end": 38.5,
+        "voiceover": "Save this for payday, then come back for the next one.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 38.5,
+    "end_payoff": "Save this for payday, then come back for the next one."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Your card just had its best Christmas ever. 5 Things to Do If You Want 2027 to Be Your Payoff Year. Five. Guessing the total. Write every balance and rate on one page. Four. Paying random amounts. Pick one fixed number for the smallest or priciest debt. Three. New charges. Take the card out of your phone wallet and shopping apps. Two. Going it alone. Tell one person the total. Secrets are heavy. One. No finish date. Divide the balance by your payment and circle the month. Save this for payday, then come back for the next one."
+  },
+  "broll": {
+    "queries": [
+      "notebook pen lamp",
+      "calendar pen circle",
+      "calculator bills desk",
+      "phone wallet table",
+      "two people coffee kitchen",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people paying down cards and loans",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Write every balance and rate on one page."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:61",
+  "_library_id": "7deed8f3",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

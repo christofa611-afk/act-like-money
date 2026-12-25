@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-28",
+  "slot": "morning",
+  "post_id": "20261228-A",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "People paying down cards and loans",
+    "statement": "The tree is still up and the first statement is on its way.",
+    "real_world_scenario": "The tree is still up and the first statement is on its way. Christmas spending: £900. Illustrative card at about 24% interest, cleared over 12 months.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "hook": {
+    "text_overlay": "The Real Cost of a £900 Christmas on a Credit Card",
+    "open_loop_first_3s": "The tree is still up and the first statement is on its way.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What would you do differently next Christmas?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "The tree is still up and the first statement is on its way.\n\nThe lines: christmas spending £900, interest over a year £121. What it really costs: £1,021.\n\nThis week: set a fixed £85 monthly payment so it's gone by next December.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat would you do differently next Christmas?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#DebtFreeJourney",
+    "#DebtPayoff",
+    "#GetOutOfDebt"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff",
+    "secondary_keywords": [
+      "debt free journey",
+      "debt payoff",
+      "get out of debt"
+    ],
+    "alt_text": "Breakdown card: The Real Cost of a £900 Christmas on a Credit Card. Christmas spending £900; Interest over a year £121. What it really costs: £1,021."
+  },
+  "solution": {
+    "summary": "Set a fixed £85 monthly payment so it's gone by next December. Illustrative card at about 24% interest, cleared over 12 months",
+    "steps": [
+      {
+        "action": "Set",
+        "detail": "Set a fixed £85 monthly payment so it's gone by next December."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Christmas spending",
+          "amount": 900
+        },
+        {
+          "label": "Interest over a year",
+          "amount": 121,
+          "highlight": true
+        }
+      ],
+      "result_label": "What it really costs",
+      "result_amount": 1021,
+      "assumptions": "Illustrative card at about 24% interest, cleared over 12 months. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "The Real Cost of a £900 Christmas on a Credit Card",
+    "subheadline": "Illustrative card at about 24% interest, cleared over 12 months",
+    "highlight_number": "£1,021",
+    "actionable_step": "Set a fixed £85 monthly payment so it's gone by next December.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people paying down cards and loans",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Set a fixed £85 monthly payment so it's gone by next December."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:3",
+  "_library_id": "0da43b97",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

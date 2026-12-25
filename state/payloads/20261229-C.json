@@ -1,0 +1,465 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-29",
+  "slot": "evening",
+  "post_id": "20261229-C",
+  "pain_point": {
+    "category": "low_income_budgeting",
+    "audience_segment": "People budgeting on a low income",
+    "statement": "There's $20 of dinner in your fridge.",
+    "real_world_scenario": "There's $20 of dinner in your fridge. Payday and bill pressure: Day-old rice, two eggs, frozen peas. Dinner in 15 minutes.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "There's $20 of dinner in your fridge.",
+    "open_loop_first_3s": "4 Cheap Dinners That Use Up Holiday Leftovers",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What do you make when the fridge is nearly empty?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "There's $20 of dinner in your fridge.\n\n4 Cheap Dinners That Use Up Holiday Leftovers\n\n4. Ham or turkey fried rice. Day-old rice, two eggs, frozen peas. Dinner in 15 minutes.\n3. Potato soup. Mashed potatoes, broth and an onion. Add any cheese that's left.\n2. Quesadillas. Any meat, any cheese, one tortilla. Kids will eat it.\n1. Bone broth chili. Simmer the bones, then add beans and tomatoes. Freeze half.\n\nSave this for payday and do one a week.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat do you make when the fridge is nearly empty?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#LowIncomeBudget",
+    "#FrugalLiving",
+    "#BudgetingTips"
+  ],
+  "seo": {
+    "primary_keyword": "low income budgeting",
+    "secondary_keywords": [
+      "low income budget",
+      "frugal living",
+      "budgeting tips"
+    ],
+    "alt_text": "Vertical Reel: 4 Cheap Dinners That Use Up Holiday Leftovers. There's $20 of dinner in your fridge."
+  },
+  "solution": {
+    "summary": "Day-old rice, two eggs, frozen peas. Dinner in 15 minutes.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Day-old rice, two eggs, frozen peas. Dinner in 15 minutes."
+      },
+      {
+        "action": "Do this",
+        "detail": "Mashed potatoes, broth and an onion. Add any cheese that's left."
+      },
+      {
+        "action": "Do this",
+        "detail": "Any meat, any cheese, one tortilla. Kids will eat it."
+      },
+      {
+        "action": "Do this",
+        "detail": "Simmer the bones, then add beans and tomatoes. Freeze half."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 20.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 20.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 40.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "4 Cheap Dinners That Use Up Holiday Leftovers",
+    "countdown": [
+      {
+        "n": 4,
+        "trap_or_myth": "Ham or turkey fried rice",
+        "realistic_fix": "Day-old rice, two eggs, frozen peas. Dinner in 15 minutes."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Potato soup",
+        "realistic_fix": "Mashed potatoes, broth and an onion. Add any cheese that's left."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Quesadillas",
+        "realistic_fix": "Any meat, any cheese, one tortilla. Kids will eat it."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Bone broth chili",
+        "realistic_fix": "Simmer the bones, then add beans and tomatoes. Freeze half."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "There's $20 of dinner in your fridge.",
+        "on_screen_text": "There's $20 of dinner in your fridge.",
+        "broll_query": "pan stove cooking rice"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.3,
+        "voiceover": "4 Cheap Dinners That Use Up Holiday Leftovers. Stay for number one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "slow cooker kitchen counter"
+      },
+      {
+        "t_start": 7.3,
+        "t_end": 13.7,
+        "voiceover": "Four. Ham or turkey fried rice. Day-old rice, two eggs, frozen peas. Dinner in 15 minutes.",
+        "on_screen_text": "4. Ham or turkey fried rice",
+        "broll_query": "pan stove cooking rice"
+      },
+      {
+        "t_start": 13.7,
+        "t_end": 19.3,
+        "voiceover": "Three. Potato soup. Mashed potatoes, broth and an onion. Add any cheese that's left.",
+        "on_screen_text": "3. Potato soup",
+        "broll_query": "soup pot stove steam"
+      },
+      {
+        "t_start": 19.3,
+        "t_end": 24.1,
+        "voiceover": "Two. Quesadillas. Any meat, any cheese, one tortilla. Kids will eat it.",
+        "on_screen_text": "2. Quesadillas",
+        "broll_query": "kitchen skillet dinner"
+      },
+      {
+        "t_start": 24.1,
+        "t_end": 29.7,
+        "voiceover": "One. Bone broth chili. Simmer the bones, then add beans and tomatoes. Freeze half.",
+        "on_screen_text": "1. Bone broth chili",
+        "broll_query": "slow cooker kitchen counter"
+      },
+      {
+        "t_start": 29.7,
+        "t_end": 33.3,
+        "voiceover": "Save this for payday and do one a week.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 33.3,
+    "end_payoff": "Save this for payday and do one a week."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "There's $20 of dinner in your fridge. 4 Cheap Dinners That Use Up Holiday Leftovers. Stay for number one. Four. Ham or turkey fried rice. Day-old rice, two eggs, frozen peas. Dinner in 15 minutes. Three. Potato soup. Mashed potatoes, broth and an onion. Add any cheese that's left. Two. Quesadillas. Any meat, any cheese, one tortilla. Kids will eat it. One. Bone broth chili. Simmer the bones, then add beans and tomatoes. Freeze half. Save this for payday and do one a week."
+  },
+  "broll": {
+    "queries": [
+      "pan stove cooking rice",
+      "slow cooker kitchen counter",
+      "soup pot stove steam",
+      "kitchen skillet dinner",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people budgeting on a low income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Day-old rice, two eggs, frozen peas. Dinner in 15 minutes."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:14",
+  "_library_id": "aa4109d4",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

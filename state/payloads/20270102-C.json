@@ -1,0 +1,513 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-02",
+  "slot": "evening",
+  "post_id": "20270102-C",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "People building their first emergency fund",
+    "statement": "Zero spare cash? You can still save.",
+    "real_world_scenario": "Zero spare cash? You can still save. Payday and bill pressure: Round every purchase up to the next pound.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Zero spare cash? You can still save.",
+    "open_loop_first_3s": "6 Realistic Savings Moves for January",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which one are you starting with?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Zero spare cash? You can still save.\n\n6 Realistic Savings Moves for January\n\n6. The £1 pot. Round every purchase up to the next pound.\n5. The takeaway swap. Move £15 the moment you decide to cook instead.\n4. The no-spend Tuesday. One day a week, nothing leaves the account.\n3. The bill hunt. Check your broadband end date. Out of contract often costs more.\n2. The clear-out. List three things you haven't touched since summer.\n1. The payday transfer. £10, automatic, the same morning you're paid.\n\nSave this for payday and do one a week.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich one are you starting with?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#EmergencyFund",
+    "#SavingMoney",
+    "#SavingsGoals"
+  ],
+  "seo": {
+    "primary_keyword": "emergency savings",
+    "secondary_keywords": [
+      "emergency fund",
+      "saving money",
+      "savings goals"
+    ],
+    "alt_text": "Vertical Reel: 6 Realistic Savings Moves for January. Zero spare cash? You can still save."
+  },
+  "solution": {
+    "summary": "Round every purchase up to the next pound.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Round every purchase up to the next pound."
+      },
+      {
+        "action": "Do this",
+        "detail": "Move £15 the moment you decide to cook instead."
+      },
+      {
+        "action": "Do this",
+        "detail": "One day a week, nothing leaves the account."
+      },
+      {
+        "action": "Do this",
+        "detail": "Check your broadband end date. Out of contract often costs more."
+      },
+      {
+        "action": "Do this",
+        "detail": "List three things you haven't touched since summer."
+      },
+      {
+        "action": "Do this",
+        "detail": "£10, automatic, the same morning you're paid."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 15.0
+        },
+        {
+          "label": "Figure 3 in the script",
+          "amount": 10.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 26.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "6 Realistic Savings Moves for January",
+    "countdown": [
+      {
+        "n": 6,
+        "trap_or_myth": "The £1 pot",
+        "realistic_fix": "Round every purchase up to the next pound."
+      },
+      {
+        "n": 5,
+        "trap_or_myth": "The takeaway swap",
+        "realistic_fix": "Move £15 the moment you decide to cook instead."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "The no-spend Tuesday",
+        "realistic_fix": "One day a week, nothing leaves the account."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "The bill hunt",
+        "realistic_fix": "Check your broadband end date. Out of contract often costs more."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "The clear-out",
+        "realistic_fix": "List three things you haven't touched since summer."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "The payday transfer",
+        "realistic_fix": "£10, automatic, the same morning you're paid."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Zero spare cash? You can still save.",
+        "on_screen_text": "Zero spare cash? You can still save.",
+        "broll_query": "coins jar table"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.5,
+        "voiceover": "6 Realistic Savings Moves for January. Stay for number one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "phone banking morning"
+      },
+      {
+        "t_start": 6.5,
+        "t_end": 11.3,
+        "voiceover": "Six. The £1 pot. Round every purchase up to the next pound.",
+        "on_screen_text": "6. The £1 pot",
+        "broll_query": "coins jar table"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 16.5,
+        "voiceover": "Five. The takeaway swap. Move £15 the moment you decide to cook instead.",
+        "on_screen_text": "5. The takeaway swap",
+        "broll_query": "home cooking stove"
+      },
+      {
+        "t_start": 16.5,
+        "t_end": 21.3,
+        "voiceover": "Four. The no-spend Tuesday. One day a week, nothing leaves the account.",
+        "on_screen_text": "4. The no-spend Tuesday",
+        "broll_query": "calendar kitchen"
+      },
+      {
+        "t_start": 21.3,
+        "t_end": 27.3,
+        "voiceover": "Three. The bill hunt. Check your broadband end date. Out of contract often costs more.",
+        "on_screen_text": "3. The bill hunt",
+        "broll_query": "laptop router home"
+      },
+      {
+        "t_start": 27.3,
+        "t_end": 31.7,
+        "voiceover": "Two. The clear-out. List three things you haven't touched since summer.",
+        "on_screen_text": "2. The clear-out",
+        "broll_query": "clothes boxes bedroom"
+      },
+      {
+        "t_start": 31.7,
+        "t_end": 36.1,
+        "voiceover": "One. The payday transfer. £10, automatic, the same morning you're paid.",
+        "on_screen_text": "1. The payday transfer",
+        "broll_query": "phone banking morning"
+      },
+      {
+        "t_start": 36.1,
+        "t_end": 39.7,
+        "voiceover": "Save this for payday and do one a week.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 39.7,
+    "end_payoff": "Save this for payday and do one a week."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "Zero spare cash? You can still save. 6 Realistic Savings Moves for January. Stay for number one. Six. The £1 pot. Round every purchase up to the next pound. Five. The takeaway swap. Move £15 the moment you decide to cook instead. Four. The no-spend Tuesday. One day a week, nothing leaves the account. Three. The bill hunt. Check your broadband end date. Out of contract often costs more. Two. The clear-out. List three things you haven't touched since summer. One. The payday transfer. £10, automatic, the same morning you're paid. Save this for payday and do one a week."
+  },
+  "broll": {
+    "queries": [
+      "coins jar table",
+      "phone banking morning",
+      "home cooking stove",
+      "calendar kitchen",
+      "laptop router home",
+      "clothes boxes bedroom",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people building their first emergency fund",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Round every purchase up to the next pound."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:62",
+  "_library_id": "2bf2ef28",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

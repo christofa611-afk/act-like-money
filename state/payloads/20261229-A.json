@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-29",
+  "slot": "morning",
+  "post_id": "20261229-A",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "People building their first emergency fund",
+    "statement": "One flat tire shouldn't be able to wreck a whole month.",
+    "real_world_scenario": "One flat tire shouldn't be able to wreck a whole month. Sell unused items: $180. One income, starting from zero in January, spread over about five months.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "The $1,000 Starter Fund, Split Into 5 Small Moves",
+    "open_loop_first_3s": "One flat tire shouldn't be able to wreck a whole month.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What was the last surprise bill that caught you out?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "One flat tire shouldn't be able to wreck a whole month.\n\nNone of these is huge alone: sell unused items $180, $20 a week for 26 weeks $520, one no-takeout month $140, unused subscriptions $95, loose cash and coins $65. Starter fund: $1,000.\n\nThis week: list three things to sell before New Year's Day.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat was the last surprise bill that caught you out?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SavingsGoals",
+    "#EmergencyFund",
+    "#SavingMoney"
+  ],
+  "seo": {
+    "primary_keyword": "emergency savings",
+    "secondary_keywords": [
+      "emergency fund",
+      "saving money",
+      "savings goals"
+    ],
+    "alt_text": "Breakdown card: The $1,000 Starter Fund, Split Into 5 Small Moves. Sell unused items $180; $20 a week for 26 weeks $520; One no-takeout month $140; Unused subscriptions $95; Loose cash and coins $65. Starter fund: $1,000."
+  },
+  "solution": {
+    "summary": "List three things to sell before New Year's Day. One income, starting from zero in January, spread over about five months",
+    "steps": [
+      {
+        "action": "List",
+        "detail": "List three things to sell before New Year's Day."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Sell unused items",
+          "amount": 180
+        },
+        {
+          "label": "$20 a week for 26 weeks",
+          "amount": 520,
+          "highlight": true
+        },
+        {
+          "label": "One no-takeout month",
+          "amount": 140
+        },
+        {
+          "label": "Unused subscriptions",
+          "amount": 95
+        },
+        {
+          "label": "Loose cash and coins",
+          "amount": 65
+        }
+      ],
+      "result_label": "Starter fund",
+      "result_amount": 1000,
+      "assumptions": "One income, starting from zero in January, spread over about five months. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "The $1,000 Starter Fund, Split Into 5 Small Moves",
+    "subheadline": "One income, starting from zero in January, spread over about five months",
+    "highlight_number": "$1,000",
+    "actionable_step": "List three things to sell before New Year's Day.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people building their first emergency fund",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: List three things to sell before New Year's Day."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:4",
+  "_library_id": "ccc8a656",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

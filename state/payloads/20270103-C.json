@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-03",
+  "slot": "evening",
+  "post_id": "20270103-C",
+  "pain_point": {
+    "category": "retirement_catchup_40plus",
+    "audience_segment": "Adults over 40 catching up on retirement savings",
+    "statement": "You're 45 with nothing saved. Start here.",
+    "real_world_scenario": "You're 45 with nothing saved. Start here. Payday and bill pressure: List every employer you've had and call them.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You're 45 with nothing saved. Start here.",
+    "open_loop_first_3s": "5 Retirement Moves for People Who Started Late",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What age did you start thinking about it?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You're 45 with nothing saved. Start here.\n\n5 Retirement Moves for People Who Started Late\n\n5. Find old accounts. List every employer you've had and call them.\n4. Learn your match. Not taking it is turning down part of your pay.\n3. Raise it 1% a year. Do it the month you get a raise.\n2. Check your fees. Two funds can hold similar things at very different prices.\n1. See your official estimate. Create your online account and look at the real number.\n\nSave this for payday. Start with whichever one is easiest.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat age did you start thinking about it?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#RetirementPlanning",
+    "#Over40Finance",
+    "#RetirementSavings"
+  ],
+  "seo": {
+    "primary_keyword": "retirement catchup 40plus",
+    "secondary_keywords": [
+      "retirement planning",
+      "over 40finance",
+      "retirement savings"
+    ],
+    "alt_text": "Vertical Reel: 5 Retirement Moves for People Who Started Late. You're 45 with nothing saved. Start here."
+  },
+  "solution": {
+    "summary": "List every employer you've had and call them.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "List every employer you've had and call them."
+      },
+      {
+        "action": "Do this",
+        "detail": "Not taking it is turning down part of your pay."
+      },
+      {
+        "action": "Do this",
+        "detail": "Do it the month you get a raise."
+      },
+      {
+        "action": "Do this",
+        "detail": "Two funds can hold similar things at very different prices."
+      },
+      {
+        "action": "Do this",
+        "detail": "Create your online account and look at the real number."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Retirement Moves for People Who Started Late",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Find old accounts",
+        "realistic_fix": "List every employer you've had and call them."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Learn your match",
+        "realistic_fix": "Not taking it is turning down part of your pay."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Raise it 1% a year",
+        "realistic_fix": "Do it the month you get a raise."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Check your fees",
+        "realistic_fix": "Two funds can hold similar things at very different prices."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "See your official estimate",
+        "realistic_fix": "Create your online account and look at the real number."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You're 45 with nothing saved. Start here.",
+        "on_screen_text": "You're 45 with nothing saved. Start here.",
+        "broll_query": "folders desk phone"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.5,
+        "voiceover": "5 Retirement Moves for People Who Started Late. Counting down.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "laptop kitchen morning"
+      },
+      {
+        "t_start": 6.5,
+        "t_end": 11.3,
+        "voiceover": "Five. Find old accounts. List every employer you've had and call them.",
+        "on_screen_text": "5. Find old accounts",
+        "broll_query": "folders desk phone"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 16.9,
+        "voiceover": "Four. Learn your match. Not taking it is turning down part of your pay.",
+        "on_screen_text": "4. Learn your match",
+        "broll_query": "office paperwork"
+      },
+      {
+        "t_start": 16.9,
+        "t_end": 22.5,
+        "voiceover": "Three. Raise it 1% a year. Do it the month you get a raise.",
+        "on_screen_text": "3. Raise it 1% a year",
+        "broll_query": "calendar payslip desk"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 28.1,
+        "voiceover": "Two. Check your fees. Two funds can hold similar things at very different prices.",
+        "on_screen_text": "2. Check your fees",
+        "broll_query": "laptop charts desk"
+      },
+      {
+        "t_start": 28.1,
+        "t_end": 34.1,
+        "voiceover": "One. See your official estimate. Create your online account and look at the real number.",
+        "on_screen_text": "1. See your official estimate",
+        "broll_query": "laptop kitchen morning"
+      },
+      {
+        "t_start": 34.1,
+        "t_end": 38.1,
+        "voiceover": "Save this for payday. Start with whichever one is easiest.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 38.1,
+    "end_payoff": "Save this for payday. Start with whichever one is easiest."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "You're 45 with nothing saved. Start here. 5 Retirement Moves for People Who Started Late. Counting down. Five. Find old accounts. List every employer you've had and call them. Four. Learn your match. Not taking it is turning down part of your pay. Three. Raise it 1% a year. Do it the month you get a raise. Two. Check your fees. Two funds can hold similar things at very different prices. One. See your official estimate. Create your online account and look at the real number. Save this for payday. Start with whichever one is easiest."
+  },
+  "broll": {
+    "queries": [
+      "folders desk phone",
+      "laptop kitchen morning",
+      "office paperwork",
+      "calendar payslip desk",
+      "laptop charts desk",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about adults over 40 catching up on retirement savings",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: List every employer you've had and call them."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:72",
+  "_library_id": "289f0a01",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

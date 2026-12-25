@@ -1,0 +1,495 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-31",
+  "slot": "evening",
+  "post_id": "20261231-C",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "People building their first emergency fund",
+    "statement": "Your resolution won't survive January 9th.",
+    "real_world_scenario": "Your resolution won't survive January 9th. Payday and bill pressure: Pick one evening a month and pay or schedule everything.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Your resolution won't survive January 9th.",
+    "open_loop_first_3s": "5 Tiny Money Habits to Start Tomorrow",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which one could you actually keep until February?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Your resolution won't survive January 9th.\n\n5 Tiny Money Habits to Start Tomorrow\n\n5. A bill day. Pick one evening a month and pay or schedule everything.\n4. A 24-hour wait. Anything over $30 waits until tomorrow.\n3. A Friday freezer meal. One planned lazy dinner beats one $45 delivery.\n2. A $5 transfer. Send it every payday until you stop noticing, then make it $10.\n1. A morning balance check. Ninety seconds, every day, before you spend anything.\n\nSave this for payday and tick off just one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich one could you actually keep until February?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#EmergencyFund",
+    "#SavingMoney",
+    "#SavingsGoals"
+  ],
+  "seo": {
+    "primary_keyword": "emergency savings",
+    "secondary_keywords": [
+      "emergency fund",
+      "saving money",
+      "savings goals"
+    ],
+    "alt_text": "Vertical Reel: 5 Tiny Money Habits to Start Tomorrow. Your resolution won't survive January 9th."
+  },
+  "solution": {
+    "summary": "Pick one evening a month and pay or schedule everything.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Pick one evening a month and pay or schedule everything."
+      },
+      {
+        "action": "Do this",
+        "detail": "Anything over $30 waits until tomorrow."
+      },
+      {
+        "action": "Do this",
+        "detail": "One planned lazy dinner beats one $45 delivery."
+      },
+      {
+        "action": "Do this",
+        "detail": "Send it every payday until you stop noticing, then make it $10."
+      },
+      {
+        "action": "Do this",
+        "detail": "Ninety seconds, every day, before you spend anything."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 30.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 45.0
+        },
+        {
+          "label": "Figure 3 in the script",
+          "amount": 5.0
+        },
+        {
+          "label": "Figure 4 in the script",
+          "amount": 10.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 90.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Tiny Money Habits to Start Tomorrow",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "A bill day",
+        "realistic_fix": "Pick one evening a month and pay or schedule everything."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "A 24-hour wait",
+        "realistic_fix": "Anything over $30 waits until tomorrow."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "A Friday freezer meal",
+        "realistic_fix": "One planned lazy dinner beats one $45 delivery."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "A $5 transfer",
+        "realistic_fix": "Send it every payday until you stop noticing, then make it $10."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "A morning balance check",
+        "realistic_fix": "Ninety seconds, every day, before you spend anything."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Your resolution won't survive January 9th.",
+        "on_screen_text": "Your resolution won't survive January 9th.",
+        "broll_query": "desk lamp evening papers"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.3,
+        "voiceover": "5 Tiny Money Habits to Start Tomorrow. Number one's the big one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "phone kitchen sunrise"
+      },
+      {
+        "t_start": 7.3,
+        "t_end": 12.9,
+        "voiceover": "Five. A bill day. Pick one evening a month and pay or schedule everything.",
+        "on_screen_text": "5. A bill day",
+        "broll_query": "desk lamp evening papers"
+      },
+      {
+        "t_start": 12.9,
+        "t_end": 16.9,
+        "voiceover": "Four. A 24-hour wait. Anything over $30 waits until tomorrow.",
+        "on_screen_text": "4. A 24-hour wait",
+        "broll_query": "shopping cart laptop"
+      },
+      {
+        "t_start": 16.9,
+        "t_end": 22.1,
+        "voiceover": "Three. A Friday freezer meal. One planned lazy dinner beats one $45 delivery.",
+        "on_screen_text": "3. A Friday freezer meal",
+        "broll_query": "frozen dinner oven kitchen"
+      },
+      {
+        "t_start": 22.1,
+        "t_end": 28.5,
+        "voiceover": "Two. A $5 transfer. Send it every payday until you stop noticing, then make it $10.",
+        "on_screen_text": "2. A $5 transfer",
+        "broll_query": "phone banking morning coffee"
+      },
+      {
+        "t_start": 28.5,
+        "t_end": 33.7,
+        "voiceover": "One. A morning balance check. Ninety seconds, every day, before you spend anything.",
+        "on_screen_text": "1. A morning balance check",
+        "broll_query": "phone kitchen sunrise"
+      },
+      {
+        "t_start": 33.7,
+        "t_end": 37.3,
+        "voiceover": "Save this for payday and tick off just one.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 37.3,
+    "end_payoff": "Save this for payday and tick off just one."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Your resolution won't survive January 9th. 5 Tiny Money Habits to Start Tomorrow. Number one's the big one. Five. A bill day. Pick one evening a month and pay or schedule everything. Four. A 24-hour wait. Anything over $30 waits until tomorrow. Three. A Friday freezer meal. One planned lazy dinner beats one $45 delivery. Two. A $5 transfer. Send it every payday until you stop noticing, then make it $10. One. A morning balance check. Ninety seconds, every day, before you spend anything. Save this for payday and tick off just one."
+  },
+  "broll": {
+    "queries": [
+      "desk lamp evening papers",
+      "phone kitchen sunrise",
+      "shopping cart laptop",
+      "frozen dinner oven kitchen",
+      "phone banking morning coffee",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people building their first emergency fund",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Pick one evening a month and pay or schedule everything."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:16",
+  "_library_id": "8c4d84fe",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

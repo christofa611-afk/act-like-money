@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-31",
+  "slot": "morning",
+  "post_id": "20261231-A",
+  "pain_point": {
+    "category": "retirement_catchup_40plus",
+    "audience_segment": "Adults over 40 catching up on retirement savings",
+    "statement": "Everyone at the table talked about retirement and you went quiet.",
+    "real_world_scenario": "Everyone at the table talked about retirement and you went quiet. Your own deposits: $60,000. Illustrative 5% yearly growth, not a promise; 20 years of monthly saving.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Starting at 47 With $0: What $250 a Month Can Become",
+    "open_loop_first_3s": "Everyone at the table talked about retirement and you went quiet.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What stopped you from starting sooner, if you don't mind sharing?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Everyone at the table talked about retirement and you went quiet.\n\nThe lines: your own deposits $60,000, possible growth $42,758. By age 67, roughly: $102,758.\n\nThis week: ask HR what match you're missing, even if you can only start at 1%.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat stopped you from starting sooner, if you don't mind sharing?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#RetirementPlanning",
+    "#Over40Finance",
+    "#RetirementSavings"
+  ],
+  "seo": {
+    "primary_keyword": "retirement catchup 40plus",
+    "secondary_keywords": [
+      "retirement planning",
+      "over 40finance",
+      "retirement savings"
+    ],
+    "alt_text": "Breakdown card: Starting at 47 With $0: What $250 a Month Can Become. Your own deposits $60,000; Possible growth $42,758. By age 67, roughly: $102,758."
+  },
+  "solution": {
+    "summary": "Ask HR what match you're missing, even if you can only start at 1%. Illustrative 5% yearly growth, not a promise; 20 years of monthly saving",
+    "steps": [
+      {
+        "action": "Ask",
+        "detail": "Ask HR what match you're missing, even if you can only start at 1%."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Your own deposits",
+          "amount": 60000
+        },
+        {
+          "label": "Possible growth",
+          "amount": 42758,
+          "highlight": true
+        }
+      ],
+      "result_label": "By age 67, roughly",
+      "result_amount": 102758,
+      "assumptions": "Illustrative 5% yearly growth, not a promise; 20 years of monthly saving. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "Starting at 47 With $0: What $250 a Month Can Become",
+    "subheadline": "Illustrative 5% yearly growth, not a promise; 20 years of monthly saving",
+    "highlight_number": "$102,758",
+    "actionable_step": "Ask HR what match you're missing, even if you can only start at 1%.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about adults over 40 catching up on retirement savings",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Ask HR what match you're missing, even if you can only start at 1%."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:6",
+  "_library_id": "ab9f5c4c",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

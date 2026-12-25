@@ -259,5 +259,195 @@
     "slot": "evening",
     "hook": "Stuck with a $1,200 credit\u2011card shock?",
     "dueAt": "2026-12-27T00:30:00+00:00"
+  },
+  {
+    "post_id": "20261227-A",
+    "buffer_id": "6b2e6aa473b72b98a4add126",
+    "status": "scheduled",
+    "format": "A",
+    "category": "paycheck_to_paycheck",
+    "slot": "morning",
+    "hook": "How One $2,340 Paycheck Covers the Last Week of December",
+    "dueAt": "2026-12-27T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261227-C",
+    "fb_object_id": "122104735125590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "debt_payoff",
+    "slot": "evening",
+    "hook": "You've got four days. Do these first.",
+    "dueAt": "2026-12-28T00:30:00+00:00"
+  },
+  {
+    "post_id": "20261228-A",
+    "buffer_id": "6b2e6b59b153ef714d2b1f49",
+    "status": "scheduled",
+    "format": "A",
+    "category": "debt_payoff",
+    "slot": "morning",
+    "hook": "The Real Cost of a \u00a3900 Christmas on a Credit Card",
+    "dueAt": "2026-12-28T12:45:00.000Z"
+  },
+  {
+    "post_id": "20261228-B",
+    "fb_object_id": "122104736553590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "paycheck_to_paycheck",
+    "slot": "midday",
+    "hook": "Payday came early. January is long.",
+    "dueAt": "2026-12-28T17:30:00+00:00"
+  },
+  {
+    "post_id": "20261228-C",
+    "fb_object_id": "122104738527590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "paycheck_to_paycheck",
+    "slot": "evening",
+    "hook": "Paid early? January just got six weeks long.",
+    "dueAt": "2026-12-28T20:45:00+00:00"
+  },
+  {
+    "post_id": "20261229-A",
+    "buffer_id": "6b2e6c759150bd720a403089",
+    "status": "scheduled",
+    "format": "A",
+    "category": "emergency_savings",
+    "slot": "morning",
+    "hook": "The $1,000 Starter Fund, Split Into 5 Small Moves",
+    "dueAt": "2026-12-29T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261229-C",
+    "fb_object_id": "122104740747590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "There's $20 of dinner in your fridge.",
+    "dueAt": "2026-12-30T00:30:00+00:00"
+  },
+  {
+    "post_id": "20261230-A",
+    "buffer_id": "6b2e6d191190b2fe84982c75",
+    "status": "scheduled",
+    "format": "A",
+    "category": "single_income_budget",
+    "slot": "morning",
+    "hook": "A $4,150 Month on One Income, Before the New Year Resets It",
+    "dueAt": "2026-12-30T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261230-B",
+    "fb_object_id": "122104741929590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "emergency_savings",
+    "slot": "midday",
+    "hook": "Your savings goal is too big.",
+    "dueAt": "2026-12-30T08:30:00+00:00"
+  },
+  {
+    "post_id": "20261230-C",
+    "fb_object_id": "122104744545590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "retirement_catchup_40plus",
+    "slot": "evening",
+    "hook": "You're not too late for super. Really.",
+    "dueAt": "2026-12-30T03:30:00+00:00"
+  },
+  {
+    "post_id": "20261231-A",
+    "buffer_id": "6b2e6e083b7750b7ea8ef2cf",
+    "status": "scheduled",
+    "format": "A",
+    "category": "retirement_catchup_40plus",
+    "slot": "morning",
+    "hook": "Starting at 47 With $0: What $250 a Month Can Become",
+    "dueAt": "2026-12-31T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261231-B",
+    "fb_object_id": "122104746819590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "single_income_budget",
+    "slot": "midday",
+    "hook": "It's 11 PM. Check these three numbers.",
+    "dueAt": "2026-12-31T17:15:00+00:00"
+  },
+  {
+    "post_id": "20261231-C",
+    "fb_object_id": "122104749603590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "emergency_savings",
+    "slot": "evening",
+    "hook": "Your resolution won't survive January 9th.",
+    "dueAt": "2027-01-01T00:30:00+00:00"
+  },
+  {
+    "post_id": "20270101-A",
+    "buffer_id": "6b2e6f1920526577bb5aab6d",
+    "status": "scheduled",
+    "format": "A",
+    "category": "emergency_savings",
+    "slot": "morning",
+    "hook": "The 5 Mini Funds That Stop January Surprises",
+    "dueAt": "2027-01-01T12:30:00.000Z"
+  },
+  {
+    "post_id": "20270101-B",
+    "fb_object_id": "122104752249590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "debt_payoff",
+    "slot": "midday",
+    "hook": "I'd do this with $80 left.",
+    "dueAt": "2027-01-01T17:15:00+00:00"
+  },
+  {
+    "post_id": "20270102-A",
+    "buffer_id": "6b2e6f8c2b0a871074d2e998",
+    "status": "scheduled",
+    "format": "A",
+    "category": "paycheck_to_paycheck",
+    "slot": "morning",
+    "hook": "A $1,557 Paycheck, Divided Before You Touch It",
+    "dueAt": "2027-01-02T12:30:00.000Z"
+  },
+  {
+    "post_id": "20270102-C",
+    "fb_object_id": "122104756359590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "emergency_savings",
+    "slot": "evening",
+    "hook": "Zero spare cash? You can still save.",
+    "dueAt": "2027-01-02T20:45:00+00:00"
+  },
+  {
+    "post_id": "20270103-B",
+    "fb_object_id": "122104758939590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "rising_living_costs",
+    "slot": "midday",
+    "hook": "Heating or eating? Do this first.",
+    "dueAt": "2027-01-03T17:30:00+00:00"
+  },
+  {
+    "post_id": "20270104-B",
+    "fb_object_id": "122104761261590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "retirement_catchup_40plus",
+    "slot": "midday",
+    "hook": "You're 52 with no pension.",
+    "dueAt": "2027-01-04T17:15:00+00:00"
   }
 ]

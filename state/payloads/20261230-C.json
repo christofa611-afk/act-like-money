@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-30",
+  "slot": "evening",
+  "post_id": "20261230-C",
+  "pain_point": {
+    "category": "retirement_catchup_40plus",
+    "audience_segment": "Adults over 40 catching up on retirement savings",
+    "statement": "You're not too late for super. Really.",
+    "real_world_scenario": "You're not too late for super. Really. Payday and bill pressure: Twenty years of small extra contributions still adds up.",
+    "region_focus": [
+      "AU"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You're not too late for super. Really.",
+    "open_loop_first_3s": "5 Super Myths That Keep Over-40s Stuck",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "When did you last look at your super balance?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You're not too late for super. Really.\n\n5 Super Myths That Keep Over-40s Stuck\n\n5. It's too late after 45. Twenty years of small extra contributions still adds up.\n4. My employer handles it. Log in once and check the payments actually arrived.\n3. All funds charge the same. Compare your yearly fee with two others.\n2. Several accounts is safer. Several accounts can mean several fees. Look into combining them.\n1. I'll check it one day. Put 20 minutes in your calendar this week to find your balance.\n\nSave this for payday and do one a week.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhen did you last look at your super balance?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#Over40Finance",
+    "#RetirementSavings",
+    "#RetirementPlanning"
+  ],
+  "seo": {
+    "primary_keyword": "retirement catchup 40plus",
+    "secondary_keywords": [
+      "retirement planning",
+      "over 40finance",
+      "retirement savings"
+    ],
+    "alt_text": "Vertical Reel: 5 Super Myths That Keep Over-40s Stuck. You're not too late for super. Really."
+  },
+  "solution": {
+    "summary": "Twenty years of small extra contributions still adds up.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Twenty years of small extra contributions still adds up."
+      },
+      {
+        "action": "Do this",
+        "detail": "Log in once and check the payments actually arrived."
+      },
+      {
+        "action": "Do this",
+        "detail": "Compare your yearly fee with two others."
+      },
+      {
+        "action": "Do this",
+        "detail": "Several accounts can mean several fees. Look into combining them."
+      },
+      {
+        "action": "Do this",
+        "detail": "Put 20 minutes in your calendar this week to find your balance."
+      }
+    ],
+    "realistic_math": {
+      "currency": "AUD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Super Myths That Keep Over-40s Stuck",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "It's too late after 45",
+        "realistic_fix": "Twenty years of small extra contributions still adds up."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "My employer handles it",
+        "realistic_fix": "Log in once and check the payments actually arrived."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "All funds charge the same",
+        "realistic_fix": "Compare your yearly fee with two others."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Several accounts is safer",
+        "realistic_fix": "Several accounts can mean several fees. Look into combining them."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "I'll check it one day",
+        "realistic_fix": "Put 20 minutes in your calendar this week to find your balance."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You're not too late for super. Really.",
+        "on_screen_text": "You're not too late for super. Really.",
+        "broll_query": "older man walking beach"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.9,
+        "voiceover": "5 Super Myths That Keep Over-40s Stuck. Stay for number one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "calendar phone table"
+      },
+      {
+        "t_start": 6.9,
+        "t_end": 12.9,
+        "voiceover": "Five. It's too late after 45. Twenty years of small extra contributions still adds up.",
+        "on_screen_text": "5. It's too late after 45",
+        "broll_query": "older man walking beach"
+      },
+      {
+        "t_start": 12.9,
+        "t_end": 18.5,
+        "voiceover": "Four. My employer handles it. Log in once and check the payments actually arrived.",
+        "on_screen_text": "4. My employer handles it",
+        "broll_query": "laptop kitchen morning"
+      },
+      {
+        "t_start": 18.5,
+        "t_end": 23.7,
+        "voiceover": "Three. All funds charge the same. Compare your yearly fee with two others.",
+        "on_screen_text": "3. All funds charge the same",
+        "broll_query": "desk papers calculator"
+      },
+      {
+        "t_start": 23.7,
+        "t_end": 29.7,
+        "voiceover": "Two. Several accounts is safer. Several accounts can mean several fees. Look into combining them.",
+        "on_screen_text": "2. Several accounts is safer",
+        "broll_query": "folders desk home"
+      },
+      {
+        "t_start": 29.7,
+        "t_end": 36.9,
+        "voiceover": "One. I'll check it one day. Put 20 minutes in your calendar this week to find your balance.",
+        "on_screen_text": "1. I'll check it one day",
+        "broll_query": "calendar phone table"
+      },
+      {
+        "t_start": 36.9,
+        "t_end": 40.5,
+        "voiceover": "Save this for payday and do one a week.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 40.5,
+    "end_payoff": "Save this for payday and do one a week."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speed": 1.0,
+    "script_full": "You're not too late for super. Really. 5 Super Myths That Keep Over-40s Stuck. Stay for number one. Five. It's too late after 45. Twenty years of small extra contributions still adds up. Four. My employer handles it. Log in once and check the payments actually arrived. Three. All funds charge the same. Compare your yearly fee with two others. Two. Several accounts is safer. Several accounts can mean several fees. Look into combining them. One. I'll check it one day. Put 20 minutes in your calendar this week to find your balance. Save this for payday and do one a week."
+  },
+  "broll": {
+    "queries": [
+      "older man walking beach",
+      "calendar phone table",
+      "laptop kitchen morning",
+      "desk papers calculator",
+      "folders desk home",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about adults over 40 catching up on retirement savings",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Twenty years of small extra contributions still adds up."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:15",
+  "_library_id": "17afea88",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

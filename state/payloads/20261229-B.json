@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-29",
+  "slot": "midday",
+  "post_id": "20261229-B",
+  "pain_point": {
+    "category": "starting_over_40plus",
+    "audience_segment": "Adults starting over financially after 40",
+    "statement": "You packed a whole life into a rental van, and now you're buying a can opener again.",
+    "real_world_scenario": "You packed a whole life into a rental van, and now you're buying a can opener again. Payday and bill pressure: Forget catching up with anyone. Your first goal is one month of rent.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Starting over at 44 feels embarrassing.",
+    "open_loop_first_3s": "You packed a whole life into a rental van, and now you're buying a can opener again.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What was the first thing you had to buy again?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Starting over at 44 feels embarrassing.\n\nYou packed a whole life into a rental van, and now you're buying a can opener again. Forget catching up with anyone. Your first goal is one month of rent.\n\nAt $1,100, that's $92 a week for twelve weeks. Keep it in an account with no card attached. One month ahead changes how you sleep.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat was the first thing you had to buy again?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#StartingOverAt40",
+    "#FreshStart",
+    "#StartingOver"
+  ],
+  "seo": {
+    "primary_keyword": "starting over 40plus",
+    "secondary_keywords": [
+      "starting over",
+      "starting over at 40",
+      "fresh start"
+    ],
+    "alt_text": "Vertical Reel: Starting over at 44 feels embarrassing.. You packed a whole life into a rental van, and now you're buying a can opener again."
+  },
+  "solution": {
+    "summary": "Forget catching up with anyone. Your first goal is one month of rent.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Forget catching up with anyone. Your first goal is one month of rent."
+      },
+      {
+        "action": "Do this",
+        "detail": "At $1,100, that's $92 a week for twelve weeks."
+      },
+      {
+        "action": "Do this",
+        "detail": "Keep it in an account with no card attached."
+      },
+      {
+        "action": "Do this",
+        "detail": "One month ahead changes how you sleep."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1100.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 92.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 1192.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Starting over at 44 feels embarrassing.",
+        "on_screen_text": "Starting over at 44 feels embarrassing.",
+        "broll_query": "moving boxes small apartment"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 9.3,
+        "voiceover": "You packed a whole life into a rental van, and now you're buying a can opener again.",
+        "on_screen_text": "Buying a can opener again",
+        "broll_query": "moving boxes small apartment"
+      },
+      {
+        "t_start": 9.3,
+        "t_end": 14.5,
+        "voiceover": "Forget catching up with anyone. Your first goal is one month of rent.",
+        "on_screen_text": "Goal one: one month of rent",
+        "broll_query": "apartment keys table"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 18.1,
+        "voiceover": "At $1,100, that's $92 a week for twelve weeks.",
+        "on_screen_text": "$92 x 12 weeks",
+        "broll_query": "calendar notebook desk"
+      },
+      {
+        "t_start": 18.1,
+        "t_end": 21.7,
+        "voiceover": "Keep it in an account with no card attached.",
+        "on_screen_text": "No card attached",
+        "broll_query": "quiet kitchen morning coffee"
+      },
+      {
+        "t_start": 21.7,
+        "t_end": 24.5,
+        "voiceover": "One month ahead changes how you sleep.",
+        "on_screen_text": "One month ahead",
+        "broll_query": "bedroom window sunrise"
+      }
+    ],
+    "target_duration_s": 24.5,
+    "end_payoff": "One month ahead changes how you sleep."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Starting over at 44 feels embarrassing. You packed a whole life into a rental van, and now you're buying a can opener again. Forget catching up with anyone. Your first goal is one month of rent. At $1,100, that's $92 a week for twelve weeks. Keep it in an account with no card attached. One month ahead changes how you sleep."
+  },
+  "broll": {
+    "queries": [
+      "moving boxes small apartment",
+      "apartment keys table",
+      "calendar notebook desk",
+      "quiet kitchen morning coffee",
+      "bedroom window sunrise"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about adults starting over financially after 40",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Forget catching up with anyone. Your first goal is one month of rent."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:9",
+  "_library_id": "f9fc3e7d",
+  "affiliate": {
+    "product_id": "internet_marketing_bible",
+    "url": "https://selar.com/sj6un2sr54",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a 105-page guide to the marketing side of an online side business: finding customers and keeping them. https://selar.com/sj6un2sr54\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

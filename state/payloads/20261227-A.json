@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-27",
+  "slot": "morning",
+  "post_id": "20261227-A",
+  "pain_point": {
+    "category": "paycheck_to_paycheck",
+    "audience_segment": "Workers living from one payday to the next",
+    "statement": "The holidays are over and the next paycheck is already spoken for.",
+    "real_world_scenario": "The holidays are over and the next paycheck is already spoken for. Paycheck: $2,340. One adult, small US city, paid every two weeks, rent split across both checks.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "How One $2,340 Paycheck Covers the Last Week of December",
+    "open_loop_first_3s": "The holidays are over and the next paycheck is already spoken for.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which bill always lands at the worst time for you?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "The holidays are over and the next paycheck is already spoken for.\n\nStart with $2,340. The biggest bites are half the rent at $625 and buffer until payday at $300. When every line is paid, free to save: $575.\n\nThis week: move January's electric money out of checking today.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich bill always lands at the worst time for you?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#PaydayRoutine",
+    "#BudgetingTips",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "paycheck to paycheck",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "payday routine",
+      "budgeting tips"
+    ],
+    "alt_text": "Breakdown card: How One $2,340 Paycheck Covers the Last Week of December. Paycheck $2,340; Half the rent -$625; Groceries -$210; Gas and bus -$95; Phone and internet -$115; Card minimums -$140; January electric set aside -$160; Kid and pet costs."
+  },
+  "solution": {
+    "summary": "Move January's electric money out of checking today. One adult, small US city, paid every two weeks, rent split across both checks",
+    "steps": [
+      {
+        "action": "Move",
+        "detail": "Move January's electric money out of checking today."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Paycheck",
+          "amount": 2340
+        },
+        {
+          "label": "Half the rent",
+          "amount": -625
+        },
+        {
+          "label": "Groceries",
+          "amount": -210
+        },
+        {
+          "label": "Gas and bus",
+          "amount": -95
+        },
+        {
+          "label": "Phone and internet",
+          "amount": -115
+        },
+        {
+          "label": "Card minimums",
+          "amount": -140,
+          "highlight": true
+        },
+        {
+          "label": "January electric set aside",
+          "amount": -160,
+          "highlight": true
+        },
+        {
+          "label": "Kid and pet costs",
+          "amount": -120
+        },
+        {
+          "label": "Buffer until payday",
+          "amount": -300
+        }
+      ],
+      "result_label": "Free to save",
+      "result_amount": 575,
+      "assumptions": "One adult, small US city, paid every two weeks, rent split across both checks. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How One $2,340 Paycheck Covers the Last Week of December",
+    "subheadline": "One adult, small US city, paid every two weeks, rent split across both checks",
+    "highlight_number": "$575",
+    "actionable_step": "Move January's electric money out of checking today.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about workers living from one payday to the next",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Move January's electric money out of checking today."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:2",
+  "_library_id": "64a203f0",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

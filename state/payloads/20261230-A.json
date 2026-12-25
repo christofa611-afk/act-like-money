@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-30",
+  "slot": "morning",
+  "post_id": "20261230-A",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Households running on one income",
+    "statement": "One salary, four people's worth of bills, and a new year that costs more.",
+    "real_world_scenario": "One salary, four people's worth of bills, and a new year that costs more. Take-home pay: $4,150. Two adults, one child, mid-size Canadian city, one take-home pay.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "hook": {
+    "text_overlay": "A $4,150 Month on One Income, Before the New Year Resets It",
+    "open_loop_first_3s": "One salary, four people's worth of bills, and a new year that costs more.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which line would be the hardest to shrink in your house?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "One salary, four people's worth of bills, and a new year that costs more.\n\nStart with $4,150. The biggest bites are rent at $1,750 and groceries at $820. When every line is paid, left to plan: $230/mo.\n\nThis week: write these eight lines for your own house tonight.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich line would be the hardest to shrink in your house?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SingleIncome",
+    "#OneIncomeFamily",
+    "#FamilyBudget"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "single income",
+      "one income family",
+      "family budget"
+    ],
+    "alt_text": "Breakdown card: A $4,150 Month on One Income, Before the New Year Resets It. Take-home pay $4,150; Rent -$1,750; Groceries -$820; Car, gas, insurance -$560; Heat and power -$210; Phones and internet -$165; Child costs -$190; Debt payment -$225."
+  },
+  "solution": {
+    "summary": "Write these eight lines for your own house tonight. Two adults, one child, mid-size Canadian city, one take-home pay",
+    "steps": [
+      {
+        "action": "Write",
+        "detail": "Write these eight lines for your own house tonight."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "Take-home pay",
+          "amount": 4150
+        },
+        {
+          "label": "Rent",
+          "amount": -1750
+        },
+        {
+          "label": "Groceries",
+          "amount": -820
+        },
+        {
+          "label": "Car, gas, insurance",
+          "amount": -560
+        },
+        {
+          "label": "Heat and power",
+          "amount": -210
+        },
+        {
+          "label": "Phones and internet",
+          "amount": -165
+        },
+        {
+          "label": "Child costs",
+          "amount": -190
+        },
+        {
+          "label": "Debt payment",
+          "amount": -225,
+          "highlight": true
+        }
+      ],
+      "result_label": "Left to plan",
+      "result_amount": 230,
+      "assumptions": "Two adults, one child, mid-size Canadian city, one take-home pay. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "A $4,150 Month on One Income, Before the New Year Resets It",
+    "subheadline": "Two adults, one child, mid-size Canadian city, one take-home pay",
+    "highlight_number": "$230/mo",
+    "actionable_step": "Write these eight lines for your own house tonight.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households running on one income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Write these eight lines for your own house tonight."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:5",
+  "_library_id": "17f41bd8",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

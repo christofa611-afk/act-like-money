@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-31",
+  "slot": "midday",
+  "post_id": "20261231-B",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Households running on one income",
+    "statement": "No resolutions. Just open your bank app before the party starts.",
+    "real_world_scenario": "No resolutions. Just open your bank app before the party starts. Payday and bill pressure: Number one: what came in this year, after tax.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "It's 11 PM. Check these three numbers.",
+    "open_loop_first_3s": "No resolutions. Just open your bank app before the party starts.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which of those three numbers do you want to change most?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "It's 11 PM. Check these three numbers.\n\nNo resolutions. Just open your bank app before the party starts. Number one: what came in this year, after tax.\n\nNumber two: what you still owe, all of it, on one line. Number three: what you've got saved, even if it's $12. That's your starting line. Next New Year's Eve you'll have something to compare it to.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of those three numbers do you want to change most?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#FamilyBudget",
+    "#SingleIncome",
+    "#OneIncomeFamily"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "single income",
+      "one income family",
+      "family budget"
+    ],
+    "alt_text": "Vertical Reel: It's 11 PM. Check these three numbers.. No resolutions. Just open your bank app before the party starts."
+  },
+  "solution": {
+    "summary": "Number one: what came in this year, after tax.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Number one: what came in this year, after tax."
+      },
+      {
+        "action": "Do this",
+        "detail": "Number two: what you still owe, all of it, on one line."
+      },
+      {
+        "action": "Do this",
+        "detail": "Number three: what you've got saved, even if it's $12."
+      },
+      {
+        "action": "Do this",
+        "detail": "That's your starting line. Next New Year's Eve you'll have something to compare it to."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 12.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 12.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 24.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "It's 11 PM. Check these three numbers.",
+        "on_screen_text": "It's 11 PM. Check these three numbers.",
+        "broll_query": "evening living room string lights"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.9,
+        "voiceover": "No resolutions. Just open your bank app before the party starts.",
+        "on_screen_text": "No resolutions tonight",
+        "broll_query": "evening living room string lights"
+      },
+      {
+        "t_start": 6.9,
+        "t_end": 10.5,
+        "voiceover": "Number one: what came in this year, after tax.",
+        "on_screen_text": "1. What came in",
+        "broll_query": "laptop kitchen evening"
+      },
+      {
+        "t_start": 10.5,
+        "t_end": 15.3,
+        "voiceover": "Number two: what you still owe, all of it, on one line.",
+        "on_screen_text": "2. What you owe",
+        "broll_query": "notebook pen lamp"
+      },
+      {
+        "t_start": 15.3,
+        "t_end": 19.3,
+        "voiceover": "Number three: what you've got saved, even if it's $12.",
+        "on_screen_text": "3. What you've saved",
+        "broll_query": "savings jar shelf"
+      },
+      {
+        "t_start": 19.3,
+        "t_end": 25.3,
+        "voiceover": "That's your starting line. Next New Year's Eve you'll have something to compare it to.",
+        "on_screen_text": "Your starting line",
+        "broll_query": "fireworks city distance night"
+      }
+    ],
+    "target_duration_s": 25.3,
+    "end_payoff": "That's your starting line. Next New Year's Eve you'll have something to compare it to."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "It's 11 PM. Check these three numbers. No resolutions. Just open your bank app before the party starts. Number one: what came in this year, after tax. Number two: what you still owe, all of it, on one line. Number three: what you've got saved, even if it's $12. That's your starting line. Next New Year's Eve you'll have something to compare it to."
+  },
+  "broll": {
+    "queries": [
+      "evening living room string lights",
+      "laptop kitchen evening",
+      "notebook pen lamp",
+      "savings jar shelf",
+      "fireworks city distance night"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households running on one income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Number one: what came in this year, after tax."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2026-12.txt:11",
+  "_library_id": "65e31fba",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

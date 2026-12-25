@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-03",
+  "slot": "midday",
+  "post_id": "20270103-B",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Households squeezed by rising living costs",
+    "statement": "If you've stood in the kitchen choosing between the two, you're not alone.",
+    "real_world_scenario": "If you've stood in the kitchen choosing between the two, you're not alone. Payday and bill pressure: Ring your energy supplier before you miss a payment and ask about hardship help.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Heating or eating? Do this first.",
+    "open_loop_first_3s": "If you've stood in the kitchen choosing between the two, you're not alone.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What keeps your place warm without the heating on?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Heating or eating? Do this first.\n\nIf you've stood in the kitchen choosing between the two, you're not alone. Ring your energy supplier before you miss a payment and ask about hardship help.\n\nThen heat the person, not the house. A hot water bottle costs pennies to fill. Keep one room warm and shut the doors. And ask your council what local support is open right now. Funds change through the year.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat keeps your place warm without the heating on?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#CostOfLiving",
+    "#SaveMoney",
+    "#HouseholdBudget"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "cost of living",
+      "save money",
+      "household budget"
+    ],
+    "alt_text": "Vertical Reel: Heating or eating? Do this first.. If you've stood in the kitchen choosing between the two, you're not alone."
+  },
+  "solution": {
+    "summary": "Ring your energy supplier before you miss a payment and ask about hardship help.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Ring your energy supplier before you miss a payment and ask about hardship help."
+      },
+      {
+        "action": "Do this",
+        "detail": "Then heat the person, not the house. A hot water bottle costs pennies to fill."
+      },
+      {
+        "action": "Do this",
+        "detail": "Keep one room warm and shut the doors."
+      },
+      {
+        "action": "Do this",
+        "detail": "And ask your council what local support is open right now. Funds change through the year."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Heating or eating? Do this first.",
+        "on_screen_text": "Heating or eating? Do this first.",
+        "broll_query": "cold kitchen window winter"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.7,
+        "voiceover": "If you've stood in the kitchen choosing between the two, you're not alone.",
+        "on_screen_text": "You're not alone",
+        "broll_query": "cold kitchen window winter"
+      },
+      {
+        "t_start": 7.7,
+        "t_end": 13.3,
+        "voiceover": "Ring your energy supplier before you miss a payment and ask about hardship help.",
+        "on_screen_text": "Ring your supplier",
+        "broll_query": "phone call home winter"
+      },
+      {
+        "t_start": 13.3,
+        "t_end": 19.3,
+        "voiceover": "Then heat the person, not the house. A hot water bottle costs pennies to fill.",
+        "on_screen_text": "Heat the person",
+        "broll_query": "blanket sofa evening tea"
+      },
+      {
+        "t_start": 19.3,
+        "t_end": 22.5,
+        "voiceover": "Keep one room warm and shut the doors.",
+        "on_screen_text": "One warm room",
+        "broll_query": "living room lamp evening"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 28.9,
+        "voiceover": "And ask your council what local support is open right now. Funds change through the year.",
+        "on_screen_text": "Ask your council",
+        "broll_query": "town street winter"
+      }
+    ],
+    "target_duration_s": 28.9,
+    "end_payoff": "And ask your council what local support is open right now. Funds change through the year."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "Heating or eating? Do this first. If you've stood in the kitchen choosing between the two, you're not alone. Ring your energy supplier before you miss a payment and ask about hardship help. Then heat the person, not the house. A hot water bottle costs pennies to fill. Keep one room warm and shut the doors. And ask your council what local support is open right now. Funds change through the year."
+  },
+  "broll": {
+    "queries": [
+      "cold kitchen window winter",
+      "phone call home winter",
+      "blanket sofa evening tea",
+      "living room lamp evening",
+      "town street winter"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households squeezed by rising living costs",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Ring your energy supplier before you miss a payment and ask about hardship help."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [
+    "[hook_concrete] hook should carry a number or speak to 'you'"
+  ],
+  "_source": "library:2027-01.txt:35",
+  "_library_id": "5358c6d5",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

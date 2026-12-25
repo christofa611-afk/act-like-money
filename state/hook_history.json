@@ -178,5 +178,155 @@
     "format": "C",
     "hook": "Stuck with a $1,200 credit\u2011card shock?",
     "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-27",
+    "format": "A",
+    "hook": "How One $2,340 Paycheck Covers the Last Week of December",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2026-12-27",
+    "format": "B",
+    "hook": "December cost you $900. January knows.",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-27",
+    "format": "C",
+    "hook": "You've got four days. Do these first.",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-28",
+    "format": "A",
+    "hook": "The Real Cost of a \u00a3900 Christmas on a Credit Card",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2026-12-28",
+    "format": "B",
+    "hook": "Payday came early. January is long.",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2026-12-28",
+    "format": "C",
+    "hook": "Paid early? January just got six weeks long.",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2026-12-29",
+    "format": "A",
+    "hook": "The $1,000 Starter Fund, Split Into 5 Small Moves",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2026-12-29",
+    "format": "B",
+    "hook": "Starting over at 44 feels embarrassing.",
+    "category": "starting_over_40plus"
+  },
+  {
+    "date": "2026-12-29",
+    "format": "C",
+    "hook": "There's $20 of dinner in your fridge.",
+    "category": "low_income_budgeting"
+  },
+  {
+    "date": "2026-12-30",
+    "format": "A",
+    "hook": "A $4,150 Month on One Income, Before the New Year Resets It",
+    "category": "single_income_budget"
+  },
+  {
+    "date": "2026-12-30",
+    "format": "B",
+    "hook": "Your savings goal is too big.",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2026-12-30",
+    "format": "C",
+    "hook": "You're not too late for super. Really.",
+    "category": "retirement_catchup_40plus"
+  },
+  {
+    "date": "2026-12-31",
+    "format": "A",
+    "hook": "Starting at 47 With $0: What $250 a Month Can Become",
+    "category": "retirement_catchup_40plus"
+  },
+  {
+    "date": "2026-12-31",
+    "format": "B",
+    "hook": "It's 11 PM. Check these three numbers.",
+    "category": "single_income_budget"
+  },
+  {
+    "date": "2026-12-31",
+    "format": "C",
+    "hook": "Your resolution won't survive January 9th.",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "A",
+    "hook": "The 5 Mini Funds That Stop January Surprises",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "B",
+    "hook": "I'd do this with $80 left.",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2027-01-01",
+    "format": "C",
+    "hook": "Your card just had its best Christmas ever.",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2027-01-02",
+    "format": "A",
+    "hook": "A $1,557 Paycheck, Divided Before You Touch It",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2027-01-02",
+    "format": "B",
+    "hook": "Broke by Thursday? Three paycheck rules.",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2027-01-02",
+    "format": "C",
+    "hook": "Zero spare cash? You can still save.",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2027-01-03",
+    "format": "B",
+    "hook": "Heating or eating? Do this first.",
+    "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-03",
+    "format": "C",
+    "hook": "You're 45 with nothing saved. Start here.",
+    "category": "retirement_catchup_40plus"
+  },
+  {
+    "date": "2027-01-04",
+    "format": "B",
+    "hook": "You're 52 with no pension.",
+    "category": "retirement_catchup_40plus"
+  },
+  {
+    "date": "2027-01-04",
+    "format": "C",
+    "hook": "You're not fighting about the pizza.",
+    "category": "single_income_budget"
   }
 ]
