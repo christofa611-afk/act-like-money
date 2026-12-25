@@ -225,6 +225,8 @@ def _reel(e: dict, day: date) -> dict:
     nums = _money(" ".join(s["voiceover"] for s in out)) or [1, 1]
     items_ = [{"label": f"Figure {i + 1} in the script", "amount": a} for i, a in enumerate((nums + nums)[:max(2, min(12, len(nums)))])]
     p = _base(e, day, hook, pain, question)
+    if e["format"] == "C":  # the big card says what the voice says; the title stays in the header pill
+        p["hook"].update(text_overlay=_cut(pain, 90), open_loop_first_3s=_cut(hook, 140))
     p["pain_point"]["real_world_scenario"] = _cut(f"{pain} Payday and bill pressure: {fixes[0]}", 400)
     p["solution"] = _solution(e, fixes[0], fixes[:10], items_, "Figures used in the script", round(sum(i["amount"] for i in items_), 2),
                               "Rounded figures spoken in the Reel, listed for reference; prices vary by area.")
