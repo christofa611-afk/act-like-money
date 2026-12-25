@@ -169,7 +169,7 @@ def token_status() -> dict:
     granted = set(d.get("scopes") or [])
     out = {"valid": bool(d.get("is_valid")), "type": d.get("type"), "expires_at": d.get("expires_at"),
            "data_access_expires_at": d.get("data_access_expires_at"), "missing": sorted(NEEDED_PERMISSIONS - granted),
-           "granted": sorted(granted)}
+           "granted": sorted(granted), "app": d.get("application"), "app_id": d.get("app_id")}
     out["ok"] = out["valid"] and not out["missing"]
     return out
 
