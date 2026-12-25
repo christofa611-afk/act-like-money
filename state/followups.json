@@ -20,7 +20,7 @@
     "label": true,
     "commented": false,
     "labelled": false,
-    "attempts": 6,
+    "attempts": 0,
     "fb_object_id": "122097977631590631",
     "last_error": "label: 122097977631590631: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'A2Y_RvbwkLKN3RadlT331Px'} | comment: 122097977631590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AlzkKixNF4JXlY103nFeKFx'}"
   },
@@ -31,7 +31,7 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 6,
+    "attempts": 0,
     "fb_object_id": "122097519951590631",
     "last_error": "comment: 122097519951590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AnnE7pQNvsSGGJT8zhk8z4v'}"
   },
@@ -42,14 +42,14 @@
     "label": false,
     "commented": false,
     "labelled": true,
-    "attempts": 6,
+    "attempts": 0,
     "fb_object_id": "122097520107590631",
     "last_error": "comment: 122097520107590631/comments: HTTP 400 {'message': '(#12) singular statuses API is deprecated for versions v2.4 and higher', 'type': 'OAuthException', 'code': 12, 'fbtrace_id': 'AoVX35Y0GN3XJZiYRp-qOnA'}"
   },
   {
     "commented": false,
     "labelled": false,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261219-A",
     "buffer_id": "6b24c1e251188606e615fc3f",
     "due_ts": 1797683400,
@@ -61,7 +61,7 @@
   {
     "commented": false,
     "labelled": true,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261219-B",
     "fb_object_id": "122097706617590631",
     "due_ts": 1797700500,
@@ -72,7 +72,7 @@
   {
     "commented": false,
     "labelled": true,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261219-C",
     "fb_object_id": "122097710907590631",
     "due_ts": 1797726600,
@@ -83,7 +83,7 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261220-A",
     "buffer_id": "6b26577226775268ff42b598",
     "due_ts": 1797769800,
@@ -95,7 +95,7 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261221-A",
     "buffer_id": "6b27aa25c7a6e541bd28a1a0",
     "due_ts": 1797856200,
@@ -107,7 +107,7 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261222-A",
     "buffer_id": "6b291393ef20f70279abf147",
     "due_ts": 1797942600,
@@ -119,7 +119,7 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 6,
+    "attempts": 0,
     "post_id": "20261223-A",
     "buffer_id": "6b2a62390a319e7d228e00b2",
     "due_ts": 1798029000,
@@ -131,7 +131,7 @@
   {
     "commented": false,
     "labelled": false,
-    "attempts": 3,
+    "attempts": 0,
     "post_id": "20261224-A",
     "buffer_id": "6b2bb19814f0d75afdc66d2f",
     "due_ts": 1798115400,

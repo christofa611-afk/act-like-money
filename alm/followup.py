@@ -116,6 +116,9 @@ def run() -> dict:
         _recover_drafts(log)
     except Exception as exc:  # noqa: BLE001
         log.append(f"draft recovery error: {str(exc)[:200]}")
+    if not meta_graph.has_page_token():
+        log.append("waiting: the token has no access to the Act Like Money Page (comments/pins/labels paused, not counted as attempts)")
+        return {"log": log}
     items, now, links = load(), time.time(), None
     for it in items:
         if (it["commented"] and it["labelled"]) or it["attempts"] >= 6 or now < it.get("due_ts", 0) + GRACE_S:
