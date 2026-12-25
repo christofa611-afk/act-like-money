@@ -98,11 +98,15 @@ def upload_file(path: str, org_id: str) -> str:
 
 
 def due_at(payload: dict) -> str:
+    """Go-live time: the country's own local hour (region_times), or the default slot time."""
     cfg = settings()
-    tz = ZoneInfo(cfg["timezone"])
-    hh, mm = map(int, cfg["daily_slots"][payload["format"]]["local_time"].split(":"))
+    fmt = payload["format"]
+    region = ((payload.get("pain_point") or {}).get("region_focus") or [None])[0]
+    local = cfg.get("region_times", {}).get(region)
+    zone, clock = (local["timezone"], local[fmt]) if local else (cfg["timezone"], cfg["daily_slots"][fmt]["local_time"])
+    hh, mm = map(int, clock.split(":"))
     d = date.fromisoformat(payload["publish_date"])
-    return datetime(d.year, d.month, d.day, hh, mm, tzinfo=tz).isoformat()
+    return datetime(d.year, d.month, d.day, hh, mm, tzinfo=ZoneInfo(zone)).isoformat()
 
 
 def build_input(payload: dict, asset_id: str, channel_id: str) -> dict:
