@@ -89,7 +89,11 @@
     "_first_comment_note": "Buffer's firstComment is not on the Free plan. With false, the pinned comment is sent to you in the daily Quality Gate to paste + pin manually (pinning has no API anyway). Set true on a paid Buffer plan.",
     "graph_api_version": "v27.0",
     "use_graph_ai_label_edit": false,
-    "_graph_note": "Graph API v27 reportedly accepts is_ai_generated on POST /{page-post-id} (edit-only). Not verified against Meta's own docs; leave false until you confirm it on your Page."
+    "_graph_note": "Graph API v27 reportedly accepts is_ai_generated on POST /{page-post-id} (edit-only). Not verified against Meta's own docs; leave false until you confirm it on your Page.",
+    "fill_ahead_days": 10,
+    "run_budget_minutes": 40,
+    "buffer_cards_ahead_max": 8,
+    "_fill_note": "With library/ present, each run tops up the queue up to fill_ahead_days ahead (reels on Facebook, cards in Buffer capped for the free plan). Idempotent."
   },
   "alerts": {
     "channel": "email_or_webhook",

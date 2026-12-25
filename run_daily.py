@@ -85,13 +85,24 @@ def render_and_queue(payload: dict, tmp: Path, dry: bool, stub: bool) -> dict:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--date", default=(date.today() + timedelta(days=1)).isoformat())
+    ap.add_argument("--date", default=None, help="build only this date (default: tomorrow, plus fill-ahead days)")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--offline", action="store_true", help="use examples/sample_format_*.json instead of the LLM")
     ap.add_argument("--stub", action="store_true", help="test footage + tone instead of stock video + TTS")
     ap.add_argument("--out", default="out")
     a = ap.parse_args(argv)
-    day = date.fromisoformat(a.date)
+    started = time.time()
+    cfg_pub = json.loads((ROOT / "config" / "settings.json").read_text()).get("publishing", {})
+    tomorrow = date.today() + timedelta(days=1)
+    if a.date:
+        days = [date.fromisoformat(a.date)]
+    else:
+        # With the pre-written content library, keep a rolling queue several days ahead so a missed
+        # GitHub run never costs a post. Without it (LLM only), build tomorrow only.
+        ahead = int(cfg_pub.get("fill_ahead_days", 10)) if (ROOT / "library").exists() else 1
+        days = [tomorrow + timedelta(days=k) for k in range(max(1, ahead))]
+    budget_s = int(cfg_pub.get("run_budget_minutes", 40)) * 60
+    card_cap = int(cfg_pub.get("buffer_cards_ahead_max", 8))  # Buffer Free holds 10 queued posts
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     PAYLOADS.mkdir(parents=True, exist_ok=True)
@@ -118,37 +129,50 @@ def main(argv=None) -> int:
                     failures.append(r["post_id"])
                 items.append(it)
 
-        already = set()
+        already, cards_queued = set(), 0
         if not a.dry_run:  # idempotent: a backup or repeated run never double-posts a day
             pubf = STATE / "published.json"
-            already = {p_["post_id"] for p_ in (json.loads(pubf.read_text()) if pubf.exists() else [])}
-        for i, fmt in enumerate(("A", "B", "C")):
-            if f"{day:%Y%m%d}-{fmt}" in already:
-                print(f"[{fmt}] already queued for {day}, skipping", file=sys.stderr)
-                continue
-            if i and not a.offline:
-                time.sleep(60)  # let Groq's free tokens-per-minute window reset between posts
-            heartbeat("generate", format=fmt)
-            offline = ROOT / "examples" / f"sample_format_{fmt.lower()}.json" if a.offline else None
-            payload, log = generate(fmt, day, brief, offline, commit=not a.dry_run)
-            print(f"[{fmt}] " + " | ".join(log), file=sys.stderr)
-            if not payload:
-                failures.append(f"{day}-{fmt}: no valid payload")
-                continue
-            (PAYLOADS / f"{payload['post_id']}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False))
-            (out / f"{payload['post_id']}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False))
-            heartbeat("render_queue", format=fmt)
-            try:
-                it = render_and_queue(payload, tmp, a.dry_run, a.stub)
-            except Exception as exc:  # noqa: BLE001
-                it = {"payload": payload, "queue": {"ok": False, "error": f"render failed: {exc}"[:400]}}
-            if a.dry_run and it.get("media"):  # keep previews when testing
-                dest = out / Path(it["media"]).name
-                dest.write_bytes(Path(it["media"]).read_bytes())
-                it["media"] = str(dest)
-            if not it["queue"]["ok"] and not a.dry_run:
-                failures.append(f"{payload['post_id']}: {it['queue']['error']}")
-            items.append(it)
+            pub = json.loads(pubf.read_text()) if pubf.exists() else []
+            already = {p_["post_id"] for p_ in pub}
+            now_iso = datetime.now(timezone.utc).isoformat()
+            cards_queued = sum(1 for p_ in pub if p_.get("buffer_id") and p_.get("status") == "scheduled"
+                               and p_.get("dueAt", "") > now_iso)
+        used_llm = False
+        for day in days:
+            for fmt in ("A", "B", "C"):
+                if f"{day:%Y%m%d}-{fmt}" in already:
+                    continue
+                if day != tomorrow and time.time() - started > budget_s:
+                    print(f"time budget reached; {day} {fmt} left for the next run", file=sys.stderr)
+                    break
+                if fmt == "A" and day != tomorrow and cards_queued >= card_cap:
+                    continue  # Buffer queue full; a later run adds it
+                if used_llm and not a.offline:
+                    time.sleep(60)  # let Groq's free tokens-per-minute window reset between LLM posts
+                heartbeat("generate", format=fmt, day=day.isoformat())
+                offline = ROOT / "examples" / f"sample_format_{fmt.lower()}.json" if a.offline else None
+                payload, log = generate(fmt, day, brief, offline, commit=not a.dry_run)
+                used_llm = not str((payload or {}).get("_source", "")).startswith("library:")
+                print(f"[{day} {fmt}] " + " | ".join(log), file=sys.stderr)
+                if not payload:
+                    failures.append(f"{day}-{fmt}: no valid payload")
+                    continue
+                (PAYLOADS / f"{payload['post_id']}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False))
+                (out / f"{payload['post_id']}.json").write_text(json.dumps(payload, indent=2, ensure_ascii=False))
+                heartbeat("render_queue", format=fmt, day=day.isoformat())
+                try:
+                    it = render_and_queue(payload, tmp, a.dry_run, a.stub)
+                except Exception as exc:  # noqa: BLE001
+                    it = {"payload": payload, "queue": {"ok": False, "error": f"render failed: {exc}"[:400]}}
+                if a.dry_run and it.get("media"):  # keep previews when testing
+                    dest = out / Path(it["media"]).name
+                    dest.write_bytes(Path(it["media"]).read_bytes())
+                    it["media"] = str(dest)
+                if not it["queue"]["ok"] and not a.dry_run:
+                    failures.append(f"{payload['post_id']}: {it['queue']['error']}")
+                elif fmt == "A":
+                    cards_queued += 1
+                items.append(it)
 
         heartbeat("quality_gate")
         md = quality_gate.build(items)
