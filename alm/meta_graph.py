@@ -37,6 +37,7 @@ def enabled() -> bool:
 
 
 _PAGE_TOKEN: str | None = None
+_IS_PAGE = False
 
 
 def _tok() -> str:
@@ -74,6 +75,8 @@ def _tok() -> str:
                   or acc.get("error", {}).get("message", "no pages"))
             pt = next((p_.get("access_token") for p_ in pages if p_.get("id") == page_id()), None)
         if pt:
+            global _IS_PAGE
+            _IS_PAGE = True
             if os.environ.get("GITHUB_ACTIONS"):
                 print(f"::add-mask::{pt}", flush=True)  # keep the derived Page token out of public logs
             _PAGE_TOKEN = pt
@@ -226,3 +229,11 @@ def pin_comment(comment_id: str) -> bool:
         return bool(_post(comment_id, {"is_pinned": "true"}).get("success"))
     except GraphError:
         return False
+
+
+def has_page_token() -> bool:
+    """True when we hold the Act Like Money Page's own token (needed to post Reels and comments)."""
+    if not enabled():
+        return False
+    _tok()
+    return _IS_PAGE

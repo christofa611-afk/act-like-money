@@ -7,6 +7,7 @@ State: state/followups.json (one item per post; retried up to 6 times).
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 import sys
 import time
@@ -61,11 +62,61 @@ def _cancel(log: list) -> None:
     CANCEL.write_text(json.dumps(left))
 
 
+def _recover_drafts(log: list) -> None:
+    """Reels parked as Buffer drafts (because Facebook refused them at build time) are moved
+    onto Facebook with the AI label as soon as the Page token works, if their slot is still ahead."""
+    import tempfile
+    import requests
+    from datetime import datetime, timezone
+    from .buffer_client import PUBLISHED, _read, _write, gql
+    pub = _read(PUBLISHED, [])
+    now = time.time()
+    todo = [p for p in pub if p.get("status") == "draft" and p.get("buffer_id")
+            and datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")).timestamp() > now + 20 * 60]
+    if not todo or not meta_graph.has_page_token():
+        if todo:
+            log.append(f"{len(todo)} reel draft(s) waiting: no Page token for Act Like Money yet")
+        return
+    q = """query P($input: PostsInput!, $first: Int) { posts(first: $first, input: $input) {
+           edges { node { id assets { __typename source } } } } }"""
+    data = gql(q, {"first": 50, "input": {"organizationId": os.environ["BUFFER_ORG_ID"],
+                                          "filter": {"status": "draft", "channelIds": [os.environ["BUFFER_CHANNEL_ID"]]}}})
+    src = {e["node"]["id"]: next((a.get("source") for a in e["node"].get("assets") or []
+                                  if a.get("__typename") == "VideoAsset"), None) for e in data["posts"]["edges"]}
+    for p in todo:
+        url = src.get(p["buffer_id"])
+        pf = Path(__file__).resolve().parent.parent / "state" / "payloads" / f"{p['post_id']}.json"
+        if not url or not pf.exists():
+            continue
+        payload = json.loads(pf.read_text())
+        ts = int(datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")).timestamp())
+        text = payload["caption"]["body"].rstrip() + "\n\n" + " ".join(payload.get("hashtags", []))
+        try:
+            with tempfile.NamedTemporaryFile(suffix=".mp4") as f:
+                r = requests.get(url, timeout=180); r.raise_for_status()
+                f.write(r.content); f.flush()
+                res = meta_graph.schedule_reel(f.name, text, ts, ai_generated=True)
+        except Exception as exc:  # noqa: BLE001
+            log.append(f"{p['post_id']}: draft recovery failed: {str(exc)[:200]}")
+            continue
+        oid = res.get("post_id") or res["video_id"]
+        p.update({"status": "scheduled", "fb_object_id": oid, "recovered_from_buffer": p.pop("buffer_id")})
+        add({"post_id": p["post_id"], "fb_object_id": oid, "due_ts": ts,
+             "comment": (payload.get("affiliate") or {}).get("pinned_comment"), "label": False})
+        log.append(f"{p['post_id']}: recovered draft -> scheduled on Facebook with AI label")
+    _write(PUBLISHED, pub)
+
+
 def run() -> dict:
     if not meta_graph.enabled():
         return {"skipped": "META_PAGE_TOKEN not set"}
-    items, now, links, log = load(), time.time(), None, []
+    log = []
     _cancel(log)
+    try:
+        _recover_drafts(log)
+    except Exception as exc:  # noqa: BLE001
+        log.append(f"draft recovery error: {str(exc)[:200]}")
+    items, now, links = load(), time.time(), None
     for it in items:
         if (it["commented"] and it["labelled"]) or it["attempts"] >= 6 or now < it.get("due_ts", 0) + GRACE_S:
             continue

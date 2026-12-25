@@ -144,6 +144,7 @@ def assemble(payload: dict, out_path: str, stub: bool = False) -> dict:
     with tempfile.TemporaryDirectory(prefix="alm_") as tmp:
         tmp = Path(tmp)
         timeline, t = [], 0.0
+        last_src = None
         vparts, aparts = [], []
         for i, seg in enumerate(segs):
             mp3 = str(tmp / f"v{i}.mp3")
@@ -184,8 +185,19 @@ def assemble(payload: dict, out_path: str, stub: bool = False) -> dict:
                         report["segments"].append({"query": q, "clip": c["id"], "credit": c["credit"],
                                                    "res": f"{c['w']}x{c['h']}"})
                         break
+                if not clip_path:  # last resorts so one hard scene never costs the whole reel
+                    try:
+                        from .ai_visuals import make_clip as _mk
+                        c = _mk(seg, payload, dur, tmp, i, allow_ai_video=False)
+                        clip_path = c["path"]
+                        report["segments"].append({"source": c["source"], "prompt": c["prompt"][-160:]})
+                    except Exception:  # noqa: BLE001
+                        if last_src:
+                            clip_path = last_src
+                            report["segments"].append({"source": "reused_previous_clip"})
                 if not clip_path:
                     raise RuntimeError(f"no clean 1080p+ footage for segment {i} ('{seg['broll_query']}')")
+            last_src = clip_path
             part = str(tmp / f"p{i}.mp4")
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip_path, "-t", f"{dur:.3f}", "-an",
                  "-vf", _clip_filter(i == 0), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", part])
