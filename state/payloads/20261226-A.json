@@ -1,0 +1,304 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2026-12-26",
+  "slot": "morning",
+  "pain_point": {
+    "category": "single_parent_costs",
+    "audience_segment": "Single‑parent households juggling rent, childcare and groceries on one paycheck",
+    "statement": "My €1,800 paycheck disappears the moment rent, childcare and the grocery bill hit, leaving nothing for anything else.",
+    "real_world_scenario": "You receive your net €1,800 salary, then rent €700, childcare €300, utilities €120, groceries €300, transport €100 and a €80 debt payment are due the same week.",
+    "region_focus": [
+      "EU"
+    ]
+  },
+  "solution": {
+    "summary": "Trim a few monthly costs and redirect the freed cash into a tiny emergency stash.",
+    "steps": [
+      {
+        "action": "Track",
+        "detail": "Write down every grocery receipt for the next week and note items over €5 to cut."
+      },
+      {
+        "action": "Swap",
+        "detail": "Ask the childcare centre about a co‑op discount or share a babysitter with another parent to shave €100 off."
+      },
+      {
+        "action": "Automate",
+        "detail": "Set up a standing €40 transfer to a savings account each payday."
+      }
+    ],
+    "realistic_math": {
+      "currency": "EUR",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 1800
+        },
+        {
+          "label": "Rent",
+          "amount": -700
+        },
+        {
+          "label": "Utilities",
+          "amount": -120
+        },
+        {
+          "label": "Childcare",
+          "amount": -300,
+          "highlight": true
+        },
+        {
+          "label": "Groceries",
+          "amount": -300,
+          "highlight": true
+        },
+        {
+          "label": "Transport",
+          "amount": -100
+        },
+        {
+          "label": "Debt payment",
+          "amount": -80
+        }
+      ],
+      "result_label": "Left for savings",
+      "result_amount": 200,
+      "assumptions": "One adult single parent, one child, living in a mid‑tier EU city, net monthly pay €1,800."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a licensed advisor; this is general education and not personal financial advice."
+  },
+  "hook": {
+    "text_overlay": "How a €1,800 single‑parent budget still saves €200 after rent, childcare & bills",
+    "open_loop_first_3s": "Ever wonder how a single parent can still stash cash when the bills total more than the paycheck?",
+    "pattern_interrupt_visual": "Gold €200 number pops up with a quick zoom as the expenses list scrolls."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a €1,800 Single‑Parent Budget Still Saves €200 Every Month",
+    "subheadline": "Assumes one adult, one child, mid‑tier EU city, net €1,800 take‑home.",
+    "highlight_number": "€200/mo",
+    "actionable_step": "Create a €60 weekly grocery list and move the saved €40 into a savings account this week.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "caption": {
+    "body": "You just got your €1,800 paycheck, but rent €700, childcare €300, utilities €120, groceries €300, transport €100 and a €80 debt payment already ate it. There’s barely anything left for anything else.\n\nIf you line up the numbers: €1,800 income minus €700 rent, €120 utilities, €300 childcare, €300 groceries, €100 transport and €80 debt = €200 left. That €200 is the seed you can start building an emergency fund with.\n\nStart by capping your grocery spend to €60 per week and set up an automatic €40 transfer to a savings account each payday. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich monthly expense feels hardest to shrink on a single income?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which monthly expense feels hardest to shrink on a single income?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#BudgetForSingleParents"
+  ],
+  "seo": {
+    "primary_keyword": "single parent budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "emergency fund",
+      "cost of living"
+    ],
+    "alt_text": "Breakdown card showing a €1,800 single‑parent income, expenses (rent, utilities, childcare, groceries, transport, debt) and a €200 left for savings, with highlighted numbers in gold."
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Shows a realistic single‑parent cash flow and pinpoints a small savings gap you can close this week.",
+      "custom_math": "Calculated net after expenses to reveal a €200 surplus for savings.",
+      "dynamic_editing": "Gold €200 result flashes with a zoom effect to draw eye.",
+      "distinct_value": "Weekly grocery cap creates immediate extra cash for an emergency fund."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261226-A",
+  "_warnings": [],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.5,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

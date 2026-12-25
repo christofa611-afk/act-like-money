@@ -13,6 +13,10 @@ on:
         description: "Render only, don't send to Buffer"
         type: boolean
         default: false
+      date:
+        description: "Produce for this date (YYYY-MM-DD); empty = tomorrow"
+        type: string
+        default: ""
       task:
         description: "What to run"
         type: choice
@@ -74,7 +78,7 @@ jobs:
           key: footage-${{ github.run_id }}
           restore-keys: footage-
       - name: Produce + queue tomorrow's 3 posts
-        run: python run_daily.py --out out ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python run_daily.py --out out ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.date && format('--date {0}', inputs.date) || '' }}
       - name: Quality Gate to job summary
         if: always()
         run: cat out/quality_gate.md >> "$GITHUB_STEP_SUMMARY" || true

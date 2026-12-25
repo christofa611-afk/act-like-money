@@ -160,8 +160,10 @@ def repair(p: dict, fmt: str) -> dict:
         segs = c.get("segments") or []
         if segs:
             t = 0.0
-            for s in segs:  # make contiguous from 0 (zero dead air), keep each beat's length
+            for k, s in enumerate(segs):  # make contiguous from 0 (zero dead air), keep each beat's length
                 dur = max(0.5, float(s.get("t_end", 0)) - float(s.get("t_start", 0)))
+                if k == 0:
+                    dur = min(dur, 2.5)  # hook = pattern interrupt inside 2.5 s
                 s["t_start"], s["t_end"] = round(t, 2), round(t + dur, 2)
                 t += dur
             c["target_duration_s"] = segs[-1]["t_end"]

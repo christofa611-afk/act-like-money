@@ -1,0 +1,478 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2026-12-26",
+  "slot": "evening",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "Single‑income households juggling bills and credit‑card debt",
+    "statement": "My credit‑card bill just ate my whole paycheck and I don’t know how to dig out of it.",
+    "real_world_scenario": "It’s payday, you open your statement and see a $1,200 credit‑card balance after paying rent, utilities and groceries.",
+    "region_focus": [
+      "SG"
+    ]
+  },
+  "solution": {
+    "summary": "Bust the common debt myths with five tiny actions you can start this week and free up about $170 each month.",
+    "steps": [
+      {
+        "action": "Take",
+        "detail": "Move $50 you saved on groceries this week into an extra credit‑card payment."
+      },
+      {
+        "action": "Call",
+        "detail": "Phone your credit‑card issuer, request a lower interest rate or a 0 % balance transfer."
+      },
+      {
+        "action": "Download",
+        "detail": "Install a free budgeting app and log one expense each day for a week."
+      },
+      {
+        "action": "Swap",
+        "detail": "Replace one takeout meal per week with home‑cooked food to save about $20."
+      },
+      {
+        "action": "Reallocate",
+        "detail": "Shift $30 from transport and $40 from grocery budget to an additional debt payment."
+      }
+    ],
+    "realistic_math": {
+      "currency": "SGD",
+      "line_items": [
+        {
+          "label": "Grocery budget cut",
+          "amount": 50
+        },
+        {
+          "label": "Transport reallocation",
+          "amount": 30
+        },
+        {
+          "label": "Takeout swap",
+          "amount": 20
+        },
+        {
+          "label": "Interest saved",
+          "amount": 40
+        },
+        {
+          "label": "Budget‑app waste reduction",
+          "amount": 30
+        }
+      ],
+      "result_label": "Monthly cash freed",
+      "result_amount": 170,
+      "assumptions": "Based on a SGD 3,000 take‑home pay, typical rent, utilities, groceries and transport costs, and the five fixes above."
+    },
+    "timeframe": "Start each action this week and see the cash freed by next payday.",
+    "educational_disclaimer": "I’m not a licensed financial adviser. This is general education and one approach you might try."
+  },
+  "hook": {
+    "text_overlay": "Stuck with a $1,200 credit‑card shock?",
+    "open_loop_first_3s": "Number 1 is the one nobody on one income talks about.",
+    "pattern_interrupt_visual": "Quick zoom on a shocked face holding a credit‑card bill"
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Debt‑Payoff Myths That Drain One Income in 2026",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "You need a big lump sum to start paying down debt",
+        "realistic_fix": "Take $50 you saved on groceries this week and put it toward the card"
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Credit‑card interest can’t be lowered",
+        "realistic_fix": "Call your issuer, ask for a lower rate or a 0 % balance transfer"
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Budget apps are too complicated",
+        "realistic_fix": "Download a free simple app and log one expense a day"
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "You must cut all fun to pay debt",
+        "realistic_fix": "Swap takeout for home cooking, save about $20 each week"
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "You can’t pay off while covering bills",
+        "realistic_fix": "Reallocate $70 from transport and groceries to extra debt payments"
+      }
+    ],
+    "end_payoff": "Do one of these each payday and free up about $170 a month. Save this for payday and tick off one fix per paycheck.",
+    "target_duration_s": 32.5,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Stuck with a $1,200 credit‑card shock on payday? Let’s bust the myths that keep you in debt.",
+        "on_screen_text": "Stuck with a $1,200 credit‑card shock?",
+        "broll_query": "credit card bill shock"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.5,
+        "voiceover": "Myth five: You need a big lump sum to start paying down debt. Fix: Take $50 you saved on groceries this week and put it toward the card.",
+        "on_screen_text": "Myth 5 – Fix: Add $50 extra payment",
+        "broll_query": "grocery savings"
+      },
+      {
+        "t_start": 7.5,
+        "t_end": 12.5,
+        "voiceover": "Myth four: Credit‑card interest can’t be lowered. Fix: Call your issuer, ask for a lower rate or a 0 % balance transfer.",
+        "on_screen_text": "Myth 4 – Fix: Call for lower rate",
+        "broll_query": "phone call to bank"
+      },
+      {
+        "t_start": 12.5,
+        "t_end": 17.5,
+        "voiceover": "Myth three: Budget apps are too complicated. Fix: Download a free simple app and log one expense a day.",
+        "on_screen_text": "Myth 3 – Fix: Log one expense daily",
+        "broll_query": "budget app on phone"
+      },
+      {
+        "t_start": 17.5,
+        "t_end": 22.5,
+        "voiceover": "Myth two: You must cut all fun to pay debt. Fix: Swap takeout for home cooking and save about $20 each week.",
+        "on_screen_text": "Myth 2 – Fix: Home‑cook, save $20",
+        "broll_query": "home cooking"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 27.5,
+        "voiceover": "Myth one: You can’t pay off while covering bills. Fix: Reallocate $70 from transport and groceries to extra debt payments.",
+        "on_screen_text": "Myth 1 – Fix: Shift $70 to debt",
+        "broll_query": "transport cost"
+      },
+      {
+        "t_start": 27.5,
+        "t_end": 32.5,
+        "voiceover": "Do one of these each payday and free up about $170 a month. Save this for payday and tick off one fix per paycheck.",
+        "on_screen_text": "Free $170/month – Save this for payday",
+        "broll_query": "calendar with money icons"
+      }
+    ]
+  },
+  "caption": {
+    "body": "Payday hit and a $1,200 credit‑card bill ate your whole paycheck? Here are 5 myths that keep debt alive and a quick fix for each— from moving $50 of grocery savings into extra payments, to calling your issuer for a lower rate, to a simple budgeting app. Do one each payday and free up about $170 a month. Working on the income side too? A beginner guide is linked in the first comment below.\n\nWhich debt‑payoff myth have you been fighting on your own?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which debt‑payoff myth have you been fighting on your own?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below."
+  },
+  "hashtags": [
+    "#GetOutOfDebt",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff",
+    "secondary_keywords": [
+      "single income budget",
+      "paycheck to paycheck",
+      "low income budgeting",
+      "cost of living"
+    ],
+    "alt_text": "Vertical video showing a person reviewing a credit card statement and busting five common debt myths with practical fixes."
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Uses a countdown of myths with real‑world fixes that viewers can act on immediately.",
+      "custom_math": "Shows how $170 of cash is freed each month by combining small cuts and interest savings.",
+      "dynamic_editing": "Fast cuts, on‑screen numbers counting down, and zoom‑ins on phone calls keep attention high.",
+      "distinct_value": "Provides a concrete weekly action plan for single‑income households to chip away debt."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Stuck with a $1,200 credit‑card shock on payday? Let’s bust the myths that keep you in debt. Myth five: You need a big lump sum to start paying down debt. Fix: Take $50 you saved on groceries this week and put it toward the card. Myth four: Credit‑card interest can’t be lowered. Fix: Call your issuer, ask for a lower rate or a 0 % balance transfer. Myth three: Budget apps are too complicated. Fix: Download a free simple app and log one expense a day. Myth two: You must cut all fun to pay debt. Fix: Swap takeout for home cooking and save about $20 each week. Myth one: You can’t pay off while covering bills. Fix: Reallocate $70 from transport and groceries to extra debt payments. Do one of these each payday and free up about $170 a month. Save this for payday and tick off one fix per paycheck."
+  },
+  "broll": {
+    "queries": [
+      "credit card bill shock",
+      "grocery savings",
+      "phone call to bank",
+      "budget app on phone",
+      "home cooking",
+      "transport cost",
+      "calendar with money icons"
+    ],
+    "orientation": "portrait"
+  },
+  "post_id": "20261226-C",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 5.6 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 4.4 words/s is outside natural range",
+    "[pace_words_per_second] segment 4 pace 4.4 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 4.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 6 pace 4.8 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

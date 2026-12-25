@@ -47,7 +47,7 @@ def build(items: list[dict]) -> str:
                   f"- Fix: {p['solution']['summary']}",
                   f"- Media: {facts.get('res', '?')}" + (f", {facts.get('duration')}s" if p['format'] != 'A' else "")
                   + (f", loudness {loudness(media)}" if media and p['format'] != 'A' else ""),
-                  f"- Footage: {', '.join(s['clip'] + ' (' + s['res'] + ')' for s in it.get('footage', [])) or ('n/a (typography card)' if p['format'] == 'A' else 'none recorded (stub/test run)')}",
+                  f"- Footage: {', '.join((s.get('clip') or s.get('source', 'ai')) + (' (' + s['res'] + ')' if s.get('res') else '') for s in it.get('footage', [])) or ('n/a (typography card)' if p['format'] == 'A' else 'none recorded (stub/test run)')}",
                   f"- Buffer: {'queued ' + res.get('status', '') if res.get('ok') else 'NOT QUEUED: ' + str(res.get('error'))}",
                   f"- AI label: {'REQUIRED: ' + c['ai_label_reason'] if c['ai_label_required'] else 'not required (' + c['ai_label_reason'] + ')'}",
                   f"- Compliance: {sum(ch['pass'] for ch in c['checks'])}/{len(c['checks'])} checks passed"

@@ -154,5 +154,29 @@
     "format": "C",
     "hook": "5 Money Myths That Bleed Your Paycheck",
     "category": "rising_living_costs"
+  },
+  {
+    "date": "2026-12-25",
+    "format": "C",
+    "hook": "7 Money Traps for One Income Families",
+    "category": "low_income_budgeting"
+  },
+  {
+    "date": "2026-12-26",
+    "format": "A",
+    "hook": "How a \u20ac1,800 single\u2011parent budget still saves \u20ac200 after rent, childcare & bills",
+    "category": "single_parent_costs"
+  },
+  {
+    "date": "2026-12-26",
+    "format": "B",
+    "hook": "Your \u00a350 side\u2011income just vanished",
+    "category": "income_gap_side_income"
+  },
+  {
+    "date": "2026-12-26",
+    "format": "C",
+    "hook": "Stuck with a $1,200 credit\u2011card shock?",
+    "category": "debt_payoff"
   }
 ]

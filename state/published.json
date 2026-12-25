@@ -211,12 +211,53 @@
   },
   {
     "post_id": "20261225-B",
-    "buffer_id": "6b2d0494a67e7d5caa8c5038",
-    "status": "draft",
+    "status": "scheduled",
     "format": "B",
     "category": "single_income_budget",
     "slot": "midday",
     "hook": "\u20ac150 grocery bill ate my paycheck \u2013 where\u2019s the spare \u20ac50?",
-    "dueAt": "2026-12-25T17:15:00.000Z"
+    "dueAt": "2026-12-25T17:15:00.000Z",
+    "fb_object_id": "122104579875590631",
+    "recovered_from_buffer": "6b2d0494a67e7d5caa8c5038"
+  },
+  {
+    "post_id": "20261225-C",
+    "fb_object_id": "122104587105590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "7 Money Traps for One Income Families",
+    "dueAt": "2026-12-26T00:30:00+00:00"
+  },
+  {
+    "post_id": "20261226-A",
+    "buffer_id": "6b2e554cb153ef714d2340ff",
+    "status": "scheduled",
+    "format": "A",
+    "category": "single_parent_costs",
+    "slot": "morning",
+    "hook": "How a \u20ac1,800 single\u2011parent budget still saves \u20ac200 after rent, childcare & bills",
+    "dueAt": "2026-12-26T12:30:00.000Z"
+  },
+  {
+    "post_id": "20261226-B",
+    "fb_object_id": "122104655337590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "income_gap_side_income",
+    "slot": "midday",
+    "hook": "Your \u00a350 side\u2011income just vanished",
+    "dueAt": "2026-12-26T17:15:00+00:00"
+  },
+  {
+    "post_id": "20261226-C",
+    "fb_object_id": "122104657995590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "debt_payoff",
+    "slot": "evening",
+    "hook": "Stuck with a $1,200 credit\u2011card shock?",
+    "dueAt": "2026-12-27T00:30:00+00:00"
   }
 ]
