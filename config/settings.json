@@ -15,6 +15,18 @@
       "local_time": "19:30"
     }
   },
+  "region_times": {
+    "_note": "Local posting time per country for A / B / C. Chosen together so the three posts of a day never land within 90 minutes of each other, whatever the mix of countries or daylight saving. tests/test_region_times.py checks this.",
+    "US": {"timezone": "America/New_York", "A": "07:30", "B": "12:15", "C": "19:30"},
+    "CA": {"timezone": "America/Toronto", "A": "07:30", "B": "12:15", "C": "19:30"},
+    "UK": {"timezone": "Europe/London", "A": "12:45", "B": "17:30", "C": "20:45"},
+    "IE": {"timezone": "Europe/Dublin", "A": "12:45", "B": "17:30", "C": "20:45"},
+    "EU": {"timezone": "Europe/Paris", "A": "13:45", "B": "18:30", "C": "21:45"},
+    "AU": {"timezone": "Australia/Sydney", "A": "17:00", "B": "19:30", "C": "14:30"},
+    "NZ": {"timezone": "Pacific/Auckland", "A": "19:00", "B": "21:30", "C": "16:30"},
+    "SG": {"timezone": "Asia/Singapore", "A": "14:15", "B": "16:45", "C": "11:45"},
+    "AE": {"timezone": "Asia/Dubai", "A": "16:30", "B": "21:15", "C": "08:00"}
+  },
   "llm": {
     "_note": "Free tiers only, tried in order. Groq gpt-oss models use strict JSON-schema structured outputs (constrained decoding). llama-3.3-70b-versatile returned 404 on this account on 2026-12-17, so it was dropped. GitHub Models was retired 2026-07-30.",
     "providers": [
