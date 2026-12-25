@@ -240,8 +240,8 @@
             "required": ["n", "trap_or_myth", "realistic_fix"],
             "properties": {
               "n": { "type": "integer", "minimum": 1, "maximum": 10 },
-              "trap_or_myth": { "type": "string", "minLength": 5, "maxLength": 80 },
-              "realistic_fix": { "type": "string", "minLength": 10, "maxLength": 140 }
+              "trap_or_myth": { "type": "string", "minLength": 3, "maxLength": 80 },
+              "realistic_fix": { "type": "string", "minLength": 5, "maxLength": 140 }
             }
           }
         },
