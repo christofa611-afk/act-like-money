@@ -65,7 +65,23 @@ def tts_segment(text: str, voice: str, speed: float, out: str, stub: bool) -> li
              "-ar", "24000", out])
         step = dur / len(words)
         return [{"start": i * step, "end": (i + 1) * step, "word": w} for i, w in enumerate(words)]
-    return asyncio.run(_edge_tts(text, voice, speed, out))
+    # Edge TTS sometimes drops the connection (close code 1006) when many reels are voiced in a row:
+    # retry with backoff, then fall back to the other configured voices.
+    import time as _t
+    voices = [voice] + [v for v in settings()["voice"]["voices"] if v != voice]
+    last = None
+    for v in voices[:3]:
+        for wait in (0, 5, 15, 40):
+            if wait:
+                _t.sleep(wait)
+            try:
+                words = asyncio.run(_edge_tts(text, v, speed, out))
+                if words and Path(out).stat().st_size > 1000:
+                    return words
+                last = RuntimeError("empty TTS audio")
+            except Exception as exc:  # noqa: BLE001
+                last = exc
+    raise RuntimeError(f"TTS failed after retries: {last}")
 
 
 # ------------------------------------------------------------------ captions (ASS)
@@ -207,8 +223,13 @@ def assemble(payload: dict, out_path: str, stub: bool = False) -> dict:
                         if last_src:
                             clip_path = last_src
                             report["segments"].append({"source": "reused_previous_clip"})
-                if not clip_path:
-                    raise RuntimeError(f"no clean 1080p+ footage for segment {i} ('{seg['broll_query']}')")
+                if not clip_path:  # final fallback: branded moving background, the captions carry the scene
+                    clip_path = str(tmp / f"brand{i}.mp4")
+                    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                         f"gradients=s={W}x{H}:c0=0x2C3540:c1=0x1B222B:c2=0x3A4656:x0=0:y0=0:x1={W}:y1={H}:"
+                         f"speed=0.012:rate=30:d={dur + 0.5:.2f}", "-vf", "noise=alls=5:allf=t,format=yuv420p",
+                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", clip_path])
+                    report["segments"].append({"source": "brand_background"})
             last_src = clip_path
             part = str(tmp / f"p{i}.mp4")
             run(["ffmpeg", "-y", "-loglevel", "error", "-i", clip_path, "-t", f"{dur:.3f}", "-an",
