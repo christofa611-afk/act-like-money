@@ -1,0 +1,447 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2026-12-26",
+  "slot": "midday",
+  "pain_point": {
+    "category": "income_gap_side_income",
+    "audience_segment": "Single‑income households juggling rent, bills and a tiny side‑gig",
+    "statement": "My side‑income of £50 disappears and I still can’t cover my monthly debt.",
+    "real_world_scenario": "Payday arrives, you see the £50 freelance cash gone when you check the bank after paying rent, utilities and childcare.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "solution": {
+    "summary": "Add quick, low‑cost side‑hustles and trim a small subscription to cover the missing £100 this month.",
+    "steps": [
+      {
+        "action": "Sign up",
+        "detail": "Create an account on a food‑delivery platform today – it only takes a few minutes."
+      },
+      {
+        "action": "Schedule",
+        "detail": "Book two 2‑hour delivery shifts this week; at £12 per hour that’s about £48 extra."
+      },
+      {
+        "action": "List items",
+        "detail": "Take three unused things (books, gadgets) and list them on a marketplace – aim for £30 total."
+      },
+      {
+        "action": "Cancel",
+        "detail": "Identify a £20 monthly subscription you never use and cancel it now."
+      },
+      {
+        "action": "Apply",
+        "detail": "Put the extra cash straight into your debt repayment or emergency fund."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Take‑home pay",
+          "amount": 2200
+        },
+        {
+          "label": "Rent",
+          "amount": -950
+        },
+        {
+          "label": "Utilities & council tax",
+          "amount": -150
+        },
+        {
+          "label": "Groceries",
+          "amount": -250
+        },
+        {
+          "label": "Transport",
+          "amount": -120
+        },
+        {
+          "label": "Childcare",
+          "amount": -130
+        },
+        {
+          "label": "Phone & streaming",
+          "amount": -45
+        },
+        {
+          "label": "Current side‑income",
+          "amount": 50
+        },
+        {
+          "label": "Delivery shifts",
+          "amount": 48,
+          "highlight": true
+        },
+        {
+          "label": "Sell items",
+          "amount": 30,
+          "highlight": true
+        },
+        {
+          "label": "Cancelled subscription",
+          "amount": 20,
+          "highlight": true
+        }
+      ],
+      "result_label": "Net after extra side‑income",
+      "result_amount": 703,
+      "assumptions": "Based on a £2,200 net monthly salary, average UK costs, delivery pay £12 per hour, selling three items at £10 each, and a £20 monthly subscription you can cancel."
+    },
+    "timeframe": "This week",
+    "educational_disclaimer": "I’m not a licensed advisor – this is general education and you should consider your own circumstances."
+  },
+  "hook": {
+    "text_overlay": "Your £50 side‑income just vanished",
+    "open_loop_first_3s": "You’re earning £2,200 a month but after rent and bills you’re still short.",
+    "pattern_interrupt_visual": "Number slam of £50 with quick zoom"
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "target_duration_s": 25.0,
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Your £50 side‑income just vanished.",
+        "on_screen_text": "Your £50 side‑income just vanished",
+        "broll_query": "city street evening"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.0,
+        "voiceover": "You’re earning £2,200 a month, but after rent, utilities, groceries, transport and childcare you’re left with barely enough to cover debt.",
+        "on_screen_text": "£2,200 pay, big bills, still short",
+        "broll_query": "paycheck on kitchen table"
+      },
+      {
+        "t_start": 6.0,
+        "t_end": 10.0,
+        "voiceover": "Sign up for a delivery gig – two two‑hour shifts this week can bring about £48.",
+        "on_screen_text": "Two 2‑hr delivery shifts ≈ £48",
+        "broll_query": "delivery rider bike"
+      },
+      {
+        "t_start": 10.0,
+        "t_end": 14.0,
+        "voiceover": "List three unused items on an online marketplace and you could pull in £30.",
+        "on_screen_text": "Sell unused stuff ≈ £30",
+        "broll_query": "hand scanning items phone"
+      },
+      {
+        "t_start": 14.0,
+        "t_end": 18.0,
+        "voiceover": "Cancel a £20 subscription you never use.",
+        "on_screen_text": "Cancel £20 subscription",
+        "broll_query": "tablet subscription screen"
+      },
+      {
+        "t_start": 18.0,
+        "t_end": 22.0,
+        "voiceover": "That’s £98 extra – enough to close the £100 gap and keep your debt on track.",
+        "on_screen_text": "£98 extra = gap closed",
+        "broll_query": "person checking bank app"
+      },
+      {
+        "t_start": 22.0,
+        "t_end": 25.0,
+        "voiceover": "Do one of these this week and watch the gap disappear.",
+        "on_screen_text": "Act this week, close the gap",
+        "broll_query": "coffee shop laptop planning"
+      }
+    ],
+    "end_payoff": "Do one of these this week and watch the gap disappear."
+  },
+  "caption": {
+    "body": "You’ve just watched that £50 freelance cash disappear, and after rent, bills and childcare your budget feels like a black hole.\n\nOne quick delivery gig, a few items you already own, and dropping a needless £20 subscription can add almost £100 this month – enough to cover the gap and keep debt on track.\n\nStart with one of these steps today and see the difference.\n\nFull step-by-step toolkit linked in the first comment below.\n\nWhich tiny side‑hustle feels most doable for you right now?\n\nEducational example only, not financial advice.",
+    "discussion_prompt": "Which tiny side‑hustle feels most doable for you right now?",
+    "first_comment_callout": "Full step-by-step toolkit linked in the first comment below."
+  },
+  "hashtags": [
+    "#SingleIncomeBudget",
+    "#PaycheckToPaycheck",
+    "#LowIncomeBudgeting",
+    "#SideIncome",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "side income",
+      "cost of living",
+      "emergency fund",
+      "budget for single parents"
+    ],
+    "alt_text": "Vertical video showing a person checking a bank balance, delivering food on a bike, selling items online, and cancelling a subscription to illustrate closing a side‑income gap."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "Your £50 side‑income just vanished. You’re earning £2,200 a month, but after rent, utilities, groceries, transport and childcare you’re left with barely enough to cover debt. Sign up for a delivery gig – two two‑hour shifts this week can bring about £48. List three unused items on an online marketplace and you could pull in £30. Cancel a £20 subscription you never use. That’s £98 extra – enough to close the £100 gap and keep your debt on track. Do one of these this week and watch the gap disappear."
+  },
+  "broll": {
+    "queries": [
+      "city street evening",
+      "paycheck on kitchen table",
+      "delivery rider bike",
+      "hand scanning items phone",
+      "tablet subscription screen",
+      "person checking bank app",
+      "coffee shop laptop planning"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Framed the budget gap as a disappearing £50 side‑income and solved it with three concrete micro‑hustles that anyone can start this week.",
+      "custom_math": "Calculated net after fixed costs (£2,200 income minus £1,645 essential bills) and added realistic extra earnings (£48 delivery, £30 sales, £20 saved) to show a £98 boost covering the £100 shortfall.",
+      "dynamic_editing": "Fast cuts on each beat, kinetic white‑on‑dark captions, zoom‑punch on the £50 number and on‑screen money icons to highlight each cash flow.",
+      "distinct_value": "Provides a step‑by‑step weekly plan with actual UK gig rates and everyday items to sell, turning a vague side‑income gap into an actionable, measurable fix."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "post_id": "20261226-B",
+  "_warnings": [
+    "[pace_words_per_second] segment 1 pace 6.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 2 pace 4.0 words/s is outside natural range",
+    "[pace_words_per_second] segment 5 pace 4.0 words/s is outside natural range"
+  ],
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "direct",
+    "score": 0.85,
+    "pinned_comment": "Full step-by-step toolkit for today's post: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission at no extra cost to you. Educational only; results vary and nothing is guaranteed."
+  }
+}
