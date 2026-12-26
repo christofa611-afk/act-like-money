@@ -376,5 +376,11 @@
     "format": "C",
     "hook": "You've saved $500 four times. It's gone.",
     "category": "emergency_savings"
+  },
+  {
+    "date": "2027-01-03",
+    "format": "A",
+    "hook": "$3,000 of Holiday Debt, Gone in 10 Months",
+    "category": "debt_payoff"
   }
 ]

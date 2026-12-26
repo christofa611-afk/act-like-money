@@ -529,5 +529,15 @@
     "slot": "evening",
     "hook": "You've saved $500 four times. It's gone.",
     "dueAt": "2027-01-05T03:30:00.000Z"
+  },
+  {
+    "post_id": "20270103-A",
+    "buffer_id": "6b2fdfc7b240e18b87ffc3e7",
+    "status": "scheduled",
+    "format": "A",
+    "category": "debt_payoff",
+    "slot": "morning",
+    "hook": "$3,000 of Holiday Debt, Gone in 10 Months",
+    "dueAt": "2027-01-03T12:30:00.000Z"
   }
 ]

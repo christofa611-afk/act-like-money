@@ -1,22 +1,23 @@
 {
   "category_weights": {
-    "low_income_budgeting": 0.567,
-    "paycheck_to_paycheck": 1.023,
-    "retirement_catchup_40plus": 1.315,
-    "debt_payoff": 0.633,
-    "rising_living_costs": 2.014,
-    "emergency_savings": 1.246
+    "low_income_budgeting": 0.578,
+    "paycheck_to_paycheck": 1.155,
+    "retirement_catchup_40plus": 1.334,
+    "debt_payoff": 0.611,
+    "rising_living_costs": 2.094,
+    "emergency_savings": 1.337,
+    "single_parent_costs": 0.79
   },
   "best_slots": {
-    "A:morning": 26
+    "A:morning": 23
   },
   "notes": [
     "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Can you still save $290 when your bill hits $180?', 'Can you squeeze $50 out of a $2,200 paycheck?'",
-    "Weakest hooks lately (avoid this style): 'How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock', 'Got hit with a $1,200 rental repair bill?', 'Rent due, bill arrives\u2014how to still save?'",
-    "Format A: avg 26 views, engagement rate 20.8% over 8 posts",
+    "Weakest hooks lately (avoid this style): 'How a \u20ac1,800 single\u2011parent budget still saves \u20ac200 after rent, childcare & bills', 'How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock', 'Got hit with a $1,200 rental repair bill?'",
+    "Format A: avg 23 views, engagement rate 18.4% over 9 posts",
     "DOUBLE DOWN: 'rising living costs' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
   ],
-  "daily_view_avg": 26,
+  "daily_view_avg": 23,
   "page_seo_suggestion": {
     "bio": "Real money fixes for one-income households, paycheck-to-paycheck budgets and starting over after 40. Education, not financial advice.",
     "keywords": [
