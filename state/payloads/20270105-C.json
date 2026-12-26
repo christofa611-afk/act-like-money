@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-05",
+  "slot": "evening",
+  "post_id": "20270105-C",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "People building their first emergency fund",
+    "statement": "You've saved $500 four times. It's gone.",
+    "real_world_scenario": "You've saved $500 four times. It's gone. Payday and bill pressure: Aim for $500 before three months of anything.",
+    "region_focus": [
+      "AU"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You've saved $500 four times. It's gone.",
+    "open_loop_first_3s": "4 Emergency Fund Mistakes Almost Everyone Makes",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's a real emergency in your house?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You've saved $500 four times. It's gone.\n\n4 Emergency Fund Mistakes Almost Everyone Makes\n\n4. Too big, too soon. Aim for $500 before three months of anything.\n3. Too easy to reach. Keep it away from your everyday card.\n2. Calling everything an emergency. A sale isn't one. A dead fridge is.\n1. Saving what's left over. Move it on payday, even if it's $10.\n\nSave this for payday and tick off just one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's a real emergency in your house?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#EmergencyFund",
+    "#SavingMoney",
+    "#SavingsGoals"
+  ],
+  "seo": {
+    "primary_keyword": "emergency savings",
+    "secondary_keywords": [
+      "emergency fund",
+      "saving money",
+      "savings goals"
+    ],
+    "alt_text": "Vertical Reel: 4 Emergency Fund Mistakes Almost Everyone Makes. You've saved $500 four times. It's gone."
+  },
+  "solution": {
+    "summary": "Aim for $500 before three months of anything.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Aim for $500 before three months of anything."
+      },
+      {
+        "action": "Do this",
+        "detail": "Keep it away from your everyday card."
+      },
+      {
+        "action": "Do this",
+        "detail": "A sale isn't one. A dead fridge is."
+      },
+      {
+        "action": "Do this",
+        "detail": "Move it on payday, even if it's $10."
+      }
+    ],
+    "realistic_math": {
+      "currency": "AUD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 500.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 500.0
+        },
+        {
+          "label": "Figure 3 in the script",
+          "amount": 10.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 1010.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "4 Emergency Fund Mistakes Almost Everyone Makes",
+    "countdown": [
+      {
+        "n": 4,
+        "trap_or_myth": "Too big, too soon",
+        "realistic_fix": "Aim for $500 before three months of anything."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Too easy to reach",
+        "realistic_fix": "Keep it away from your everyday card."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Calling everything an emergency",
+        "realistic_fix": "A sale isn't one. A dead fridge is."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Saving what's left over",
+        "realistic_fix": "Move it on payday, even if it's $10."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You've saved $500 four times. It's gone.",
+        "on_screen_text": "You've saved $500 four times. It's gone.",
+        "broll_query": "savings jar bench"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.3,
+        "voiceover": "4 Emergency Fund Mistakes Almost Everyone Makes. Number one's the big one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "payday phone morning"
+      },
+      {
+        "t_start": 7.3,
+        "t_end": 12.5,
+        "voiceover": "Four. Too big, too soon. Aim for $500 before three months of anything.",
+        "on_screen_text": "4. Too big, too soon",
+        "broll_query": "savings jar bench"
+      },
+      {
+        "t_start": 12.5,
+        "t_end": 17.3,
+        "voiceover": "Three. Too easy to reach. Keep it away from your everyday card.",
+        "on_screen_text": "3. Too easy to reach",
+        "broll_query": "phone banking sofa"
+      },
+      {
+        "t_start": 17.3,
+        "t_end": 22.5,
+        "voiceover": "Two. Calling everything an emergency. A sale isn't one. A dead fridge is.",
+        "on_screen_text": "2. Calling everything an emergency",
+        "broll_query": "fridge kitchen"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 27.7,
+        "voiceover": "One. Saving what's left over. Move it on payday, even if it's $10.",
+        "on_screen_text": "1. Saving what's left over",
+        "broll_query": "payday phone morning"
+      },
+      {
+        "t_start": 27.7,
+        "t_end": 31.3,
+        "voiceover": "Save this for payday and tick off just one.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 31.3,
+    "end_payoff": "Save this for payday and tick off just one."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-AU-NatashaNeural",
+    "speed": 1.0,
+    "script_full": "You've saved $500 four times. It's gone. 4 Emergency Fund Mistakes Almost Everyone Makes. Number one's the big one. Four. Too big, too soon. Aim for $500 before three months of anything. Three. Too easy to reach. Keep it away from your everyday card. Two. Calling everything an emergency. A sale isn't one. A dead fridge is. One. Saving what's left over. Move it on payday, even if it's $10. Save this for payday and tick off just one."
+  },
+  "broll": {
+    "queries": [
+      "savings jar bench",
+      "payday phone morning",
+      "phone banking sofa",
+      "fridge kitchen",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people building their first emergency fund",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Aim for $500 before three months of anything."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:69",
+  "_library_id": "be58ef32",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

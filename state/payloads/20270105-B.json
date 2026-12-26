@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-05",
+  "slot": "midday",
+  "post_id": "20270105-B",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Households squeezed by rising living costs",
+    "statement": "I can't fix prices. I can decide what gets cut first.",
+    "real_world_scenario": "I can't fix prices. I can decide what gets cut first. Payday and bill pressure: First, things I forgot I pay for.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Everything costs more. Here's my order.",
+    "open_loop_first_3s": "I can't fix prices. I can decide what gets cut first.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What did you cut that you didn't even miss?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Everything costs more. Here's my order.\n\nI can't fix prices. I can decide what gets cut first. First, things I forgot I pay for.\n\nSecond, things I can get cheaper with one call. Insurance, internet, phone. Third, food waste. If we bin twenty dollars a week, that's $1,040 a year. Fun gets cut last, because a budget with no fun lasts nine days.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat did you cut that you didn't even miss?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SaveMoney",
+    "#HouseholdBudget",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "cost of living",
+      "save money",
+      "household budget"
+    ],
+    "alt_text": "Vertical Reel: Everything costs more. Here's my order.. I can't fix prices. I can decide what gets cut first."
+  },
+  "solution": {
+    "summary": "First, things I forgot I pay for.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "First, things I forgot I pay for."
+      },
+      {
+        "action": "Do this",
+        "detail": "Second, things I can get cheaper with one call. Insurance, internet, phone."
+      },
+      {
+        "action": "Do this",
+        "detail": "Third, food waste. If we bin twenty dollars a week, that's $1,040 a year."
+      },
+      {
+        "action": "Do this",
+        "detail": "Fun gets cut last, because a budget with no fun lasts nine days."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1040.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1040.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2080.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Everything costs more. Here's my order.",
+        "on_screen_text": "Everything costs more. Here's my order.",
+        "broll_query": "grocery store aisle"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.9,
+        "voiceover": "I can't fix prices. I can decide what gets cut first.",
+        "on_screen_text": "What gets cut first",
+        "broll_query": "grocery store aisle"
+      },
+      {
+        "t_start": 6.9,
+        "t_end": 9.7,
+        "voiceover": "First, things I forgot I pay for.",
+        "on_screen_text": "1. Forgotten",
+        "broll_query": "phone subscriptions sofa"
+      },
+      {
+        "t_start": 9.7,
+        "t_end": 14.5,
+        "voiceover": "Second, things I can get cheaper with one call. Insurance, internet, phone.",
+        "on_screen_text": "2. One call",
+        "broll_query": "phone call desk"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 20.1,
+        "voiceover": "Third, food waste. If we bin twenty dollars a week, that's $1,040 a year.",
+        "on_screen_text": "3. $20 a week binned = $1,040",
+        "broll_query": "fridge vegetables kitchen"
+      },
+      {
+        "t_start": 20.1,
+        "t_end": 25.3,
+        "voiceover": "Fun gets cut last, because a budget with no fun lasts nine days.",
+        "on_screen_text": "Fun goes last",
+        "broll_query": "backyard evening lights"
+      }
+    ],
+    "target_duration_s": 25.3,
+    "end_payoff": "Fun gets cut last, because a budget with no fun lasts nine days."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Everything costs more. Here's my order. I can't fix prices. I can decide what gets cut first. First, things I forgot I pay for. Second, things I can get cheaper with one call. Insurance, internet, phone. Third, food waste. If we bin twenty dollars a week, that's $1,040 a year. Fun gets cut last, because a budget with no fun lasts nine days."
+  },
+  "broll": {
+    "queries": [
+      "grocery store aisle",
+      "phone subscriptions sofa",
+      "phone call desk",
+      "fridge vegetables kitchen",
+      "backyard evening lights"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households squeezed by rising living costs",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: First, things I forgot I pay for."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [
+    "[hook_concrete] hook should carry a number or speak to 'you'"
+  ],
+  "_source": "library:2027-01.txt:46",
+  "_library_id": "4a344bd6",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

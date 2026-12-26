@@ -509,5 +509,25 @@
     "slot": "evening",
     "hook": "\u00a380 energy bill hit on payday? Here\u2019s the fix.",
     "dueAt": "2027-01-04T20:45:00.000Z"
+  },
+  {
+    "post_id": "20270105-B",
+    "buffer_id": "6b2f9f049150bd720aa598aa",
+    "status": "draft",
+    "format": "B",
+    "category": "rising_living_costs",
+    "slot": "midday",
+    "hook": "Everything costs more. Here's my order.",
+    "dueAt": "2027-01-05T17:15:00.000Z"
+  },
+  {
+    "post_id": "20270105-C",
+    "buffer_id": "6b2f9f8f20526577bbc00c27",
+    "status": "draft",
+    "format": "C",
+    "category": "emergency_savings",
+    "slot": "evening",
+    "hook": "You've saved $500 four times. It's gone.",
+    "dueAt": "2027-01-05T03:30:00.000Z"
   }
 ]

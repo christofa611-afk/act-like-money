@@ -364,5 +364,17 @@
     "format": "C",
     "hook": "\u00a380 energy bill hit on payday? Here\u2019s the fix.",
     "category": "starting_over_40plus"
+  },
+  {
+    "date": "2027-01-05",
+    "format": "B",
+    "hook": "Everything costs more. Here's my order.",
+    "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-05",
+    "format": "C",
+    "hook": "You've saved $500 four times. It's gone.",
+    "category": "emergency_savings"
   }
 ]
