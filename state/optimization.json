@@ -1,23 +1,23 @@
 {
   "category_weights": {
-    "low_income_budgeting": 0.6,
-    "paycheck_to_paycheck": 1.236,
-    "retirement_catchup_40plus": 1.325,
-    "debt_payoff": 0.617,
-    "rising_living_costs": 2.113,
-    "emergency_savings": 1.4,
-    "single_parent_costs": 0.643
+    "low_income_budgeting": 0.637,
+    "paycheck_to_paycheck": 1.103,
+    "retirement_catchup_40plus": 1.362,
+    "debt_payoff": 0.642,
+    "rising_living_costs": 2.199,
+    "emergency_savings": 1.496,
+    "single_parent_costs": 0.54
   },
   "best_slots": {
-    "A:morning": 25
+    "A:morning": 22
   },
   "notes": [
     "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Can you still save $290 when your bill hits $180?', 'Can you squeeze $50 out of a $2,200 paycheck?'",
-    "Weakest hooks lately (avoid this style): 'How a \u20ac1,800 single\u2011parent budget still saves \u20ac200 after rent, childcare & bills', 'How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock', 'Got hit with a $1,200 rental repair bill?'",
-    "Format A: avg 25 views, engagement rate 14.0% over 9 posts",
+    "Weakest hooks lately (avoid this style): 'How a \u20ac1,800 single\u2011parent budget still saves \u20ac200 after rent, childcare & bills', 'How One $2,340 Paycheck Covers the Last Week of December', 'How a $2,800 paycheck survives a $1,200 rent and $400 credit\u2011card shock'",
+    "Format A: avg 22 views, engagement rate 12.6% over 10 posts",
     "DOUBLE DOWN: 'rising living costs' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
   ],
-  "daily_view_avg": 25,
+  "daily_view_avg": 22,
   "page_seo_suggestion": {
     "bio": "Real money fixes for one-income households, paycheck-to-paycheck budgets and starting over after 40. Education, not financial advice.",
     "keywords": [

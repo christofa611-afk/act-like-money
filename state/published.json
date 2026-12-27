@@ -559,5 +559,15 @@
     "slot": "evening",
     "hook": "Payday was yesterday. Where'd it all go?",
     "dueAt": "2027-01-07T00:30:00.000Z"
+  },
+  {
+    "post_id": "20270104-A",
+    "buffer_id": "6b31376b463a1e36787173ed",
+    "status": "scheduled",
+    "format": "A",
+    "category": "rising_living_costs",
+    "slot": "morning",
+    "hook": "A $78 Grocery Week for Three",
+    "dueAt": "2027-01-04T12:30:00.000Z"
   }
 ]

@@ -394,5 +394,11 @@
     "format": "C",
     "hook": "Payday was yesterday. Where'd it all go?",
     "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2027-01-04",
+    "format": "A",
+    "hook": "A $78 Grocery Week for Three",
+    "category": "rising_living_costs"
   }
 ]
