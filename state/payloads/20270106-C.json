@@ -1,0 +1,489 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-06",
+  "slot": "evening",
+  "post_id": "20270106-C",
+  "pain_point": {
+    "category": "paycheck_to_paycheck",
+    "audience_segment": "Workers living from one payday to the next",
+    "statement": "Payday was yesterday. Where'd it all go?",
+    "real_world_scenario": "Payday was yesterday. Where'd it all go? Payday and bill pressure: Call two companies and move the due dates.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Payday was yesterday. Where'd it all go?",
+    "open_loop_first_3s": "5 Reasons Your Paycheck Lasts 11 Minutes",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "How long does yours last?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Payday was yesterday. Where'd it all go?\n\n5 Reasons Your Paycheck Lasts 11 Minutes\n\n5. Every bill lands at once. Call two companies and move the due dates.\n4. Last month's catching up. List what's behind and clear the smallest first.\n3. Autopay you forgot. Search your statement for anything under $15.\n2. No food number. Set a weekly amount before you shop.\n1. Rent takes the whole first check. Hold back half from each check instead.\n\nSave this for payday, then come back for the next one.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nHow long does yours last?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#PaydayRoutine",
+    "#BudgetingTips",
+    "#PaycheckToPaycheck"
+  ],
+  "seo": {
+    "primary_keyword": "paycheck to paycheck",
+    "secondary_keywords": [
+      "paycheck to paycheck",
+      "payday routine",
+      "budgeting tips"
+    ],
+    "alt_text": "Vertical Reel: 5 Reasons Your Paycheck Lasts 11 Minutes. Payday was yesterday. Where'd it all go?"
+  },
+  "solution": {
+    "summary": "Call two companies and move the due dates.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Call two companies and move the due dates."
+      },
+      {
+        "action": "Do this",
+        "detail": "List what's behind and clear the smallest first."
+      },
+      {
+        "action": "Do this",
+        "detail": "Search your statement for anything under $15."
+      },
+      {
+        "action": "Do this",
+        "detail": "Set a weekly amount before you shop."
+      },
+      {
+        "action": "Do this",
+        "detail": "Hold back half from each check instead."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 15.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 15.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 30.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Reasons Your Paycheck Lasts 11 Minutes",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Every bill lands at once",
+        "realistic_fix": "Call two companies and move the due dates."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Last month's catching up",
+        "realistic_fix": "List what's behind and clear the smallest first."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Autopay you forgot",
+        "realistic_fix": "Search your statement for anything under $15."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "No food number",
+        "realistic_fix": "Set a weekly amount before you shop."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Rent takes the whole first check",
+        "realistic_fix": "Hold back half from each check instead."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Payday was yesterday. Where'd it all go?",
+        "on_screen_text": "Payday was yesterday. Where'd it all go?",
+        "broll_query": "calendar phone desk"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 5.3,
+        "voiceover": "5 Reasons Your Paycheck Lasts 11 Minutes.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "apartment keys table"
+      },
+      {
+        "t_start": 5.3,
+        "t_end": 10.9,
+        "voiceover": "Five. Every bill lands at once. Call two companies and move the due dates.",
+        "on_screen_text": "5. Every bill lands at once",
+        "broll_query": "calendar phone desk"
+      },
+      {
+        "t_start": 10.9,
+        "t_end": 16.1,
+        "voiceover": "Four. Last month's catching up. List what's behind and clear the smallest first.",
+        "on_screen_text": "4. Last month's catching up",
+        "broll_query": "letters table"
+      },
+      {
+        "t_start": 16.1,
+        "t_end": 20.5,
+        "voiceover": "Three. Autopay you forgot. Search your statement for anything under $15.",
+        "on_screen_text": "3. Autopay you forgot",
+        "broll_query": "phone statement sofa"
+      },
+      {
+        "t_start": 20.5,
+        "t_end": 24.9,
+        "voiceover": "Two. No food number. Set a weekly amount before you shop.",
+        "on_screen_text": "2. No food number",
+        "broll_query": "grocery cart aisle"
+      },
+      {
+        "t_start": 24.9,
+        "t_end": 30.5,
+        "voiceover": "One. Rent takes the whole first check. Hold back half from each check instead.",
+        "on_screen_text": "1. Rent takes the whole first check",
+        "broll_query": "apartment keys table"
+      },
+      {
+        "t_start": 30.5,
+        "t_end": 34.9,
+        "voiceover": "Save this for payday, then come back for the next one.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 34.9,
+    "end_payoff": "Save this for payday, then come back for the next one."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Payday was yesterday. Where'd it all go? 5 Reasons Your Paycheck Lasts 11 Minutes. Five. Every bill lands at once. Call two companies and move the due dates. Four. Last month's catching up. List what's behind and clear the smallest first. Three. Autopay you forgot. Search your statement for anything under $15. Two. No food number. Set a weekly amount before you shop. One. Rent takes the whole first check. Hold back half from each check instead. Save this for payday, then come back for the next one."
+  },
+  "broll": {
+    "queries": [
+      "calendar phone desk",
+      "apartment keys table",
+      "letters table",
+      "phone statement sofa",
+      "grocery cart aisle",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about workers living from one payday to the next",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Call two companies and move the due dates."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [
+    "[hook_concrete] hook should carry a number or speak to 'you'"
+  ],
+  "_source": "library:2027-01.txt:63",
+  "_library_id": "af37f0fb",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

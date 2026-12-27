@@ -539,5 +539,25 @@
     "slot": "morning",
     "hook": "$3,000 of Holiday Debt, Gone in 10 Months",
     "dueAt": "2027-01-03T12:30:00.000Z"
+  },
+  {
+    "post_id": "20270106-B",
+    "buffer_id": "6b30f34a7ef1858d850ee41a",
+    "status": "draft",
+    "format": "B",
+    "category": "emergency_savings",
+    "slot": "midday",
+    "hook": "Your bank account hits $12.",
+    "dueAt": "2027-01-06T17:15:00.000Z"
+  },
+  {
+    "post_id": "20270106-C",
+    "buffer_id": "6b30f4767ef1858d850f5167",
+    "status": "draft",
+    "format": "C",
+    "category": "paycheck_to_paycheck",
+    "slot": "evening",
+    "hook": "Payday was yesterday. Where'd it all go?",
+    "dueAt": "2027-01-07T00:30:00.000Z"
   }
 ]

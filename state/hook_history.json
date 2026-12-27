@@ -382,5 +382,17 @@
     "format": "A",
     "hook": "$3,000 of Holiday Debt, Gone in 10 Months",
     "category": "debt_payoff"
+  },
+  {
+    "date": "2027-01-06",
+    "format": "B",
+    "hook": "Your bank account hits $12.",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2027-01-06",
+    "format": "C",
+    "hook": "Payday was yesterday. Where'd it all go?",
+    "category": "paycheck_to_paycheck"
   }
 ]

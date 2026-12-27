@@ -1,0 +1,400 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-06",
+  "slot": "midday",
+  "post_id": "20270106-B",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "People building their first emergency fund",
+    "statement": "It's Tuesday. Payday's Friday. And the gas light just came on.",
+    "real_world_scenario": "It's Tuesday. Payday's Friday. And the gas light just came on. Payday and bill pressure: That moment is why a buffer matters more than a budget.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Your bank account hits $12.",
+    "open_loop_first_3s": "It's Tuesday. Payday's Friday. And the gas light just came on.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's the lowest your balance has ever been?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Your bank account hits $12.\n\nIt's Tuesday. Payday's Friday. And the gas light just came on. That moment is why a buffer matters more than a budget.\n\nStart with one tank of gas. Fifty dollars, in a different account. Then one week of groceries. Then one bill. You're not saving for someday. You're saving for Tuesday.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's the lowest your balance has ever been?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SavingsGoals",
+    "#EmergencyFund",
+    "#SavingMoney"
+  ],
+  "seo": {
+    "primary_keyword": "emergency savings",
+    "secondary_keywords": [
+      "emergency fund",
+      "saving money",
+      "savings goals"
+    ],
+    "alt_text": "Vertical Reel: Your bank account hits $12.. It's Tuesday. Payday's Friday. And the gas light just came on."
+  },
+  "solution": {
+    "summary": "That moment is why a buffer matters more than a budget.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "That moment is why a buffer matters more than a budget."
+      },
+      {
+        "action": "Do this",
+        "detail": "Start with one tank of gas. Fifty dollars, in a different account."
+      },
+      {
+        "action": "Do this",
+        "detail": "Then one week of groceries. Then one bill."
+      },
+      {
+        "action": "Do this",
+        "detail": "You're not saving for someday. You're saving for Tuesday."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 12.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 12.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 24.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Your bank account hits $12.",
+        "on_screen_text": "Your bank account hits $12.",
+        "broll_query": "car dashboard night"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.9,
+        "voiceover": "It's Tuesday. Payday's Friday. And the gas light just came on.",
+        "on_screen_text": "Gas light on",
+        "broll_query": "car dashboard night"
+      },
+      {
+        "t_start": 6.9,
+        "t_end": 11.3,
+        "voiceover": "That moment is why a buffer matters more than a budget.",
+        "on_screen_text": "Buffer beats budget",
+        "broll_query": "gas station evening"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 16.1,
+        "voiceover": "Start with one tank of gas. Fifty dollars, in a different account.",
+        "on_screen_text": "Buffer 1: one tank",
+        "broll_query": "phone banking table"
+      },
+      {
+        "t_start": 16.1,
+        "t_end": 19.3,
+        "voiceover": "Then one week of groceries. Then one bill.",
+        "on_screen_text": "Then a week of food",
+        "broll_query": "grocery aisle evening"
+      },
+      {
+        "t_start": 19.3,
+        "t_end": 22.9,
+        "voiceover": "You're not saving for someday. You're saving for Tuesday.",
+        "on_screen_text": "Saving for Tuesday",
+        "broll_query": "highway morning drive"
+      }
+    ],
+    "target_duration_s": 22.9,
+    "end_payoff": "You're not saving for someday. You're saving for Tuesday."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Your bank account hits $12. It's Tuesday. Payday's Friday. And the gas light just came on. That moment is why a buffer matters more than a budget. Start with one tank of gas. Fifty dollars, in a different account. Then one week of groceries. Then one bill. You're not saving for someday. You're saving for Tuesday."
+  },
+  "broll": {
+    "queries": [
+      "car dashboard night",
+      "gas station evening",
+      "phone banking table",
+      "grocery aisle evening",
+      "highway morning drive"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people building their first emergency fund",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: That moment is why a buffer matters more than a budget."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:38",
+  "_library_id": "7eb8b5f0",
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.4,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything. https://selar.com/i2wz2l5841\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}
