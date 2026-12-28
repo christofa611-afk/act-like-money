@@ -1,0 +1,296 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2027-01-05",
+  "slot": "morning",
+  "post_id": "20270105-A",
+  "pain_point": {
+    "category": "emergency_savings",
+    "audience_segment": "People building their first emergency fund",
+    "statement": "The furnace doesn't care that you just got ahead.",
+    "real_world_scenario": "The furnace doesn't care that you just got ahead. $15 a week for 52 weeks: $780. Three small transfers, one income, no overtime needed.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "hook": {
+    "text_overlay": "From $0 to $1,200 by the End of the Year",
+    "open_loop_first_3s": "The furnace doesn't care that you just got ahead.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What would $1,200 in the bank change for you?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "The furnace doesn't care that you just got ahead.\n\nAdd it up: $15 a week for 52 weeks $780, tax refund slice $250, one clear-out sale $170. Emergency fund: $1,200.\n\nThis week: set a $15 weekly transfer for tomorrow morning.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat would $1,200 in the bank change for you?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SavingMoney",
+    "#SavingsGoals",
+    "#EmergencyFund"
+  ],
+  "seo": {
+    "primary_keyword": "emergency savings",
+    "secondary_keywords": [
+      "emergency fund",
+      "saving money",
+      "savings goals"
+    ],
+    "alt_text": "Breakdown card: From $0 to $1,200 by the End of the Year. $15 a week for 52 weeks $780; Tax refund slice $250; One clear-out sale $170. Emergency fund: $1,200."
+  },
+  "solution": {
+    "summary": "Set a $15 weekly transfer for tomorrow morning. Three small transfers, one income, no overtime needed",
+    "steps": [
+      {
+        "action": "Set",
+        "detail": "Set a $15 weekly transfer for tomorrow morning."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "$15 a week for 52 weeks",
+          "amount": 780
+        },
+        {
+          "label": "Tax refund slice",
+          "amount": 250,
+          "highlight": true
+        },
+        {
+          "label": "One clear-out sale",
+          "amount": 170
+        }
+      ],
+      "result_label": "Emergency fund",
+      "result_amount": 1200,
+      "assumptions": "Three small transfers, one income, no overtime needed. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "From $0 to $1,200 by the End of the Year",
+    "subheadline": "Three small transfers, one income, no overtime needed",
+    "highlight_number": "$1,200",
+    "actionable_step": "Set a $15 weekly transfer for tomorrow morning.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people building their first emergency fund",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Set a $15 weekly transfer for tomorrow morning."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:9",
+  "_library_id": "a9742c0e",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

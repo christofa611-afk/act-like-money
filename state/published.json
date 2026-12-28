@@ -569,5 +569,35 @@
     "slot": "morning",
     "hook": "A $78 Grocery Week for Three",
     "dueAt": "2027-01-04T12:30:00.000Z"
+  },
+  {
+    "post_id": "20270105-A",
+    "buffer_id": "6b3260faf6a868c2c937f256",
+    "status": "scheduled",
+    "format": "A",
+    "category": "emergency_savings",
+    "slot": "morning",
+    "hook": "From $0 to $1,200 by the End of the Year",
+    "dueAt": "2027-01-05T12:30:00.000Z"
+  },
+  {
+    "post_id": "20270107-B",
+    "buffer_id": "6b3261a308f19e7bb3fd2b7e",
+    "status": "draft",
+    "format": "B",
+    "category": "single_income_budget",
+    "slot": "midday",
+    "hook": "Quit a paycheck? Some families do.",
+    "dueAt": "2027-01-07T17:15:00.000Z"
+  },
+  {
+    "post_id": "20270107-C",
+    "buffer_id": "6b32625808cb2b40c1163689",
+    "status": "draft",
+    "format": "C",
+    "category": "rising_living_costs",
+    "slot": "evening",
+    "hook": "You went in for milk. $87 later.",
+    "dueAt": "2027-01-08T00:30:00.000Z"
   }
 ]

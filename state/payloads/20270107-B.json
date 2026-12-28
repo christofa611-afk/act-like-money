@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-07",
+  "slot": "midday",
+  "post_id": "20270107-B",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Households running on one income",
+    "statement": "It isn't comfortable. But it can be deliberate.",
+    "real_world_scenario": "It isn't comfortable. But it can be deliberate. Payday and bill pressure: The rent, the car and the groceries take about seventy cents of every dollar.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Quit a paycheck? Some families do.",
+    "open_loop_first_3s": "It isn't comfortable. But it can be deliberate.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's your biggest line after rent?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Quit a paycheck? Some families do.\n\nIt isn't comfortable. But it can be deliberate. The rent, the car and the groceries take about seventy cents of every dollar.\n\nSo fight hard on those three and stop feeling guilty about coffee. Say a new car insurance quote saves you $38 a month. That's $456 a year from one annoying phone call.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's your biggest line after rent?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#FamilyBudget",
+    "#SingleIncome",
+    "#OneIncomeFamily"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "single income",
+      "one income family",
+      "family budget"
+    ],
+    "alt_text": "Vertical Reel: Quit a paycheck? Some families do.. It isn't comfortable. But it can be deliberate."
+  },
+  "solution": {
+    "summary": "The rent, the car and the groceries take about seventy cents of every dollar.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "The rent, the car and the groceries take about seventy cents of every dollar."
+      },
+      {
+        "action": "Do this",
+        "detail": "So fight hard on those three and stop feeling guilty about coffee."
+      },
+      {
+        "action": "Do this",
+        "detail": "Say a new car insurance quote saves you $38 a month."
+      },
+      {
+        "action": "Do this",
+        "detail": "That's $456 a year from one annoying phone call."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 38.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 456.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 494.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Quit a paycheck? Some families do.",
+        "on_screen_text": "Quit a paycheck? Some families do.",
+        "broll_query": "family kitchen dinner table"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 5.7,
+        "voiceover": "It isn't comfortable. But it can be deliberate.",
+        "on_screen_text": "Not comfortably. On purpose.",
+        "broll_query": "family kitchen dinner table"
+      },
+      {
+        "t_start": 5.7,
+        "t_end": 11.3,
+        "voiceover": "The rent, the car and the groceries take about seventy cents of every dollar.",
+        "on_screen_text": "70¢ of every dollar",
+        "broll_query": "grocery bags counter"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 16.1,
+        "voiceover": "So fight hard on those three and stop feeling guilty about coffee.",
+        "on_screen_text": "Fight the big three",
+        "broll_query": "coffee mug morning"
+      },
+      {
+        "t_start": 16.1,
+        "t_end": 20.5,
+        "voiceover": "Say a new car insurance quote saves you $38 a month.",
+        "on_screen_text": "$38 a month back",
+        "broll_query": "parked car driveway"
+      },
+      {
+        "t_start": 20.5,
+        "t_end": 24.1,
+        "voiceover": "That's $456 a year from one annoying phone call.",
+        "on_screen_text": "1 call = $456",
+        "broll_query": "phone table notebook"
+      }
+    ],
+    "target_duration_s": 24.1,
+    "end_payoff": "That's $456 a year from one annoying phone call."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Quit a paycheck? Some families do. It isn't comfortable. But it can be deliberate. The rent, the car and the groceries take about seventy cents of every dollar. So fight hard on those three and stop feeling guilty about coffee. Say a new car insurance quote saves you $38 a month. That's $456 a year from one annoying phone call."
+  },
+  "broll": {
+    "queries": [
+      "family kitchen dinner table",
+      "grocery bags counter",
+      "coffee mug morning",
+      "parked car driveway",
+      "phone table notebook"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households running on one income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: The rent, the car and the groceries take about seventy cents of every dollar."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [
+    "[hook_concrete] hook should carry a number or speak to 'you'"
+  ],
+  "_source": "library:2027-01.txt:36",
+  "_library_id": "36fe867c",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Once the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

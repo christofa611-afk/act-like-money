@@ -400,5 +400,23 @@
     "format": "A",
     "hook": "A $78 Grocery Week for Three",
     "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-05",
+    "format": "A",
+    "hook": "From $0 to $1,200 by the End of the Year",
+    "category": "emergency_savings"
+  },
+  {
+    "date": "2027-01-07",
+    "format": "B",
+    "hook": "Quit a paycheck? Some families do.",
+    "category": "single_income_budget"
+  },
+  {
+    "date": "2027-01-07",
+    "format": "C",
+    "hook": "You went in for milk. $87 later.",
+    "category": "rising_living_costs"
   }
 ]

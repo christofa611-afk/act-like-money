@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-07",
+  "slot": "evening",
+  "post_id": "20270107-C",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Households squeezed by rising living costs",
+    "statement": "You went in for milk. $87 later.",
+    "real_world_scenario": "You went in for milk. $87 later. Payday and bill pressure: Displayed isn't the same as discounted.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You went in for milk. $87 later.",
+    "open_loop_first_3s": "5 Grocery Store Habits That Quietly Cost You",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "How many trips do you make a week?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You went in for milk. $87 later.\n\n5 Grocery Store Habits That Quietly Cost You\n\n5. Shopping the ends of aisles. Displayed isn't the same as discounted.\n4. Pre-cut everything. You're paying someone to hold a knife.\n3. Ignoring unit price. Look at the small number on the shelf tag.\n2. Buying meat fresh daily. Buy a family pack and freeze portions.\n1. Going more often. Every extra trip adds things you didn't need.\n\nSave this for payday and do one a week.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nHow many trips do you make a week?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#HouseholdBudget",
+    "#CostOfLiving",
+    "#SaveMoney"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "cost of living",
+      "save money",
+      "household budget"
+    ],
+    "alt_text": "Vertical Reel: 5 Grocery Store Habits That Quietly Cost You. You went in for milk. $87 later."
+  },
+  "solution": {
+    "summary": "Displayed isn't the same as discounted.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Displayed isn't the same as discounted."
+      },
+      {
+        "action": "Do this",
+        "detail": "You're paying someone to hold a knife."
+      },
+      {
+        "action": "Do this",
+        "detail": "Look at the small number on the shelf tag."
+      },
+      {
+        "action": "Do this",
+        "detail": "Buy a family pack and freeze portions."
+      },
+      {
+        "action": "Do this",
+        "detail": "Every extra trip adds things you didn't need."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 87.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 87.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 174.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Grocery Store Habits That Quietly Cost You",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Shopping the ends of aisles",
+        "realistic_fix": "Displayed isn't the same as discounted."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Pre-cut everything",
+        "realistic_fix": "You're paying someone to hold a knife."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Ignoring unit price",
+        "realistic_fix": "Look at the small number on the shelf tag."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Buying meat fresh daily",
+        "realistic_fix": "Buy a family pack and freeze portions."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Going more often",
+        "realistic_fix": "Every extra trip adds things you didn't need."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You went in for milk. $87 later.",
+        "on_screen_text": "You went in for milk. $87 later.",
+        "broll_query": "grocery store display"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 7.3,
+        "voiceover": "5 Grocery Store Habits That Quietly Cost You. Stay for number one.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "shopping basket aisle"
+      },
+      {
+        "t_start": 7.3,
+        "t_end": 12.1,
+        "voiceover": "Five. Shopping the ends of aisles. Displayed isn't the same as discounted.",
+        "on_screen_text": "5. Shopping the ends of aisles",
+        "broll_query": "grocery store display"
+      },
+      {
+        "t_start": 12.1,
+        "t_end": 16.1,
+        "voiceover": "Four. Pre-cut everything. You're paying someone to hold a knife.",
+        "on_screen_text": "4. Pre-cut everything",
+        "broll_query": "fruit vegetables counter"
+      },
+      {
+        "t_start": 16.1,
+        "t_end": 21.3,
+        "voiceover": "Three. Ignoring unit price. Look at the small number on the shelf tag.",
+        "on_screen_text": "3. Ignoring unit price",
+        "broll_query": "grocery shelf tag"
+      },
+      {
+        "t_start": 21.3,
+        "t_end": 26.1,
+        "voiceover": "Two. Buying meat fresh daily. Buy a family pack and freeze portions.",
+        "on_screen_text": "2. Buying meat fresh daily",
+        "broll_query": "freezer meat kitchen"
+      },
+      {
+        "t_start": 26.1,
+        "t_end": 30.9,
+        "voiceover": "One. Going more often. Every extra trip adds things you didn't need.",
+        "on_screen_text": "1. Going more often",
+        "broll_query": "shopping basket aisle"
+      },
+      {
+        "t_start": 30.9,
+        "t_end": 34.5,
+        "voiceover": "Save this for payday and do one a week.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 34.5,
+    "end_payoff": "Save this for payday and do one a week."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "You went in for milk. $87 later. 5 Grocery Store Habits That Quietly Cost You. Stay for number one. Five. Shopping the ends of aisles. Displayed isn't the same as discounted. Four. Pre-cut everything. You're paying someone to hold a knife. Three. Ignoring unit price. Look at the small number on the shelf tag. Two. Buying meat fresh daily. Buy a family pack and freeze portions. One. Going more often. Every extra trip adds things you didn't need. Save this for payday and do one a week."
+  },
+  "broll": {
+    "queries": [
+      "grocery store display",
+      "shopping basket aisle",
+      "fruit vegetables counter",
+      "grocery shelf tag",
+      "freezer meat kitchen",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households squeezed by rising living costs",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Displayed isn't the same as discounted."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:81",
+  "_library_id": "aeb646bc",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}
