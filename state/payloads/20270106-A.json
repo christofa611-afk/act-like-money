@@ -1,0 +1,316 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2027-01-06",
+  "slot": "morning",
+  "post_id": "20270106-A",
+  "pain_point": {
+    "category": "single_income_budget",
+    "audience_segment": "Households running on one income",
+    "statement": "One paycheck, four coats by the door, and the heating bill just went up.",
+    "real_world_scenario": "One paycheck, four coats by the door, and the heating bill just went up. Take-home pay: $3,200. Two adults, two kids, mid-size city, one full-time job.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "How a $3,200 Single-Income Budget Survives January",
+    "open_loop_first_3s": "One paycheck, four coats by the door, and the heating bill just went up.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's your January heating bill like?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "One paycheck, four coats by the door, and the heating bill just went up.\n\nHere's the whole $3,200, line by line. Rent at $1,250, then groceries at $680, then the smaller ones. Left to assign: $230/mo.\n\nThis week: give the last line a job before the month starts.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's your January heating bill like?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#FamilyBudget",
+    "#SingleIncome",
+    "#OneIncomeFamily"
+  ],
+  "seo": {
+    "primary_keyword": "single income budget",
+    "secondary_keywords": [
+      "single income",
+      "one income family",
+      "family budget"
+    ],
+    "alt_text": "Breakdown card: How a $3,200 Single-Income Budget Survives January. Take-home pay $3,200; Rent -$1,250; Groceries -$680; Car and gas -$390; Power and heat -$260; Phones and internet -$130; Kids and school -$110; Debt payment -$150. Left to assign."
+  },
+  "solution": {
+    "summary": "Give the last line a job before the month starts. Two adults, two kids, mid-size city, one full-time job",
+    "steps": [
+      {
+        "action": "Give",
+        "detail": "Give the last line a job before the month starts."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Take-home pay",
+          "amount": 3200
+        },
+        {
+          "label": "Rent",
+          "amount": -1250
+        },
+        {
+          "label": "Groceries",
+          "amount": -680
+        },
+        {
+          "label": "Car and gas",
+          "amount": -390
+        },
+        {
+          "label": "Power and heat",
+          "amount": -260,
+          "highlight": true
+        },
+        {
+          "label": "Phones and internet",
+          "amount": -130
+        },
+        {
+          "label": "Kids and school",
+          "amount": -110
+        },
+        {
+          "label": "Debt payment",
+          "amount": -150
+        }
+      ],
+      "result_label": "Left to assign",
+      "result_amount": 230,
+      "assumptions": "Two adults, two kids, mid-size city, one full-time job. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "How a $3,200 Single-Income Budget Survives January",
+    "subheadline": "Two adults, two kids, mid-size city, one full-time job",
+    "highlight_number": "$230/mo",
+    "actionable_step": "Give the last line a job before the month starts.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households running on one income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Give the last line a job before the month starts."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:7",
+  "_library_id": "85ded591",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.55,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

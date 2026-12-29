@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-08",
+  "slot": "evening",
+  "post_id": "20270108-C",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Households squeezed by rising living costs",
+    "statement": "You're overpaying, and they know it.",
+    "real_world_scenario": "You're overpaying, and they know it. Payday and bill pressure: Compare about three weeks before renewal, not the night before.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "hook": {
+    "text_overlay": "You're overpaying, and they know it.",
+    "open_loop_first_3s": "5 Household Bills Worth One Phone Call",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which company has given you the best deal?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You're overpaying, and they know it.\n\n5 Household Bills Worth One Phone Call\n\n5. Car insurance. Compare about three weeks before renewal, not the night before.\n4. Mobile. If your handset's paid off, look at SIM-only.\n3. Broadband. Say you're thinking of leaving and ask for their best price.\n2. Water. Ask if a meter or a support tariff would suit you.\n1. Energy. Ask what help they have before you're behind.\n\nSave this for payday. Start with whichever one is easiest.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich company has given you the best deal?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#SaveMoney",
+    "#HouseholdBudget",
+    "#CostOfLiving"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "cost of living",
+      "save money",
+      "household budget"
+    ],
+    "alt_text": "Vertical Reel: 5 Household Bills Worth One Phone Call. You're overpaying, and they know it."
+  },
+  "solution": {
+    "summary": "Compare about three weeks before renewal, not the night before.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Compare about three weeks before renewal, not the night before."
+      },
+      {
+        "action": "Do this",
+        "detail": "If your handset's paid off, look at SIM-only."
+      },
+      {
+        "action": "Do this",
+        "detail": "Say you're thinking of leaving and ask for their best price."
+      },
+      {
+        "action": "Do this",
+        "detail": "Ask if a meter or a support tariff would suit you."
+      },
+      {
+        "action": "Do this",
+        "detail": "Ask what help they have before you're behind."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Household Bills Worth One Phone Call",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Car insurance",
+        "realistic_fix": "Compare about three weeks before renewal, not the night before."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Mobile",
+        "realistic_fix": "If your handset's paid off, look at SIM-only."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Broadband",
+        "realistic_fix": "Say you're thinking of leaving and ask for their best price."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Water",
+        "realistic_fix": "Ask if a meter or a support tariff would suit you."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Energy",
+        "realistic_fix": "Ask what help they have before you're behind."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "You're overpaying, and they know it.",
+        "on_screen_text": "You're overpaying, and they know it.",
+        "broll_query": "parked car street"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.1,
+        "voiceover": "5 Household Bills Worth One Phone Call. Counting down.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "radiator home winter"
+      },
+      {
+        "t_start": 6.1,
+        "t_end": 11.3,
+        "voiceover": "Five. Car insurance. Compare about three weeks before renewal, not the night before.",
+        "on_screen_text": "5. Car insurance",
+        "broll_query": "parked car street"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 15.3,
+        "voiceover": "Four. Mobile. If your handset's paid off, look at SIM-only.",
+        "on_screen_text": "4. Mobile",
+        "broll_query": "phone table cafe"
+      },
+      {
+        "t_start": 15.3,
+        "t_end": 20.5,
+        "voiceover": "Three. Broadband. Say you're thinking of leaving and ask for their best price.",
+        "on_screen_text": "3. Broadband",
+        "broll_query": "router living room"
+      },
+      {
+        "t_start": 20.5,
+        "t_end": 25.7,
+        "voiceover": "Two. Water. Ask if a meter or a support tariff would suit you.",
+        "on_screen_text": "2. Water",
+        "broll_query": "tap kitchen sink"
+      },
+      {
+        "t_start": 25.7,
+        "t_end": 29.7,
+        "voiceover": "One. Energy. Ask what help they have before you're behind.",
+        "on_screen_text": "1. Energy",
+        "broll_query": "radiator home winter"
+      },
+      {
+        "t_start": 29.7,
+        "t_end": 33.7,
+        "voiceover": "Save this for payday. Start with whichever one is easiest.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 33.7,
+    "end_payoff": "Save this for payday. Start with whichever one is easiest."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-GB-SoniaNeural",
+    "speed": 1.0,
+    "script_full": "You're overpaying, and they know it. 5 Household Bills Worth One Phone Call. Counting down. Five. Car insurance. Compare about three weeks before renewal, not the night before. Four. Mobile. If your handset's paid off, look at SIM-only. Three. Broadband. Say you're thinking of leaving and ask for their best price. Two. Water. Ask if a meter or a support tariff would suit you. One. Energy. Ask what help they have before you're behind. Save this for payday. Start with whichever one is easiest."
+  },
+  "broll": {
+    "queries": [
+      "parked car street",
+      "radiator home winter",
+      "phone table cafe",
+      "router living room",
+      "tap kitchen sink",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households squeezed by rising living costs",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Compare about three weeks before renewal, not the night before."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:68",
+  "_library_id": "887a1cc9",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

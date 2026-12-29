@@ -418,5 +418,23 @@
     "format": "C",
     "hook": "You went in for milk. $87 later.",
     "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-06",
+    "format": "A",
+    "hook": "How a $3,200 Single-Income Budget Survives January",
+    "category": "single_income_budget"
+  },
+  {
+    "date": "2027-01-08",
+    "format": "B",
+    "hook": "Forty-six, and back to one bedroom.",
+    "category": "starting_over_40plus"
+  },
+  {
+    "date": "2027-01-08",
+    "format": "C",
+    "hook": "You're overpaying, and they know it.",
+    "category": "rising_living_costs"
   }
 ]
