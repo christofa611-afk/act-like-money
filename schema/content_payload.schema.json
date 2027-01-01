@@ -173,7 +173,7 @@
         "url": { "type": "string", "pattern": "^https://selar\\.com/[a-z0-9]{10}$" },
         "match_type": { "enum": ["direct", "bridge"] },
         "score": { "type": "number" },
-        "pinned_comment": { "type": "string", "minLength": 40, "maxLength": 600 }
+        "pinned_comment": { "type": "string", "minLength": 40, "maxLength": 800 }
       }
     },
 
@@ -219,7 +219,7 @@
       "required": ["kind", "target_duration_s", "segments", "end_payoff"],
       "properties": {
         "kind": { "const": "lifestyle_broll_reel" },
-        "target_duration_s": { "type": "number", "minimum": 15, "maximum": 60 },
+        "target_duration_s": { "type": "number", "minimum": 15, "maximum": 90 },
         "segments": {
           "type": "array", "minItems": 3, "maxItems": 14,
           "items": { "$ref": "#/$defs/segment" }
@@ -246,7 +246,7 @@
           }
         },
         "end_payoff": { "type": "string", "minLength": 10, "maxLength": 120, "description": "Must include a 'save this for payday' style payoff." },
-        "target_duration_s": { "type": "number", "minimum": 20, "maximum": 75 },
+        "target_duration_s": { "type": "number", "minimum": 20, "maximum": 90 },
         "segments": { "type": "array", "minItems": 4, "maxItems": 16, "items": { "$ref": "#/$defs/segment" } }
       }
     },

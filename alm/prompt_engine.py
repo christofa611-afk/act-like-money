@@ -22,7 +22,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-from . import PROMPTS, ROOT, SCHEMA_PATH, STATE, library, load_json, settings
+from . import PROMPTS, ROOT, SCHEMA_PATH, STATE, experiments, library, load_json, settings
 from .affiliate_matcher import apply as apply_affiliate
 from .llm import LLMError, chat_json
 from .validator import validate, validate_affiliate
@@ -291,6 +291,7 @@ def generate(fmt: str, day: date, research_brief: str = "", offline: Path | None
             return {}, log
 
     payload = apply_affiliate(payload, commit=commit)
+    experiments.add_comment_tip(payload)
     arep = validate_affiliate(payload)
     if not arep.ok:
         log.append(f"affiliate check failed: {arep.errors}")

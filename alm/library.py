@@ -23,7 +23,7 @@ import zlib
 from datetime import date, timedelta
 from functools import lru_cache
 
-from . import ROOT, STATE, settings
+from . import ROOT, STATE, experiments, settings
 
 LIB = ROOT / "library"
 USED = STATE / "library_used.json"
@@ -250,7 +250,7 @@ def _reel(e: dict, day: date) -> dict:
 
 
 def expand(e: dict, day: date) -> dict:
-    return _card(e, day) if e["format"] == "A" else _reel(e, day)
+    return experiments.shape(_card(e, day) if e["format"] == "A" else _reel(e, day), e, day)
 
 
 # ------------------------------------------------------------------ daily selection
@@ -272,7 +272,7 @@ def candidates(fmt: str, day: date, weights: dict | None = None) -> list[dict]:
     rerun = [e for e in mine if used.get(e["id"]) == f"{day:%Y%m%d}-{fmt}"]
     if rerun:  # a repeated run for the same day gives the same post
         return rerun
-    free = [e for e in mine if e["id"] not in used]
+    free = [e for e in mine if e["id"] not in used and not experiments.held_back(e, day)]
     fixed = [e for e in free if e["seasonal"] and e["date"] == iso]
     limit = (day + timedelta(days=LOOKAHEAD)).isoformat()
     pool = [e for e in free if not e["seasonal"] and e["date"] <= limit]
@@ -286,7 +286,15 @@ def candidates(fmt: str, day: date, weights: dict | None = None) -> list[dict]:
     ranked = [e for _, e in sorted(enumerate(sorted(pool, key=lambda e: e["date"])), key=score, reverse=True)]
     late = (day - timedelta(days=OVERDUE)).isoformat()
     overdue = [e for e in ranked if e["date"] <= late]
-    return fixed + sorted(overdue, key=lambda e: e["date"]) + [e for e in ranked if e["date"] > late]
+    order = fixed + sorted(overdue, key=lambda e: e["date"]) + [e for e in ranked if e["date"] > late]
+    test = experiments.active(fmt, day)
+    if not test:
+        return order
+    # During a test, posts that fit it go first (after any post pinned to this date).
+    reach = (day + timedelta(days=experiments.LOOKAHEAD)).isoformat()
+    later = [e for e in free if not e["seasonal"] and limit < e["date"] <= reach]
+    fit = [e for e in order[len(fixed):] + later if experiments.fits(test, e, day)]
+    return fixed + fit + [e for e in order[len(fixed):] if e not in fit]
 
 
 def _first_valid(entries_: list[dict], day: date, hooks: list[str]) -> dict | None:

@@ -237,3 +237,64 @@ def has_page_token() -> bool:
         return False
     _tok()
     return _IS_PAGE
+
+
+# ------------------------------------------------------------------ numbers for the 14-day tests
+def _last_value(path: str, metric: str, params: dict | None = None):
+    """Latest value of one insight, or None when Facebook doesn't return it (0 is a real answer)."""
+    try:
+        for row in _get(path, {"metric": metric, **(params or {})}).get("data", []):
+            v = (row.get("values") or [{}])[-1].get("value")
+            if isinstance(v, (int, float)):
+                return v
+        LAST_VIEW_ERRORS.append(f"{metric}: no data")
+    except GraphError as exc:
+        LAST_VIEW_ERRORS.append(f"{metric}: {str(exc)[-160:]}")
+    return None
+
+
+def post_viewers(object_id: str) -> int | None:
+    """People who saw one post."""
+    for metric in ("post_total_media_view_unique", "post_impressions_unique"):
+        v = _last_value(f"{object_id}/insights", metric)
+        if v is not None:
+            return int(v)
+    return None
+
+
+def reel_average_seconds(object_id: str) -> float | None:
+    """Average seconds watched for one of our Reels."""
+    ids = [object_id.split("_")[-1]]
+    try:
+        b = _get(object_id, {"fields": "attachments{target{id},media_type}"})
+        ids = [a["target"]["id"] for a in (b.get("attachments") or {}).get("data", []) if (a.get("target") or {}).get("id")] + ids
+    except GraphError as exc:
+        LAST_VIEW_ERRORS.append(f"attachments: {str(exc)[-160:]}")
+    for path in [f"{i}/video_insights" for i in ids] + [f"{object_id}/insights"]:
+        v = _last_value(path, "post_video_avg_time_watched")
+        if v is not None:
+            return round(v / 1000, 1)  # Facebook reports milliseconds
+    return None
+
+
+def daily_follows(first, last) -> dict:
+    """New Page follows per day, as {ISO date: count}."""
+    from datetime import date, timedelta
+    last = min(last, date.today())
+    for metric in ("page_daily_follows_unique", "page_daily_follows"):
+        try:
+            b = _get(f"{page_id()}/insights", {"metric": metric, "period": "day", "since": first.isoformat(),
+                                               "until": (last + timedelta(days=1)).isoformat()})
+        except GraphError as exc:
+            LAST_VIEW_ERRORS.append(f"{metric}: {str(exc)[-160:]}")
+            continue
+        out = {}
+        for row in b.get("data", []):
+            for v in row.get("values", []):
+                # end_time is the midnight that closes the day
+                d = date.fromisoformat(v["end_time"][:10]) - timedelta(days=1)
+                out[d.isoformat()] = int(v.get("value") or 0)
+        if out:
+            return out
+        LAST_VIEW_ERRORS.append(f"{metric}: no data")
+    return {}

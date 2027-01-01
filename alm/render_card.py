@@ -122,9 +122,16 @@ def render(payload: dict, out_path: str) -> str:
     d.text((PAD, top + 30), "ACTIONABLE STEP", font=kf, fill=BAR_TEXT)
     tf = _font(True, 34)
     ty = top + 66
-    for ln in _wrap(d, c["actionable_step"], tf, W - 2 * PAD)[:3]:
+    step = _wrap(d, c["actionable_step"], tf, W - 2 * PAD)[:3]
+    follow = payload.get("_follow")
+    if follow and len(step) > 1:  # keep room for the follow line
+        tf = _font(True, 28)
+        step = _wrap(d, c["actionable_step"], tf, W - 2 * PAD)[:3]
+    for ln in step:
         d.text((PAD, ty), ln, font=tf, fill=BAR_TEXT)
-        ty += 44
+        ty += 44 if tf.size > 30 else 34
+    if follow:
+        d.text((PAD, top + bar_h - 20), follow, font=_font(False, 24), fill=BAR_TEXT, anchor="ls")
 
     # footer
     ff = _font(False, 20)

@@ -124,7 +124,8 @@ def validate(payload: dict, recent_hooks: list[str] | None = None, cfg: dict | N
 
     # ---- 0. JSON schema
     schema = load_json(SCHEMA_PATH)
-    errs = sorted(Draft202012Validator(schema).iter_errors(payload), key=lambda e: list(e.path))
+    public = {k: v for k, v in payload.items() if not k.startswith("_")}  # "_" keys are internal notes
+    errs = sorted(Draft202012Validator(schema).iter_errors(public), key=lambda e: list(e.path))
     for e in errs[:15]:
         r.check("schema", False, f"{'/'.join(map(str, e.path)) or '(root)'}: {e.message[:200]}")
     if errs:
