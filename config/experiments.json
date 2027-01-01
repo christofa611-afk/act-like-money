@@ -1,0 +1,19 @@
+{
+  "_note": "14-day tests approved by the owner on 1 Jan 2027. Versions alternate by day, so each weekday appears once in A and once in B. After a test, set its winner to \"B\" to keep the new version, or leave it empty to keep the old one.",
+  "follow_line": {
+    "reels_from": "2027-01-09",
+    "_note": "Cards get the follow line only as version B of the card_follow test, then on every card afterwards unless that test's winner is \"A\"."
+  },
+  "trust": {"viewers_per_version": 1000, "lead": 0.2},
+  "settle_days": 3,
+  "tests": [
+    {"id": "card_headline", "name": "Card headline", "formats": ["A"], "start": "2027-01-11", "days": 14, "metric": "viewers",
+     "a": "Current headline", "b": "Income plus the amount left", "winner": ""},
+    {"id": "card_follow", "name": "Follow line on cards", "formats": ["A"], "start": "2027-01-25", "days": 14, "metric": "follows",
+     "a": "No follow line", "b": "Follow line on the card, in the caption and in the pinned comment", "winner": ""},
+    {"id": "reel_opening", "name": "Reel opening text", "formats": ["B"], "start": "2027-02-08", "days": 14, "metric": "seconds",
+     "a": "Current opening line", "b": "Money amount on screen in the first frame", "winner": ""},
+    {"id": "reel_length", "name": "Reel length", "formats": ["B", "C"], "start": "2027-02-22", "days": 14, "metric": "seconds",
+     "a": "Current length", "b": "65 to 75 seconds with one more worked example", "winner": ""}
+  ]
+}
