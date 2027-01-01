@@ -10,6 +10,8 @@ from alm import library, prompt_engine
 def clean_state(tmp_path, monkeypatch):
     monkeypatch.setattr(library, "USED", tmp_path / "library_used.json")
     monkeypatch.setattr(prompt_engine, "remember_hook", lambda p: None)
+    # The live hook history grows with every run, so real posts would count as repeats of themselves here.
+    monkeypatch.setattr(prompt_engine, "HOOK_HISTORY", tmp_path / "hook_history.json")
 
 
 def test_whole_library_is_valid():
