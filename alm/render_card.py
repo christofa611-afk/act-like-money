@@ -124,7 +124,7 @@ def render(payload: dict, out_path: str) -> str:
     ty = top + 66
     step = _wrap(d, c["actionable_step"], tf, W - 2 * PAD)[:3]
     follow = payload.get("_follow")
-    if follow and len(step) == 3:  # keep room for the follow line
+    if follow and len(step) > 1:  # keep room for the follow line
         tf = _font(True, 28)
         step = _wrap(d, c["actionable_step"], tf, W - 2 * PAD)[:3]
     for ln in step:

@@ -42,7 +42,9 @@ def test_whole_period_builds_from_the_library_with_balanced_versions(monkeypatch
             assert validate_affiliate(p).ok and len(p["affiliate"]["pinned_comment"]) <= 800
             follow = "Follow Act Like Money" in p["caption"]["body"]
             test = p.get("_experiment") or {}
-            if fmt != "A":
+            if ex.SENSITIVE.search(" ".join(entry(p["_library_id"])["fields"])):
+                assert not follow
+            elif fmt != "A":
                 assert follow and "Bonus tip" in p["affiliate"]["pinned_comment"]
             else:
                 expected = test == {"id": "card_follow", "version": "B"} or day > date(2027, 2, 7)

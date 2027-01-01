@@ -23,6 +23,7 @@ EXTRA = ROOT / "library" / "tests.txt"
 RESULTS = STATE / "experiments.json"
 PAYLOADS = STATE / "payloads"
 LOOKAHEAD = 45  # a test may look this far ahead for posts that fit it
+SENSITIVE = re.compile(r"domestic violence|domestic abuse|suicid|hotline|helpline", re.I)  # no follow line here
 AMOUNT = re.compile(r"[$\u00a3\u20ac]\d")
 
 CAPTION = ["Follow Act Like Money if you're making one income stretch, one practical step at a time.",
@@ -156,6 +157,8 @@ def _headline_b(p: dict) -> None:
     income = f"{SYM[m['currency']]}{m['line_items'][0]['amount']:,.0f}"
     left = f"{SYM[m['currency']]}{m['result_amount']:,.0f}"
     label = m["result_label"][0].lower() + m["result_label"][1:]
+    if not label.startswith(("left", "yours", "still")):
+        label = "left over"
     p["creative"]["headline"] = f"{income} comes in. {left} {label}."[:70]
 
 
@@ -201,7 +204,7 @@ def shape(p: dict, e: dict, day: date) -> dict:
         follow = on("card_follow") or (day > _end(follow_test) and follow_test.get("winner") != "A")
     else:
         follow = day.isoformat() >= config()["follow_line"]["reels_from"]
-    if follow:
+    if follow and not SENSITIVE.search(" ".join(e["fields"])):
         _add_follow(p, e)
     if test:
         p["_experiment"] = {"id": test["id"], "version": version}
