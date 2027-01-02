@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-09",
+  "slot": "evening",
+  "post_id": "20270109-C",
+  "pain_point": {
+    "category": "low_income_budgeting",
+    "audience_segment": "People budgeting on a low income",
+    "statement": "Rich-looking habits are lying to you.",
+    "real_world_scenario": "Rich-looking habits are lying to you. Payday and bill pressure: Two days, not five. About $20 a week.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Rich-looking habits are lying to you.",
+    "open_loop_first_3s": "7 Unsexy Habits That Actually Free Up Cash",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which boring habit saves you the most?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Rich-looking habits are lying to you.\n\n7 Unsexy Habits That Actually Free Up Cash\n\n7. Pack lunch twice. Two days, not five. About $20 a week.\n6. Wash cold. Kinder on clothes and the power bill.\n5. Use the library. Books, films and often free passes.\n4. Freeze bread. No more binning half a loaf.\n3. Buy used first. Check before you buy anything new over $25.\n2. Repair once. One video, one screw, one saved purchase.\n1. Check the receipt. Mistakes happen, and they're rarely in your favor.\n\nSave this for payday. Start with whichever one is easiest.\n\nFollow Act Like Money for everyday money steps that fit real life.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich boring habit saves you the most?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#FrugalLiving",
+    "#BudgetingTips",
+    "#LowIncomeBudget"
+  ],
+  "seo": {
+    "primary_keyword": "low income budgeting",
+    "secondary_keywords": [
+      "low income budget",
+      "frugal living",
+      "budgeting tips"
+    ],
+    "alt_text": "Vertical Reel: 7 Unsexy Habits That Actually Free Up Cash. Rich-looking habits are lying to you."
+  },
+  "solution": {
+    "summary": "Two days, not five. About $20 a week.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Two days, not five. About $20 a week."
+      },
+      {
+        "action": "Do this",
+        "detail": "Kinder on clothes and the power bill."
+      },
+      {
+        "action": "Do this",
+        "detail": "Books, films and often free passes."
+      },
+      {
+        "action": "Do this",
+        "detail": "No more binning half a loaf."
+      },
+      {
+        "action": "Do this",
+        "detail": "Check before you buy anything new over $25."
+      },
+      {
+        "action": "Do this",
+        "detail": "One video, one screw, one saved purchase."
+      },
+      {
+        "action": "Do this",
+        "detail": "Mistakes happen, and they're rarely in your favor."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 20.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 25.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 45.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "7 Unsexy Habits That Actually Free Up Cash",
+    "countdown": [
+      {
+        "n": 7,
+        "trap_or_myth": "Pack lunch twice",
+        "realistic_fix": "Two days, not five. About $20 a week."
+      },
+      {
+        "n": 6,
+        "trap_or_myth": "Wash cold",
+        "realistic_fix": "Kinder on clothes and the power bill."
+      },
+      {
+        "n": 5,
+        "trap_or_myth": "Use the library",
+        "realistic_fix": "Books, films and often free passes."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "Freeze bread",
+        "realistic_fix": "No more binning half a loaf."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Buy used first",
+        "realistic_fix": "Check before you buy anything new over $25."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Repair once",
+        "realistic_fix": "One video, one screw, one saved purchase."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "Check the receipt",
+        "realistic_fix": "Mistakes happen, and they're rarely in your favor."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Rich-looking habits are lying to you.",
+        "on_screen_text": "Rich-looking habits are lying to you.",
+        "broll_query": "lunch box kitchen"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.5,
+        "voiceover": "7 Unsexy Habits That Actually Free Up Cash. Counting down.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "grocery receipt counter"
+      },
+      {
+        "t_start": 6.5,
+        "t_end": 11.3,
+        "voiceover": "Seven. Pack lunch twice. Two days, not five. About $20 a week.",
+        "on_screen_text": "7. Pack lunch twice",
+        "broll_query": "lunch box kitchen"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 15.3,
+        "voiceover": "Six. Wash cold. Kinder on clothes and the power bill.",
+        "on_screen_text": "6. Wash cold",
+        "broll_query": "washing machine laundry"
+      },
+      {
+        "t_start": 15.3,
+        "t_end": 19.3,
+        "voiceover": "Five. Use the library. Books, films and often free passes.",
+        "on_screen_text": "5. Use the library",
+        "broll_query": "library shelves"
+      },
+      {
+        "t_start": 19.3,
+        "t_end": 22.9,
+        "voiceover": "Four. Freeze bread. No more binning half a loaf.",
+        "on_screen_text": "4. Freeze bread",
+        "broll_query": "freezer kitchen"
+      },
+      {
+        "t_start": 22.9,
+        "t_end": 27.7,
+        "voiceover": "Three. Buy used first. Check before you buy anything new over $25.",
+        "on_screen_text": "3. Buy used first",
+        "broll_query": "thrift store clothes"
+      },
+      {
+        "t_start": 27.7,
+        "t_end": 31.7,
+        "voiceover": "Two. Repair once. One video, one screw, one saved purchase.",
+        "on_screen_text": "2. Repair once",
+        "broll_query": "tools table repair"
+      },
+      {
+        "t_start": 31.7,
+        "t_end": 36.5,
+        "voiceover": "One. Check the receipt. Mistakes happen, and they're rarely in your favor.",
+        "on_screen_text": "1. Check the receipt",
+        "broll_query": "grocery receipt counter"
+      },
+      {
+        "t_start": 36.5,
+        "t_end": 40.5,
+        "voiceover": "Follow Act Like Money for budgets that fit real paychecks.",
+        "on_screen_text": "Follow Act Like Money",
+        "broll_query": "grocery receipt counter"
+      },
+      {
+        "t_start": 40.5,
+        "t_end": 44.5,
+        "voiceover": "Save this for payday. Start with whichever one is easiest.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 44.5,
+    "end_payoff": "Save this for payday. Start with whichever one is easiest."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Rich-looking habits are lying to you. 7 Unsexy Habits That Actually Free Up Cash. Counting down. Seven. Pack lunch twice. Two days, not five. About $20 a week. Six. Wash cold. Kinder on clothes and the power bill. Five. Use the library. Books, films and often free passes. Four. Freeze bread. No more binning half a loaf. Three. Buy used first. Check before you buy anything new over $25. Two. Repair once. One video, one screw, one saved purchase. One. Check the receipt. Mistakes happen, and they're rarely in your favor. Follow Act Like Money for budgets that fit real paychecks. Save this for payday. Start with whichever one is easiest."
+  },
+  "broll": {
+    "queries": [
+      "lunch box kitchen",
+      "grocery receipt counter",
+      "washing machine laundry",
+      "library shelves",
+      "freezer kitchen",
+      "thrift store clothes",
+      "tools table repair",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people budgeting on a low income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Two days, not five. About $20 a week."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_follow": "Follow Act Like Money for budgets that fit real life",
+  "_warnings": [],
+  "_source": "library:2027-01.txt:64",
+  "_library_id": "4c48c255",
+  "affiliate": {
+    "product_id": "video_prompt_pack",
+    "url": "https://selar.com/539497q11t",
+    "match_type": "bridge",
+    "score": 0.083,
+    "pinned_comment": "Bonus tip: plan three cheap dinners you already know how to cook before you write the shopping list. Follow Act Like Money for more steps like this.\n\nCutting costs only goes so far on one income. If you're also looking at the income side, 20 ready-to-use prompts that cut the time it takes to plan and script videos, useful if you're building content around a full-time job: https://selar.com/539497q11t\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

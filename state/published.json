@@ -640,5 +640,115 @@
     "dueAt": "2027-01-08T20:45:00.000Z",
     "fb_object_id": "122108401023590631",
     "recovered_from_buffer": "6b33ab4afca14a42e2ebc5be"
+  },
+  {
+    "post_id": "20270107-A",
+    "buffer_id": "6b38e08e6f411e80c7050c82",
+    "status": "scheduled",
+    "format": "A",
+    "category": "rising_living_costs",
+    "slot": "morning",
+    "hook": "What Winter Really Adds to a UK Household",
+    "dueAt": "2027-01-07T12:45:00.000Z"
+  },
+  {
+    "post_id": "20270108-A",
+    "buffer_id": "6b38e08f5491fab350aee86d",
+    "status": "scheduled",
+    "format": "A",
+    "category": "retirement_catchup_40plus",
+    "slot": "morning",
+    "hook": "Starting at 46: $200 a Month by Age 56",
+    "dueAt": "2027-01-08T12:30:00.000Z"
+  },
+  {
+    "post_id": "20270109-A",
+    "buffer_id": "6b38e0906f411e80c7050dde",
+    "status": "scheduled",
+    "format": "A",
+    "category": "low_income_budgeting",
+    "slot": "morning",
+    "hook": "A \u00a31,520 Month on One Low Wage",
+    "dueAt": "2027-01-09T12:45:00.000Z"
+  },
+  {
+    "post_id": "20270109-B",
+    "fb_object_id": "122108578767590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "paycheck_to_paycheck",
+    "slot": "midday",
+    "hook": "Stop budgeting by the month.",
+    "dueAt": "2027-01-09T08:30:00+00:00"
+  },
+  {
+    "post_id": "20270109-C",
+    "fb_object_id": "122108582277590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "low_income_budgeting",
+    "slot": "evening",
+    "hook": "Rich-looking habits are lying to you.",
+    "dueAt": "2027-01-10T00:30:00+00:00"
+  },
+  {
+    "post_id": "20270110-B",
+    "fb_object_id": "122108582919590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "credit_score_repair",
+    "slot": "midday",
+    "hook": "A 580 doesn't mean you've failed.",
+    "dueAt": "2027-01-10T17:15:00+00:00"
+  },
+  {
+    "post_id": "20270110-C",
+    "fb_object_id": "122108583795590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "paycheck_to_paycheck",
+    "slot": "evening",
+    "hook": "You cut everything. You're still broke.",
+    "dueAt": "2027-01-11T00:30:00+00:00"
+  },
+  {
+    "post_id": "20270111-B",
+    "fb_object_id": "122108584287590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "debt_payoff",
+    "slot": "midday",
+    "hook": "One card. $6,000. Six months?",
+    "dueAt": "2027-01-11T17:15:00+00:00"
+  },
+  {
+    "post_id": "20270111-C",
+    "fb_object_id": "122108584803590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "debt_payoff",
+    "slot": "evening",
+    "hook": "You're paying the wrong debt first.",
+    "dueAt": "2027-01-11T20:45:00+00:00"
+  },
+  {
+    "post_id": "20270112-B",
+    "fb_object_id": "122108585301590631",
+    "status": "scheduled",
+    "format": "B",
+    "category": "rising_living_costs",
+    "slot": "midday",
+    "hook": "Stop shopping hungry.",
+    "dueAt": "2027-01-12T17:15:00+00:00"
+  },
+  {
+    "post_id": "20270112-C",
+    "fb_object_id": "122108587047590631",
+    "status": "scheduled",
+    "format": "C",
+    "category": "credit_score_repair",
+    "slot": "evening",
+    "hook": "Checking your score doesn't hurt it.",
+    "dueAt": "2027-01-13T00:30:00+00:00"
   }
 ]

@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2027-01-09",
+  "slot": "morning",
+  "post_id": "20270109-A",
+  "pain_point": {
+    "category": "low_income_budgeting",
+    "audience_segment": "People budgeting on a low income",
+    "statement": "You did the full week, the overtime too, and there's still nothing to show for it.",
+    "real_world_scenario": "You did the full week, the overtime too, and there's still nothing to show for it. Take-home pay: £1,520. One adult renting a room outside London, full-time job.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "hook": {
+    "text_overlay": "A £1,520 Month on One Low Wage",
+    "open_loop_first_3s": "You did the full week, the overtime too, and there's still nothing to show for it.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which line would you defend no matter what?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "You did the full week, the overtime too, and there's still nothing to show for it.\n\n£1,520 comes in. 7 things go out, led by room and bills at £620 and food at £190. Everything else: £390.\n\nThis week: move £20 into an emergency pot on payday, not at the end.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich line would you defend no matter what?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#FrugalLiving",
+    "#BudgetingTips",
+    "#LowIncomeBudget"
+  ],
+  "seo": {
+    "primary_keyword": "low income budgeting",
+    "secondary_keywords": [
+      "low income budget",
+      "frugal living",
+      "budgeting tips"
+    ],
+    "alt_text": "Breakdown card: A £1,520 Month on One Low Wage. Take-home pay £1,520; Room and bills -£620; Food -£190; Bus pass -£75; Phone -£15; Debt payment -£90; Clothes and toiletries -£60; Emergency pot -£80. Everything else: £390."
+  },
+  "solution": {
+    "summary": "Move £20 into an emergency pot on payday, not at the end. One adult renting a room outside London, full-time job",
+    "steps": [
+      {
+        "action": "Move",
+        "detail": "Move £20 into an emergency pot on payday, not at the end."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Take-home pay",
+          "amount": 1520
+        },
+        {
+          "label": "Room and bills",
+          "amount": -620
+        },
+        {
+          "label": "Food",
+          "amount": -190
+        },
+        {
+          "label": "Bus pass",
+          "amount": -75
+        },
+        {
+          "label": "Phone",
+          "amount": -15
+        },
+        {
+          "label": "Debt payment",
+          "amount": -90,
+          "highlight": true
+        },
+        {
+          "label": "Clothes and toiletries",
+          "amount": -60
+        },
+        {
+          "label": "Emergency pot",
+          "amount": -80,
+          "highlight": true
+        }
+      ],
+      "result_label": "Everything else",
+      "result_amount": 390,
+      "assumptions": "One adult renting a room outside London, full-time job. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "A £1,520 Month on One Low Wage",
+    "subheadline": "One adult renting a room outside London, full-time job",
+    "highlight_number": "£390",
+    "actionable_step": "Move £20 into an emergency pot on payday, not at the end.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people budgeting on a low income",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Move £20 into an emergency pot on payday, not at the end."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [],
+  "_source": "library:2027-01.txt:5",
+  "_library_id": "ac1cb402",
+  "affiliate": {
+    "product_id": "cash_smasher",
+    "url": "https://selar.com/i2wz2l5841",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a short guide to adding a second income stream (freelancing, digital products, online selling) so one paycheck isn't carrying everything: https://selar.com/i2wz2l5841\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

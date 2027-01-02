@@ -1,23 +1,25 @@
 {
   "category_weights": {
-    "low_income_budgeting": 0.726,
-    "paycheck_to_paycheck": 1.055,
-    "retirement_catchup_40plus": 1.395,
-    "debt_payoff": 0.597,
-    "rising_living_costs": 2.355,
-    "emergency_savings": 1.419,
-    "single_parent_costs": 0.475
+    "low_income_budgeting": 0.781,
+    "paycheck_to_paycheck": 1.136,
+    "retirement_catchup_40plus": 1.296,
+    "debt_payoff": 0.641,
+    "rising_living_costs": 2.398,
+    "emergency_savings": 1.206,
+    "single_parent_costs": 0.488,
+    "single_income_budget": 0.856
   },
   "best_slots": {
-    "A:morning": 22
+    "A:morning": 19
   },
   "notes": [
+    "REACH BELOW TARGET (67 of 25,000 views in 28 days): open with the most scroll-stopping, specific money moment in the first 1.5 s, use a number in the hook, keep reels under 35 s, and favour the best-performing topic above.",
     "Top hooks lately (learn the pattern, don't copy): 'How $420 survived a $2,780 bill shock', 'Can you still save $290 when your bill hits $180?', 'Can you squeeze $50 out of a $2,200 paycheck?'",
-    "Weakest hooks lately (avoid this style): 'The Real Cost of a \u00a3900 Christmas on a Credit Card', 'The $1,000 Starter Fund, Split Into 5 Small Moves', 'How a \u20ac1,800 single\u2011parent budget still saves \u20ac200 after rent, childcare & bills'",
-    "Format A: avg 22 views, engagement rate 16.1% over 12 posts",
+    "Weakest hooks lately (avoid this style): 'The $1,000 Starter Fund, Split Into 5 Small Moves', 'The 5 Mini Funds That Stop January Surprises', 'The Real Cost of a \u00a3900 Christmas on a Credit Card'",
+    "Format A: avg 19 views, engagement rate 26.4% over 15 posts",
     "DOUBLE DOWN: 'rising living costs' pains and Format A perform best right now; lean into that angle and the structure of the top hooks, with a fresh, original example."
   ],
-  "daily_view_avg": 22,
+  "daily_view_avg": 19,
   "page_seo_suggestion": {
     "bio": "Real money fixes for one-income households, paycheck-to-paycheck budgets and starting over after 40. Education, not financial advice.",
     "keywords": [

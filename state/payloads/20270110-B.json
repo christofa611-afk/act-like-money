@@ -1,0 +1,413 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-10",
+  "slot": "midday",
+  "post_id": "20270110-B",
+  "pain_point": {
+    "category": "credit_score_repair",
+    "audience_segment": "People rebuilding their credit",
+    "statement": "You missed two payments in a bad year, and now it follows you around.",
+    "real_world_scenario": "You missed two payments in a bad year, and now it follows you around. Payday and bill pressure: Here's what helps most from today. Pay every minimum on time, automatically.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "A 580 doesn't mean you've failed.",
+    "open_loop_first_3s": "You missed two payments in a bad year, and now it follows you around.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What knocked your score down?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "A 580 doesn't mean you've failed.\n\nYou missed two payments in a bad year, and now it follows you around. Here's what helps most from today. Pay every minimum on time, automatically.\n\nThen get your balances under 30% of the limit. On a $1,000 card, that's $300. Old mistakes count for less as time goes by. It's a record of what happened, not of who you are.\n\nFollow Act Like Money if you like plain numbers and one small step at a time.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat knocked your score down?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#CreditRepair",
+    "#CreditScore",
+    "#CreditTips"
+  ],
+  "seo": {
+    "primary_keyword": "credit score repair",
+    "secondary_keywords": [
+      "credit score",
+      "credit tips",
+      "credit repair"
+    ],
+    "alt_text": "Vertical Reel: A 580 doesn't mean you've failed.. You missed two payments in a bad year, and now it follows you around."
+  },
+  "solution": {
+    "summary": "Here's what helps most from today. Pay every minimum on time, automatically.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Here's what helps most from today. Pay every minimum on time, automatically."
+      },
+      {
+        "action": "Do this",
+        "detail": "Then get your balances under 30% of the limit. On a $1,000 card, that's $300."
+      },
+      {
+        "action": "Do this",
+        "detail": "Old mistakes count for less as time goes by."
+      },
+      {
+        "action": "Do this",
+        "detail": "It's a record of what happened, not of who you are."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1000.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 300.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 1300.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "A 580 doesn't mean you've failed.",
+        "on_screen_text": "A 580 doesn't mean you've failed.",
+        "broll_query": "mailbox letters"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 8.1,
+        "voiceover": "You missed two payments in a bad year, and now it follows you around.",
+        "on_screen_text": "2 missed payments",
+        "broll_query": "mailbox letters"
+      },
+      {
+        "t_start": 8.1,
+        "t_end": 12.9,
+        "voiceover": "Here's what helps most from today. Pay every minimum on time, automatically.",
+        "on_screen_text": "Autopay the minimums",
+        "broll_query": "phone banking kitchen"
+      },
+      {
+        "t_start": 12.9,
+        "t_end": 18.9,
+        "voiceover": "Then get your balances under 30% of the limit. On a $1,000 card, that's $300.",
+        "on_screen_text": "Under 30%: $300 of $1,000",
+        "broll_query": "credit card table"
+      },
+      {
+        "t_start": 18.9,
+        "t_end": 22.5,
+        "voiceover": "Old mistakes count for less as time goes by.",
+        "on_screen_text": "Old mistakes fade",
+        "broll_query": "calendar pages desk"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 26.9,
+        "voiceover": "It's a record of what happened, not of who you are.",
+        "on_screen_text": "Not who you are",
+        "broll_query": "window morning light"
+      },
+      {
+        "t_start": 26.9,
+        "t_end": 30.9,
+        "voiceover": "Follow Act Like Money for budgets that fit real paychecks.",
+        "on_screen_text": "Follow Act Like Money",
+        "broll_query": "window morning light"
+      }
+    ],
+    "target_duration_s": 30.9,
+    "end_payoff": "It's a record of what happened, not of who you are."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "A 580 doesn't mean you've failed. You missed two payments in a bad year, and now it follows you around. Here's what helps most from today. Pay every minimum on time, automatically. Then get your balances under 30% of the limit. On a $1,000 card, that's $300. Old mistakes count for less as time goes by. It's a record of what happened, not of who you are. Follow Act Like Money for budgets that fit real paychecks."
+  },
+  "broll": {
+    "queries": [
+      "mailbox letters",
+      "phone banking kitchen",
+      "credit card table",
+      "calendar pages desk",
+      "window morning light"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people rebuilding their credit",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Here's what helps most from today. Pay every minimum on time, automatically."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_follow": "Follow Act Like Money for budgets that fit real life",
+  "_warnings": [],
+  "_source": "library:2027-01.txt:41",
+  "_library_id": "69bf6da1",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.3,
+    "pinned_comment": "Bonus tip: set a reminder a few days before each due date, as a backup to autopay. Follow Act Like Money for more steps like this.\n\nOnce the budget is as tight as it can go, the next lever is income. For that step: a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary). https://selar.com/8c0n588438\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

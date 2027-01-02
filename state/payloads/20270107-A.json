@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "format": "A",
+  "publish_date": "2027-01-07",
+  "slot": "morning",
+  "post_id": "20270107-A",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Households squeezed by rising living costs",
+    "statement": "It's not that you're bad with money. Winter costs more.",
+    "real_world_scenario": "It's not that you're bad with money. Winter costs more. Heating: £70. Typical extra monthly spend from December to February, family of three.",
+    "region_focus": [
+      "UK"
+    ]
+  },
+  "hook": {
+    "text_overlay": "What Winter Really Adds to a UK Household",
+    "open_loop_first_3s": "It's not that you're bad with money. Winter costs more.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which winter cost creeps up on you?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "It's not that you're bad with money. Winter costs more.\n\nThe lines: heating £70, tumble dryer £12, hot food and packed lunches £25, coats, shoes, cold medicine £28. Winter extra: £135/mo.\n\nThis week: read your meter today and send it to your supplier.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich winter cost creeps up on you?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#CostOfLiving",
+    "#SaveMoney",
+    "#HouseholdBudget"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "cost of living",
+      "save money",
+      "household budget"
+    ],
+    "alt_text": "Breakdown card: What Winter Really Adds to a UK Household. Heating £70; Tumble dryer £12; Hot food and packed lunches £25; Coats, shoes, cold medicine £28. Winter extra: £135/mo."
+  },
+  "solution": {
+    "summary": "Read your meter today and send it to your supplier. Typical extra monthly spend from December to February, family of three",
+    "steps": [
+      {
+        "action": "Read",
+        "detail": "Read your meter today and send it to your supplier."
+      }
+    ],
+    "realistic_math": {
+      "currency": "GBP",
+      "line_items": [
+        {
+          "label": "Heating",
+          "amount": 70
+        },
+        {
+          "label": "Tumble dryer",
+          "amount": 12
+        },
+        {
+          "label": "Hot food and packed lunches",
+          "amount": 25
+        },
+        {
+          "label": "Coats, shoes, cold medicine",
+          "amount": 28
+        }
+      ],
+      "result_label": "Winter extra",
+      "result_amount": 135,
+      "assumptions": "Typical extra monthly spend from December to February, family of three. Rounded figures; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "breakdown_card",
+    "headline": "What Winter Really Adds to a UK Household",
+    "subheadline": "Typical extra monthly spend from December to February, family of three",
+    "highlight_number": "£135/mo",
+    "actionable_step": "Read your meter today and send it to your supplier.",
+    "badge_text": "ACT LIKE MONEY"
+  },
+  "compliance": {
+    "visual_type": "typography_only",
+    "voice_type": "none",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households squeezed by rising living costs",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "Highlighted key lines and result",
+      "distinct_value": "One thing to do this week: Read your meter today and send it to your supplier."
+    },
+    "ai_label_required": false,
+    "ai_label_reason": "Exempt: typography-only card / real stock B-roll with AI-assisted scriptwriting, no faked person",
+    "publish_mode": "queue",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_reconciles",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "card_typography_only",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_warnings": [
+    "[hook_concrete] hook should carry a number or speak to 'you'"
+  ],
+  "_source": "library:2027-01.txt:8",
+  "_library_id": "713cc58f",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Cutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-11",
+  "slot": "midday",
+  "post_id": "20270111-B",
+  "pain_point": {
+    "category": "debt_payoff",
+    "audience_segment": "People paying down cards and loans",
+    "statement": "You've seen the videos. Here's the actual math.",
+    "real_world_scenario": "You've seen the videos. Here's the actual math. Payday and bill pressure: Six months means about $1,070 a month with interest. Most of us can't.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "hook": {
+    "text_overlay": "One card. $6,000. Six months?",
+    "open_loop_first_3s": "You've seen the videos. Here's the actual math.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which timeline fits your real life?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "One card. $6,000. Six months?\n\nYou've seen the videos. Here's the actual math. Six months means about $1,070 a month with interest. Most of us can't.\n\nTwelve months is about $567. Twenty-four is about $317. Pick the one you can hit in your worst month, not your best. Slow and finished beats fast and abandoned.\n\nFollow Act Like Money for everyday money steps that fit real life.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich timeline fits your real life?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#DebtPayoff",
+    "#GetOutOfDebt",
+    "#DebtFreeJourney"
+  ],
+  "seo": {
+    "primary_keyword": "debt payoff",
+    "secondary_keywords": [
+      "debt free journey",
+      "debt payoff",
+      "get out of debt"
+    ],
+    "alt_text": "Vertical Reel: One card. $6,000. Six months?. You've seen the videos. Here's the actual math."
+  },
+  "solution": {
+    "summary": "Six months means about $1,070 a month with interest. Most of us can't.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Six months means about $1,070 a month with interest. Most of us can't."
+      },
+      {
+        "action": "Do this",
+        "detail": "Twelve months is about $567. Twenty-four is about $317."
+      },
+      {
+        "action": "Do this",
+        "detail": "Pick the one you can hit in your worst month, not your best."
+      },
+      {
+        "action": "Do this",
+        "detail": "Slow and finished beats fast and abandoned."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 6000.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1070.0
+        },
+        {
+          "label": "Figure 3 in the script",
+          "amount": 567.0
+        },
+        {
+          "label": "Figure 4 in the script",
+          "amount": 317.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 7954.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "One card. $6,000. Six months?",
+        "on_screen_text": "One card. $6,000. Six months?",
+        "broll_query": "calculator bills lamp"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 5.7,
+        "voiceover": "You've seen the videos. Here's the actual math.",
+        "on_screen_text": "The actual math",
+        "broll_query": "calculator bills lamp"
+      },
+      {
+        "t_start": 5.7,
+        "t_end": 10.9,
+        "voiceover": "Six months means about $1,070 a month with interest. Most of us can't.",
+        "on_screen_text": "$1,070 a month",
+        "broll_query": "notebook kitchen night"
+      },
+      {
+        "t_start": 10.9,
+        "t_end": 14.5,
+        "voiceover": "Twelve months is about $567. Twenty-four is about $317.",
+        "on_screen_text": "12 mo: $567 · 24 mo: $317",
+        "broll_query": "calendar desk"
+      },
+      {
+        "t_start": 14.5,
+        "t_end": 19.7,
+        "voiceover": "Pick the one you can hit in your worst month, not your best.",
+        "on_screen_text": "Plan for your worst month",
+        "broll_query": "winter street commute"
+      },
+      {
+        "t_start": 19.7,
+        "t_end": 22.5,
+        "voiceover": "Slow and finished beats fast and abandoned.",
+        "on_screen_text": "Slow and finished",
+        "broll_query": "sunrise lake winter"
+      },
+      {
+        "t_start": 22.5,
+        "t_end": 26.5,
+        "voiceover": "Follow Act Like Money for budgets that fit real paycheques.",
+        "on_screen_text": "Follow Act Like Money",
+        "broll_query": "sunrise lake winter"
+      }
+    ],
+    "target_duration_s": 26.5,
+    "end_payoff": "Slow and finished beats fast and abandoned."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AvaMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "One card. $6,000. Six months? You've seen the videos. Here's the actual math. Six months means about $1,070 a month with interest. Most of us can't. Twelve months is about $567. Twenty-four is about $317. Pick the one you can hit in your worst month, not your best. Slow and finished beats fast and abandoned. Follow Act Like Money for budgets that fit real paycheques."
+  },
+  "broll": {
+    "queries": [
+      "calculator bills lamp",
+      "notebook kitchen night",
+      "calendar desk",
+      "winter street commute",
+      "sunrise lake winter"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people paying down cards and loans",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Six months means about $1,070 a month with interest. Most of us can't."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_follow": "Follow Act Like Money for budgets that fit real life",
+  "_warnings": [],
+  "_source": "library:2027-01.txt:43",
+  "_library_id": "de8efb8e",
+  "affiliate": {
+    "product_id": "youtube_success_blueprint",
+    "url": "https://selar.com/91j893378q",
+    "match_type": "bridge",
+    "score": 0.083,
+    "pinned_comment": "Bonus tip: set the minimum payment on autopay, then send any extra by hand to one debt. Follow Act Like Money for more steps like this.\n\nOnce the budget is as tight as it can go, the next lever is income. For that step: a 90-day step-by-step plan for starting a YouTube channel as a slow-build side project (realistic timelines, no overnight promises). https://selar.com/91j893378q\n\nAffiliate link: I may earn a small commission. Educational only, no guaranteed results."
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "schema_version": "1.0",
+  "format": "C",
+  "publish_date": "2027-01-12",
+  "slot": "evening",
+  "post_id": "20270112-C",
+  "pain_point": {
+    "category": "credit_score_repair",
+    "audience_segment": "People rebuilding their credit",
+    "statement": "Checking your score doesn't hurt it.",
+    "real_world_scenario": "Checking your score doesn't hurt it. Payday and bill pressure: Your own checks don't count against you.",
+    "region_focus": [
+      "US"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Checking your score doesn't hurt it.",
+    "open_loop_first_3s": "5 Credit Myths That Cost You Points",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "Which of these did you believe?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Checking your score doesn't hurt it.\n\n5 Credit Myths That Cost You Points\n\n5. Checking my score hurts it. Your own checks don't count against you.\n4. I need to carry a balance. You don't. Paying in full still builds history.\n3. Income raises my score. It isn't part of the score. Paying on time is.\n2. Debit cards build credit. Normally they don't. Only borrowing gets reported.\n1. One late payment doesn't matter. Set the minimum to autopay tonight.\n\nSave this for payday. Start with whichever one is easiest.\n\nFollow Act Like Money for everyday money steps that fit real life.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhich of these did you believe?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#CreditTips",
+    "#CreditRepair",
+    "#CreditScore"
+  ],
+  "seo": {
+    "primary_keyword": "credit score repair",
+    "secondary_keywords": [
+      "credit score",
+      "credit tips",
+      "credit repair"
+    ],
+    "alt_text": "Vertical Reel: 5 Credit Myths That Cost You Points. Checking your score doesn't hurt it."
+  },
+  "solution": {
+    "summary": "Your own checks don't count against you.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Your own checks don't count against you."
+      },
+      {
+        "action": "Do this",
+        "detail": "You don't. Paying in full still builds history."
+      },
+      {
+        "action": "Do this",
+        "detail": "It isn't part of the score. Paying on time is."
+      },
+      {
+        "action": "Do this",
+        "detail": "Normally they don't. Only borrowing gets reported."
+      },
+      {
+        "action": "Do this",
+        "detail": "Set the minimum to autopay tonight."
+      }
+    ],
+    "realistic_math": {
+      "currency": "USD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 1
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 2,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "countdown_reel",
+    "header_pill": "5 Credit Myths That Cost You Points",
+    "countdown": [
+      {
+        "n": 5,
+        "trap_or_myth": "Checking my score hurts it",
+        "realistic_fix": "Your own checks don't count against you."
+      },
+      {
+        "n": 4,
+        "trap_or_myth": "I need to carry a balance",
+        "realistic_fix": "You don't. Paying in full still builds history."
+      },
+      {
+        "n": 3,
+        "trap_or_myth": "Income raises my score",
+        "realistic_fix": "It isn't part of the score. Paying on time is."
+      },
+      {
+        "n": 2,
+        "trap_or_myth": "Debit cards build credit",
+        "realistic_fix": "Normally they don't. Only borrowing gets reported."
+      },
+      {
+        "n": 1,
+        "trap_or_myth": "One late payment doesn't matter",
+        "realistic_fix": "Set the minimum to autopay tonight."
+      }
+    ],
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Checking your score doesn't hurt it.",
+        "on_screen_text": "Checking your score doesn't hurt it.",
+        "broll_query": "phone score kitchen"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.1,
+        "voiceover": "5 Credit Myths That Cost You Points. Counting down.",
+        "on_screen_text": "Counting down to #1",
+        "broll_query": "calendar alarm phone"
+      },
+      {
+        "t_start": 6.1,
+        "t_end": 11.3,
+        "voiceover": "Five. Checking my score hurts it. Your own checks don't count against you.",
+        "on_screen_text": "5. Checking my score hurts it",
+        "broll_query": "phone score kitchen"
+      },
+      {
+        "t_start": 11.3,
+        "t_end": 17.3,
+        "voiceover": "Four. I need to carry a balance. You don't. Paying in full still builds history.",
+        "on_screen_text": "4. I need to carry a balance",
+        "broll_query": "credit card statement desk"
+      },
+      {
+        "t_start": 17.3,
+        "t_end": 23.3,
+        "voiceover": "Three. Income raises my score. It isn't part of the score. Paying on time is.",
+        "on_screen_text": "3. Income raises my score",
+        "broll_query": "office desk paycheck"
+      },
+      {
+        "t_start": 23.3,
+        "t_end": 28.1,
+        "voiceover": "Two. Debit cards build credit. Normally they don't. Only borrowing gets reported.",
+        "on_screen_text": "2. Debit cards build credit",
+        "broll_query": "debit card shop counter"
+      },
+      {
+        "t_start": 28.1,
+        "t_end": 32.9,
+        "voiceover": "One. One late payment doesn't matter. Set the minimum to autopay tonight.",
+        "on_screen_text": "1. One late payment doesn't matter",
+        "broll_query": "calendar alarm phone"
+      },
+      {
+        "t_start": 32.9,
+        "t_end": 36.9,
+        "voiceover": "Follow Act Like Money for budgets that fit real paychecks.",
+        "on_screen_text": "Follow Act Like Money",
+        "broll_query": "calendar alarm phone"
+      },
+      {
+        "t_start": 36.9,
+        "t_end": 40.9,
+        "voiceover": "Save this for payday. Start with whichever one is easiest.",
+        "on_screen_text": "Save this for payday",
+        "broll_query": "notebook coffee kitchen table"
+      }
+    ],
+    "target_duration_s": 40.9,
+    "end_payoff": "Save this for payday. Start with whichever one is easiest."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Checking your score doesn't hurt it. 5 Credit Myths That Cost You Points. Counting down. Five. Checking my score hurts it. Your own checks don't count against you. Four. I need to carry a balance. You don't. Paying in full still builds history. Three. Income raises my score. It isn't part of the score. Paying on time is. Two. Debit cards build credit. Normally they don't. Only borrowing gets reported. One. One late payment doesn't matter. Set the minimum to autopay tonight. Follow Act Like Money for budgets that fit real paychecks. Save this for payday. Start with whichever one is easiest."
+  },
+  "broll": {
+    "queries": [
+      "phone score kitchen",
+      "calendar alarm phone",
+      "credit card statement desk",
+      "office desk paycheck",
+      "debit card shop counter",
+      "notebook coffee kitchen table"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about people rebuilding their credit",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Your own checks don't count against you."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "countdown_descending",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "save_for_payday_payoff",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_follow": "Follow Act Like Money for budgets that fit real life",
+  "_warnings": [],
+  "_source": "library:2027-01.txt:67",
+  "_library_id": "835625c5",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.3,
+    "pinned_comment": "Bonus tip: set a reminder a few days before each due date, as a backup to autopay. Follow Act Like Money for more steps like this.\n\nCutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

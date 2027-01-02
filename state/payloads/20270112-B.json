@@ -1,0 +1,415 @@
+{
+  "schema_version": "1.0",
+  "format": "B",
+  "publish_date": "2027-01-12",
+  "slot": "midday",
+  "post_id": "20270112-B",
+  "pain_point": {
+    "category": "rising_living_costs",
+    "audience_segment": "Households squeezed by rising living costs",
+    "statement": "Sounds silly. But hunger can easily add $25 to a cart.",
+    "real_world_scenario": "Sounds silly. But hunger can easily add $25 to a cart. Payday and bill pressure: Same store, same list, different time of day.",
+    "region_focus": [
+      "CA"
+    ]
+  },
+  "hook": {
+    "text_overlay": "Stop shopping hungry.",
+    "open_loop_first_3s": "Sounds silly. But hunger can easily add $25 to a cart.",
+    "pattern_interrupt_visual": "Punch-in zoom with the hook text in the first second"
+  },
+  "caption": {
+    "discussion_prompt": "What's your best grocery rule?",
+    "first_comment_callout": "Working on the income side too? A beginner guide is linked in the first comment below.",
+    "body": "Stop shopping hungry.\n\nSounds silly. But hunger can easily add $25 to a cart. Same store, same list, different time of day.\n\nGo after breakfast, with a list and a number. Twenty-five a week is $1,300 a year. Sometimes the fix isn't a spreadsheet. It's a sandwich.\n\nFollow Act Like Money if you're making one income stretch, one practical step at a time.\n\nWorking on the income side too? A beginner guide is linked in the first comment below.\n\nWhat's your best grocery rule?\n\nEducational example only, not financial advice."
+  },
+  "hashtags": [
+    "#PersonalFinance",
+    "#CostOfLiving",
+    "#SaveMoney",
+    "#HouseholdBudget"
+  ],
+  "seo": {
+    "primary_keyword": "rising living costs",
+    "secondary_keywords": [
+      "cost of living",
+      "save money",
+      "household budget"
+    ],
+    "alt_text": "Vertical Reel: Stop shopping hungry.. Sounds silly. But hunger can easily add $25 to a cart."
+  },
+  "solution": {
+    "summary": "Same store, same list, different time of day.",
+    "steps": [
+      {
+        "action": "Do this",
+        "detail": "Same store, same list, different time of day."
+      },
+      {
+        "action": "Do this",
+        "detail": "Go after breakfast, with a list and a number."
+      },
+      {
+        "action": "Do this",
+        "detail": "Twenty-five a week is $1,300 a year."
+      },
+      {
+        "action": "Do this",
+        "detail": "Sometimes the fix isn't a spreadsheet. It's a sandwich."
+      }
+    ],
+    "realistic_math": {
+      "currency": "CAD",
+      "line_items": [
+        {
+          "label": "Figure 1 in the script",
+          "amount": 25.0
+        },
+        {
+          "label": "Figure 2 in the script",
+          "amount": 1300.0
+        }
+      ],
+      "result_label": "Figures used in the script",
+      "result_amount": 1325.0,
+      "assumptions": "Rounded figures spoken in the Reel, listed for reference; prices vary by area."
+    },
+    "timeframe": "Start this week",
+    "educational_disclaimer": "Illustrative example for education only, not financial advice. Your numbers will differ."
+  },
+  "creative": {
+    "kind": "lifestyle_broll_reel",
+    "segments": [
+      {
+        "t_start": 0.0,
+        "t_end": 2.5,
+        "voiceover": "Stop shopping hungry.",
+        "on_screen_text": "Stop shopping hungry.",
+        "broll_query": "grocery cart aisle"
+      },
+      {
+        "t_start": 2.5,
+        "t_end": 6.9,
+        "voiceover": "Sounds silly. But hunger can easily add $25 to a cart.",
+        "on_screen_text": "Hunger adds $25",
+        "broll_query": "grocery cart aisle"
+      },
+      {
+        "t_start": 6.9,
+        "t_end": 10.1,
+        "voiceover": "Same store, same list, different time of day.",
+        "on_screen_text": "Same store. Same list.",
+        "broll_query": "grocery store morning"
+      },
+      {
+        "t_start": 10.1,
+        "t_end": 13.7,
+        "voiceover": "Go after breakfast, with a list and a number.",
+        "on_screen_text": "List + number",
+        "broll_query": "notebook pen kitchen"
+      },
+      {
+        "t_start": 13.7,
+        "t_end": 16.5,
+        "voiceover": "Twenty-five a week is $1,300 a year.",
+        "on_screen_text": "$25 x 52 = $1,300",
+        "broll_query": "calendar table"
+      },
+      {
+        "t_start": 16.5,
+        "t_end": 20.1,
+        "voiceover": "Sometimes the fix isn't a spreadsheet. It's a sandwich.",
+        "on_screen_text": "Eat first",
+        "broll_query": "sandwich kitchen counter"
+      },
+      {
+        "t_start": 20.1,
+        "t_end": 24.1,
+        "voiceover": "Follow Act Like Money for budgets that fit real paycheques.",
+        "on_screen_text": "Follow Act Like Money",
+        "broll_query": "sandwich kitchen counter"
+      }
+    ],
+    "target_duration_s": 24.1,
+    "end_payoff": "Sometimes the fix isn't a spreadsheet. It's a sandwich."
+  },
+  "voiceover": {
+    "engine": "edge-tts",
+    "voice": "en-US-AndrewMultilingualNeural",
+    "speed": 1.0,
+    "script_full": "Stop shopping hungry. Sounds silly. But hunger can easily add $25 to a cart. Same store, same list, different time of day. Go after breakfast, with a list and a number. Twenty-five a week is $1,300 a year. Sometimes the fix isn't a spreadsheet. It's a sandwich. Follow Act Like Money for budgets that fit real paycheques."
+  },
+  "broll": {
+    "queries": [
+      "grocery cart aisle",
+      "grocery store morning",
+      "notebook pen kitchen",
+      "calendar table",
+      "sandwich kitchen counter"
+    ],
+    "orientation": "portrait"
+  },
+  "compliance": {
+    "visual_type": "real_stock_broll",
+    "voice_type": "synthetic_neutral_narration",
+    "meaningful_enhancement": {
+      "original_framing": "Original Act Like Money post about households squeezed by rising living costs",
+      "custom_math": "Worked numbers written for this post in the local currency",
+      "dynamic_editing": "New scene per beat, kinetic captions, punch-in on the hook",
+      "distinct_value": "One thing to do this week: Same store, same list, different time of day."
+    },
+    "ai_label_required": true,
+    "ai_label_reason": "realistic-sounding synthetic voiceover (conservative setting)",
+    "publish_mode": "draft_for_ai_label",
+    "checks": [
+      {
+        "check": "schema",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "tier1_2_markets",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "format_kind",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pain_specific",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "actionable_steps",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "math_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "educational_framing",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_links_in_post",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_engagement_bait",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "first_comment_callout",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "discussion_prompt_question",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_get_rich_claims",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "no_impersonation",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "meaningful_enhancement",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_fast_open",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "hook_short",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "hook_concrete",
+        "pass": false,
+        "hard": false
+      },
+      {
+        "check": "hook_not_repeated",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "voiceover_present",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "zero_dead_air",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pattern_interrupt_2_5s",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "duration_matches",
+        "pass": true,
+        "hard": true
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "pace_words_per_second",
+        "pass": true,
+        "hard": false
+      },
+      {
+        "check": "script_matches_segments",
+        "pass": true,
+        "hard": true
+      }
+    ]
+  },
+  "_follow": "Follow Act Like Money for budgets that fit real life",
+  "_warnings": [
+    "[hook_concrete] hook should carry a number or speak to 'you'"
+  ],
+  "_source": "library:2027-01.txt:58",
+  "_library_id": "caed2d35",
+  "affiliate": {
+    "product_id": "online_money",
+    "url": "https://selar.com/8c0n588438",
+    "match_type": "bridge",
+    "score": 0.45,
+    "pinned_comment": "Bonus tip: put renewal dates in your calendar three weeks early, so you have time to compare. Follow Act Like Money for more steps like this.\n\nCutting costs only goes so far on one income. If you're also looking at the income side, a plain-English beginner guide to realistic side-income options and work-from-home ideas (it says upfront that results vary): https://selar.com/8c0n588438\n\nEducational resource, affiliate link (I may earn a small commission at no extra cost to you). Results vary and income is not guaranteed."
+  }
+}

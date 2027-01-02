@@ -436,5 +436,71 @@
     "format": "C",
     "hook": "You're overpaying, and they know it.",
     "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-07",
+    "format": "A",
+    "hook": "What Winter Really Adds to a UK Household",
+    "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-08",
+    "format": "A",
+    "hook": "Starting at 46: $200 a Month by Age 56",
+    "category": "retirement_catchup_40plus"
+  },
+  {
+    "date": "2027-01-09",
+    "format": "A",
+    "hook": "A \u00a31,520 Month on One Low Wage",
+    "category": "low_income_budgeting"
+  },
+  {
+    "date": "2027-01-09",
+    "format": "B",
+    "hook": "Stop budgeting by the month.",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2027-01-09",
+    "format": "C",
+    "hook": "Rich-looking habits are lying to you.",
+    "category": "low_income_budgeting"
+  },
+  {
+    "date": "2027-01-10",
+    "format": "B",
+    "hook": "A 580 doesn't mean you've failed.",
+    "category": "credit_score_repair"
+  },
+  {
+    "date": "2027-01-10",
+    "format": "C",
+    "hook": "You cut everything. You're still broke.",
+    "category": "paycheck_to_paycheck"
+  },
+  {
+    "date": "2027-01-11",
+    "format": "B",
+    "hook": "One card. $6,000. Six months?",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2027-01-11",
+    "format": "C",
+    "hook": "You're paying the wrong debt first.",
+    "category": "debt_payoff"
+  },
+  {
+    "date": "2027-01-12",
+    "format": "B",
+    "hook": "Stop shopping hungry.",
+    "category": "rising_living_costs"
+  },
+  {
+    "date": "2027-01-12",
+    "format": "C",
+    "hook": "Checking your score doesn't hurt it.",
+    "category": "credit_score_repair"
   }
 ]
