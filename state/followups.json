@@ -515,14 +515,16 @@
     "label": true
   },
   {
-    "commented": false,
+    "commented": true,
     "labelled": true,
-    "attempts": 0,
+    "attempts": 1,
     "post_id": "20270102-B",
     "fb_object_id": "122108400345590631",
     "due_ts": 1798878600,
     "comment": "As promised, the toolkit: a ready-made kit of templates, pricing worksheets and trackers for anyone running a small side business or freelancing alongside a job. https://selar.com/f99y67v70h\n\nAffiliate disclosure: I may earn a small commission. This is education, not financial advice, and income is not guaranteed.",
-    "label": false
+    "label": false,
+    "comment_id": "122108400345590631_1878346576753577",
+    "pinned": true
   },
   {
     "commented": false,
